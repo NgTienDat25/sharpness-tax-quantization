@@ -1,0 +1,3 @@
+bits=4: RTN_quad=0.085575 | GPTQ_quad=0.007474 (ratio=0.087) | GPTQ_diag=0.056884 | cross=0.049411 | mean_RadFlip_quad=0.052890
+bits=3: RTN_quad=0.157898 | GPTQ_quad=0.031425 (ratio=0.199) | GPTQ_diag=0.262192 | cross=0.230767 | mean_RadFlip_quad=0.260574
+ALL GPTQ + RADEMACHER MATH ASSERTIONS PASSED!

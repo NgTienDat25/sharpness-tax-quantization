@@ -1,0 +1,231 @@
+{
+  "protocol": "ACL2027-P3B-THINK-FP16",
+  "variant": "FP16",
+  "quant_kind": "fp16",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "judge_model_id": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "enable_thinking": true,
+  "max_new_tokens": 4096,
+  "max_model_len": 8192,
+  "max_num_seqs": 12,
+  "gpu_util": 0.9,
+  "kv_cache_dtype": "auto",
+  "n_b": 60,
+  "k_b": 8,
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "subset_meta": {
+    "n_items": 60,
+    "seed": 20261123,
+    "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    },
+    "selected_item_ids": [
+      "mmlupro_3565",
+      "mmlupro_3756",
+      "mmlupro_3773",
+      "mmlupro_3678",
+      "mmlupro_3604",
+      "mmlupro_3689",
+      "mmlupro_3763",
+      "mmlupro_3699",
+      "mmlupro_3681",
+      "mmlupro_3638",
+      "mmlupro_3825",
+      "mmlupro_3609",
+      "mmlupro_11299",
+      "mmlupro_11420",
+      "mmlupro_11526",
+      "mmlupro_11432",
+      "mmlupro_11416",
+      "mmlupro_11390",
+      "mmlupro_11511",
+      "mmlupro_11297",
+      "mmlupro_11481",
+      "mmlupro_11394",
+      "mmlupro_11506",
+      "mmlupro_11423",
+      "mmlupro_905",
+      "mmlupro_890",
+      "mmlupro_1076",
+      "mmlupro_1108",
+      "mmlupro_866",
+      "mmlupro_951",
+      "mmlupro_986",
+      "mmlupro_920",
+      "mmlupro_1035",
+      "mmlupro_1111",
+      "mmlupro_922",
+      "mmlupro_1162",
+      "mmlupro_10921",
+      "mmlupro_11062",
+      "mmlupro_10970",
+      "mmlupro_10827",
+      "mmlupro_10832",
+      "mmlupro_10999",
+      "mmlupro_10842",
+      "mmlupro_10782",
+      "mmlupro_11071",
+      "mmlupro_11075",
+      "mmlupro_10980",
+      "mmlupro_10779",
+      "mmlupro_9101",
+      "mmlupro_9172",
+      "mmlupro_9321",
+      "mmlupro_9310",
+      "mmlupro_9256",
+      "mmlupro_9193",
+      "mmlupro_9100",
+      "mmlupro_9103",
+      "mmlupro_9285",
+      "mmlupro_9148",
+      "mmlupro_9211",
+      "mmlupro_9165"
+    ],
+    "subset_hash": "7bbf688e63195c94fa8e3471eb142768e0d72825215de82c7c8c19d4e711e28d"
+  },
+  "code_hash": "c216e3c6488cc536f8a7101d244a37dd5d4c8e0031eb688fef4a6c8b08f2d2b3",
+  "install_info": {
+    "seconds": 28.8,
+    "used_uv": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "uv",
+        "rc": 0,
+        "seconds": 28.8
+      }
+    ],
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "unittest_gpu_summary": {
+    "returncode": 0,
+    "ok": true,
+    "ran": 41,
+    "passed": 41,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_sec": 77.91
+  },
+  "download_qwen_sec": 43.56,
+  "download_phi_sec": 40.83,
+  "calgen_info": {},
+  "calgen_sec": 0.0,
+  "ptq_sec": 0.0,
+  "eval_sec": 20553.51,
+  "judge_sec": 0.0,
+  "total_seconds": 22837.02,
+  "eval_summaries": [
+    {
+      "variant": "FP16",
+      "completed": 960,
+      "planned": 960,
+      "hash": "14513130ec3a5f0c0f0ce3818438220b45659095a1161526427191ab7e1e11fe",
+      "file": "generations_FP16.jsonl"
+    }
+  ],
+  "variant_eval_info": {
+    "FP16": {
+      "file": "generations_FP16.jsonl",
+      "completed": 960,
+      "planned": 960,
+      "hash": "14513130ec3a5f0c0f0ce3818438220b45659095a1161526427191ab7e1e11fe",
+      "wall_sec": 20553.51,
+      "combined_tps": 161.33,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 8192,
+          "max_num_seqs": 12,
+          "kv_cache_dtype": "auto",
+          "load_sec": 126.33,
+          "gen_sec": 18646.46,
+          "completed": 480,
+          "planned": 480,
+          "aborted": false,
+          "total_new_tokens": 1524068,
+          "tok_per_sec": 81.73,
+          "garble": 0,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 240,
+              "tokens": 542441,
+              "seconds": 6139.14,
+              "tok_per_sec": 88.36
+            },
+            "axisB": {
+              "gens": 240,
+              "tokens": 981627,
+              "seconds": 12507.31,
+              "tok_per_sec": 78.48
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 8192,
+          "max_num_seqs": 12,
+          "kv_cache_dtype": "auto",
+          "load_sec": 126.32,
+          "gen_sec": 20365.24,
+          "completed": 480,
+          "planned": 480,
+          "aborted": false,
+          "total_new_tokens": 1621110,
+          "tok_per_sec": 79.6,
+          "garble": 5,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 240,
+              "tokens": 644473,
+              "seconds": 7756.01,
+              "tok_per_sec": 83.09
+            },
+            "axisB": {
+              "gens": 240,
+              "tokens": 976637,
+              "seconds": 12609.23,
+              "tok_per_sec": 77.45
+            }
+          }
+        }
+      ]
+    }
+  },
+  "judge_summary": {},
+  "quant_audit_summaries": {
+    "FP16": {
+      "method": "FP16",
+      "model_id": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "avg_bits": 16.0,
+      "c4": {
+        "ppl": null,
+        "kl_nats": 0.0,
+        "tokens": 0,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": null,
+        "kl_nats": 0.0,
+        "tokens": 0,
+        "nan_batches": 0
+      }
+    }
+  },
+  "p3b_variant_summary": {},
+  "tmp_clean": true
+}

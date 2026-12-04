@@ -1,0 +1,20 @@
+{
+  "codes": [
+    -15,
+    -15
+  ],
+  "timed_out": [
+    true,
+    true
+  ],
+  "worker_stats": [
+    {
+      "exit_code": -15,
+      "timed_out": true
+    },
+    {
+      "exit_code": -15,
+      "timed_out": true
+    }
+  ]
+}

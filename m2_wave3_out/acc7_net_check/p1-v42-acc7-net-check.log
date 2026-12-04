@@ -1,0 +1,41 @@
+[{"stream_name":"stdout","time":129.073315602,"data":"{\n"}
+,{"stream_name":"stdout","time":129.07335854,"data":"  \"verdict\": \"FAIL\",\n"}
+,{"stream_name":"stdout","time":129.073364165,"data":"  \"all_passed\": false,\n"}
+,{"stream_name":"stdout","time":129.073367969,"data":"  \"checks\": [\n"}
+,{"stream_name":"stdout","time":129.073371592,"data":"    {\n"}
+,{"stream_name":"stdout","time":129.073375496,"data":"      \"url\": \"https://pypi.org/simple/vllm/\",\n"}
+,{"stream_name":"stdout","time":129.073380001,"data":"      \"host\": \"pypi.org\",\n"}
+,{"stream_name":"stdout","time":129.073383699,"data":"      \"dns_ok\": false,\n"}
+,{"stream_name":"stdout","time":129.073387311,"data":"      \"http_ok\": false,\n"}
+,{"stream_name":"stdout","time":129.073390872,"data":"      \"dns_error\": \"gaierror(-3, 'Temporary failure in name resolution')\"\n"}
+,{"stream_name":"stdout","time":129.073394881,"data":"    },\n"}
+,{"stream_name":"stdout","time":129.073398313,"data":"    {\n"}
+,{"stream_name":"stdout","time":129.073401852,"data":"      \"url\": \"https://wheels.vllm.ai/0.26.0/cu130/\",\n"}
+,{"stream_name":"stdout","time":129.073405839,"data":"      \"host\": \"wheels.vllm.ai\",\n"}
+,{"stream_name":"stdout","time":129.073409787,"data":"      \"dns_ok\": false,\n"}
+,{"stream_name":"stdout","time":129.073413109,"data":"      \"http_ok\": false,\n"}
+,{"stream_name":"stdout","time":129.073416765,"data":"      \"dns_error\": \"gaierror(-3, 'Temporary failure in name resolution')\"\n"}
+,{"stream_name":"stdout","time":129.073420657,"data":"    },\n"}
+,{"stream_name":"stdout","time":129.073428621,"data":"    {\n"}
+,{"stream_name":"stdout","time":129.073432682,"data":"      \"url\": \"https://download.pytorch.org/whl/cu130/\",\n"}
+,{"stream_name":"stdout","time":129.073436563,"data":"      \"host\": \"download.pytorch.org\",\n"}
+,{"stream_name":"stdout","time":129.073440964,"data":"      \"dns_ok\": false,\n"}
+,{"stream_name":"stdout","time":129.07344484,"data":"      \"http_ok\": false,\n"}
+,{"stream_name":"stdout","time":129.073448374,"data":"      \"dns_error\": \"gaierror(-3, 'Temporary failure in name resolution')\"\n"}
+,{"stream_name":"stdout","time":129.073451798,"data":"    },\n"}
+,{"stream_name":"stdout","time":129.073455266,"data":"    {\n"}
+,{"stream_name":"stdout","time":129.073458754,"data":"      \"url\": \"https://huggingface.co/\",\n"}
+,{"stream_name":"stdout","time":129.073463098,"data":"      \"host\": \"huggingface.co\",\n"}
+,{"stream_name":"stdout","time":129.073467219,"data":"      \"dns_ok\": false,\n"}
+,{"stream_name":"stdout","time":129.07347123,"data":"      \"http_ok\": false,\n"}
+,{"stream_name":"stdout","time":129.073475594,"data":"      \"dns_error\": \"gaierror(-3, 'Temporary failure in name resolution')\"\n"}
+,{"stream_name":"stdout","time":129.073479192,"data":"    }\n"}
+,{"stream_name":"stdout","time":129.073482941,"data":"  ]\n"}
+,{"stream_name":"stdout","time":129.073486512,"data":"}\n"}
+,{"stream_name":"stderr","time":131.913085034,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":131.913119419,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":132.365437828,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":132.365476668,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":134.374817855,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":135.680553316,"data":"[NbConvertApp] Writing 281997 bytes to __results__.html\n"}
+]

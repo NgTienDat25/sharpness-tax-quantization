@@ -1,0 +1,59 @@
+[{"stream_name":"stderr","time":7.254036034,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.2540764,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.254080896,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.254083793,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.871666375,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.8717234529999995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.871732193,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.87174192,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.10119437,"data":"[unpack] 13 files unpacked to /tmp/gate23_repo\n"}
+,{"stream_name":"stdout","time":9.145263756,"data":"[GPU] 0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.145292958,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stderr","time":80.332844559,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":80.332876557,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":80.332883924,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":80.333070194,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":80.333084768,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":80.333318101,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":80.333739953,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":80.333758422,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":80.33376501,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":80.333770752,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":80.333776286,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":80.333781178,"data":"/tmp/ipykernel_23/2900782237.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":80.33378633,"data":"     38         break\n"}
+,{"stream_name":"stderr","time":80.333791126,"data":"     39     time.sleep(5 * attempt)\n"}
+,{"stream_name":"stderr","time":80.333795884,"data":"---\u003e 40 assert r.returncode == 0, f\"install_vllm failed: {r.stderr[-1200:]}\"\n"}
+,{"stream_name":"stderr","time":80.333801008,"data":"     41 print(f\"[install_vllm] OK in {time.monotonic()-t0:.1f}s\", flush=True)\n"}
+,{"stream_name":"stderr","time":80.333806052,"data":"     42 \n"}
+,{"stream_name":"stderr","time":80.333810687,"data":"\n"}
+,{"stream_name":"stderr","time":80.33381526,"data":"AssertionError: install_vllm failed:      but not at the requested version (all of:\n"}
+,{"stream_name":"stderr","time":80.333820215,"data":"          cuda-python\u003e=12.8,\u003c12.9.0\n"}
+,{"stream_name":"stderr","time":80.333825077,"data":"          cuda-python\u003e12.9.0,\u003c12.9.4\n"}
+,{"stream_name":"stderr","time":80.333845355,"data":"          cuda-python\u003e12.9.4\n"}
+,{"stream_name":"stderr","time":80.333848487,"data":"      ). A compatible version may be available on a subsequent index (e.g.,\n"}
+,{"stream_name":"stderr","time":80.333851217,"data":"      https://pypi.org/simple). By default, uv will only consider versions\n"}
+,{"stream_name":"stderr","time":80.33385381,"data":"      that are published on the first index that contains a given package, to\n"}
+,{"stream_name":"stderr","time":80.333856485,"data":"      avoid dependency confusion attacks. If all indexes are equally trusted,\n"}
+,{"stream_name":"stderr","time":80.333859088,"data":"      use `--index-strategy unsafe-best-match` to consider all versions from\n"}
+,{"stream_name":"stderr","time":80.333861729,"data":"      all indexes, regardless of the order in which they were defined.\n"}
+,{"stream_name":"stderr","time":80.33386434,"data":"\n"}
+,{"stream_name":"stderr","time":80.333866737,"data":"      hint: `torch` was found on https://download.pytorch.org/whl/cu130,\n"}
+,{"stream_name":"stderr","time":80.333869357,"data":"      but not at the requested version (torch\u003e=2.11.0,\u003c2.11.0+cu130). A\n"}
+,{"stream_name":"stderr","time":80.333872177,"data":"      compatible version may be available on a subsequent index (e.g.,\n"}
+,{"stream_name":"stderr","time":80.333874778,"data":"      https://pypi.org/simple). By default, uv will only consider versions\n"}
+,{"stream_name":"stderr","time":80.333877392,"data":"      that are published on the first index that contains a given package, to\n"}
+,{"stream_name":"stderr","time":80.333879989,"data":"      avoid dependency confusion attacks. If all indexes are equally trusted,\n"}
+,{"stream_name":"stderr","time":80.333886775,"data":"      use `--index-strategy unsafe-best-match` to consider all versions from\n"}
+,{"stream_name":"stderr","time":80.333889421,"data":"      all indexes, regardless of the order in which they were defined.\n"}
+,{"stream_name":"stderr","time":80.333892093,"data":"\n"}
+,{"stream_name":"stderr","time":80.333894525,"data":"\n"}
+,{"stream_name":"stderr","time":82.683791569,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":82.6838189,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":82.847240859,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":82.847268039,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":83.51057470800001,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":83.846159492,"data":"[NbConvertApp] Writing 286291 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":86.427496686,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":87.295397976,"data":"[NbConvertApp] Writing 569703 bytes to __results__.html\n"}
+]

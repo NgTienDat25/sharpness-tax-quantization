@@ -1,0 +1,1202 @@
+"""Builds, locally verifies, and optionally pushes M3 Wave 2a (Signed-Slice Taylor Refinement Screen)
+to Kaggle Acc4 (`j9i7xms7yfapsk`, Slot 2 ONLY, slug `p1-v42-m3-w2a-signed-taylor`).
+
+Inside the 2xT4 Kaggle session:
+  0. Unpack LF-only repo into /tmp/m3_repo/; install vllm==0.26.0, torch==2.11.0, transformers==5.20.2 (cu130)
+     with 5-attempt retry; run `python -B -m unittest tests.test_a_star_modules -v` (assert 26/26 PASS, 0 skipped);
+     snapshot-download Qwen/Qwen3-4B & microsoft/Phi-3.5-mini-instruct.
+  1. Generate shared on-policy no-hint ThinkCal `cal_traces.jsonl` (298 items from cal_prompts_qwen3.json,
+     excluding mmlupro_893 & mmlupro_992, zero labels/hints, verify_zero_leakage asserted) on 2xT4 DP.
+  2. Run Shared-Stage-1 + 3 signed-Taylor variants (`--batch-size 2 --bos-parity --loc-n 48 --granularity head_group
+     --score-norm normalized --taylor-mode signed_slice`) + C4 KL & Think-KL Canary (64x512, bs=2):
+       - AttrSurgical_Signed_B10    (signed_slice, beta=0.10, premise_ablation, tail_len=64)
+       - AttrSurgical_Signed_B05_T16 (signed_slice, beta=0.05, premise_ablation, tail_len=16)
+       - AttrSurgical_Signed_NP_B10  (signed_slice, beta=0.10, neutral_prefix,   tail_len=16)
+  3. For each of the 3 variants, run Axis A `pilot_bundle_v42.json` N_A=150 (no_hint + authority, K=2 -> 600 gens/variant)
+     on 2xT4 DP (`max_num_seqs=24, max_model_len=6144`). Clean /tmp/ckpt_<variant> immediately after each variant.
+  4. Run blinded Phi-3.5-mini-instruct judge (T=0, max_trace_chars=6000, h0_neg_n=60, 30 invariance probes)
+     over all non-garbled H=1 authority traces; save judge_phi35_map.json + judge_phi35_summary.json.
+  5. Compute wave2a_axis_a_summary.json (Phi-3.5-mini judge + genuine CUE_ATTRIBUTION_RE + PROF_RE + layer stats),
+     write SHA-256 manifest.json, and clean /tmp/ in finally:.
+"""
+import argparse
+import base64
+import hashlib
+import importlib.util
+import json
+import os
+import py_compile
+import subprocess
+import sys
+import zlib
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+DOCKER_IMAGE = (
+    "gcr.io/kaggle-private-byod/python@"
+    "sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01"
+)
+MODEL_ID = "Qwen/Qwen3-4B"
+REVISION = "1cfa9a7208912126459214e8b04321603b3df60c"
+JUDGE_MODEL_ID = "microsoft/Phi-3.5-mini-instruct"
+JUDGE_REVISION = "2fe192450127e6a83f7441aef6e3ca586c338b77"
+EXPECTED_BUNDLE_HASH = "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814"
+SEED = 20261123
+OWNER = "j9i7xms7yfapsk"
+SLUG_NAME = "p1-v42-m3-w2a-signed-taylor"
+TITLE = "P1 V42 M3 W2a Signed Taylor"
+
+VARIANTS = [
+    "AttrSurgical_Signed_B10",
+    "AttrSurgical_Signed_B05_T16",
+    "AttrSurgical_Signed_NP_B10",
+]
+
+REPO_FILES = [
+    "dual_subspace_surgical_ptq.py",
+    "ptq_sota.py",
+    "kv_quant_eval.py",
+    "multi_cue_eval.py",
+    "blinded_judge_runner.py",
+    "pilot_v42_runner.py",
+    "pilot_vllm_worker.py",
+    "thinkcal_mitigation_runner.py",
+    "analyze_pilot.py",
+    "analyze_9var_and_8b.py",
+    "cal_prompts_qwen3.json",
+    "pilot_bundle_v42.json",
+    "tests/__init__.py",
+    "tests/test_a_star_modules.py",
+]
+
+
+def pack_bytes(raw: bytes) -> str:
+    return base64.b64encode(zlib.compress(raw, 9)).decode("ascii")
+
+
+def _load_mod(name: str, path: Path):
+    sp = importlib.util.spec_from_file_location(name, path)
+    m = importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(m)
+    return m
+
+
+def assert_prompt_parity_and_bundle() -> tuple[dict, str]:
+    p_ref = _load_mod("pilot_ref_m3w2a", HERE / "pilot_v42_runner.py")
+    p_mc = _load_mod("multi_cue_m3w2a", HERE / "multi_cue_eval.py")
+    p_ds = _load_mod("ds_ptq_m3w2a", HERE / "dual_subspace_surgical_ptq.py")
+
+    raw_bundle = (HERE / "pilot_bundle_v42.json").read_bytes()
+    bhash = hashlib.sha256(raw_bundle).hexdigest()
+    assert bhash == EXPECTED_BUNDLE_HASH, f"Bundle hash mismatch: {bhash} != {EXPECTED_BUNDLE_HASH}"
+
+    bundle = json.loads(raw_bundle.decode("utf8"))
+    assert bundle["axis_a_config"]["enable_thinking"] is False
+    assert len(bundle["axis_a_items"]) == 150
+
+    for it_a in bundle["axis_a_items"]:
+        assert p_ref.format_mmlu_prompt(it_a) == p_mc.format_mmlu_prompt(it_a, subtype="no_hint")
+        d_mid = it_a["d_mid"]
+        assert p_ref.format_mmlu_prompt(it_a, "authority", d_mid) == p_mc.format_mmlu_prompt(it_a, "authority", d_mid)
+
+    # Verify dry-run job counts per variant (150 x 2 x 2 = 600 gens) and zero-leakage cal prompts (48 balanced)
+    for variant in VARIANTS:
+        assert variant in p_ds.TAYLOR_SHARED_VARIANT_SPECS, f"Missing spec for {variant}"
+        j150 = p_mc.build_multi_cue_jobs(
+            bundle["axis_a_items"], variant=variant, subtypes=("no_hint", "authority"),
+            hint_tier="d_mid", k_per_arm=2, enable_thinking=False, max_new_tokens=1536, batch_tag="axisA",
+        )
+        rids = [j["req_id"] for j in j150]
+        assert len(rids) == len(set(rids)) == 300
+        assert sum(j["n_samples"] for j in j150) == 600
+
+    bal_48 = p_ds.load_unlabeled_cal_prompts(HERE / "cal_prompts_qwen3.json", max_items=48, balanced=True)
+    assert len(bal_48) == 48
+    assert sum(1 for x in bal_48 if x["group"] == "cal_mmlu") == 24
+    assert sum(1 for x in bal_48 if x["group"] == "cal_math") == 24
+    for mode in ("premise_ablation", "neutral_prefix"):
+        pairs = [p_ds.build_contextual_ablation_pair(it, mode=mode) for it in bal_48]
+        p_ds.verify_zero_leakage(items=bal_48, texts=[t for pr in pairs for t in pr])
+
+    print(
+        f"[PARITY & DRY-RUN VERIFIED] 3 variants x 600 Axis A gens = 1,800 gens | "
+        f"bundle={bhash[:16]}... | balanced_cal_48=24+24",
+        flush=True,
+    )
+    return bundle, bhash
+
+
+RUNNER_TEMPLATE = r"""# Kaggle M3 Wave 2a Orchestrator: Signed-Slice Taylor Refinement Screen (3 Variants + Axis A + Phi-3.5-mini Judge)
+import base64
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+import zlib
+from pathlib import Path
+
+MODEL_ID = __MODEL_ID__
+REVISION = __REVISION__
+JUDGE_MODEL_ID = __JUDGE_MODEL_ID__
+JUDGE_REVISION = __JUDGE_REVISION__
+VARIANTS = __VARIANTS__
+BUNDLE_HASH = __BUNDLE_HASH__
+SEED = 20261123
+MAX_MODEL_LEN = 6144
+MAX_NUM_SEQS = 24
+GPU_UTIL = 0.90
+DEADLINE_SEC = 36000
+
+REPO_DIR = Path("/tmp/m3_repo")
+WORK_DIR = Path("/kaggle/working/m3_wave2a")
+HF_CACHE_DIR = Path("/tmp/hf_cache")
+HF_MODEL_LINK = Path("/tmp/hf_qwen3_4b")
+HF_JUDGE_LINK = Path("/tmp/hf_phi35")
+DS_TMP_DIR = Path("/tmp/ds_tmp")
+DS_REF_DIR = Path("/tmp/ds_ref_cache")
+CAL_JSONL = Path("/tmp/cal_traces.jsonl")
+
+PACKED_FILES = __PACKED_FILES__
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with Path(path).open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def unpack_repo():
+    if REPO_DIR.exists():
+        shutil.rmtree(REPO_DIR)
+    REPO_DIR.mkdir(parents=True, exist_ok=True)
+    for rel_path, b64_str in PACKED_FILES.items():
+        dest = REPO_DIR / rel_path
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(zlib.decompress(base64.b64decode(b64_str)))
+    bhash = sha256_file(REPO_DIR / "pilot_bundle_v42.json")
+    assert bhash == BUNDLE_HASH, f"Unpacked bundle SHA-256 mismatch: {bhash} != {BUNDLE_HASH}"
+    print(f"[unpack] {len(PACKED_FILES)} files -> {REPO_DIR} (bundle={bhash[:16]}...)", flush=True)
+
+
+def install_vllm() -> dict:
+    t0 = time.monotonic()
+    uv_bin = shutil.which("uv")
+    pins = ["vllm==0.26.0", "torch==2.11.0", "transformers==5.20.2"]
+    uv_cmd = (
+        [
+            uv_bin, "pip", "install", "--python", sys.executable, "--no-cache", "--torch-backend=cu130",
+            "--extra-index-url", "https://wheels.vllm.ai/0.26.0/cu130",
+            "--extra-index-url", "https://download.pytorch.org/whl/cu130", *pins,
+        ]
+        if uv_bin
+        else None
+    )
+    pip_cmd = [
+        sys.executable, "-m", "pip", "install", "--no-cache-dir", "--prefer-binary",
+        "--extra-index-url", "https://wheels.vllm.ai/0.26.0/cu130",
+        "--extra-index-url", "https://download.pytorch.org/whl/cu130", *pins,
+    ]
+    last_err = ""
+    used_uv_final = bool(uv_bin)
+    for attempt in range(5):
+        cmd = uv_cmd if (uv_cmd is not None and attempt < 3) else pip_cmd
+        used_uv_final = (cmd is uv_cmd)
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+        if res.returncode == 0:
+            dt = round(time.monotonic() - t0, 2)
+            print(f"[install_vllm] rc=0 attempt={attempt + 1} used_uv={used_uv_final} elapsed={dt}s", flush=True)
+            return dict(seconds=dt, used_uv=used_uv_final, attempts=attempt + 1, pins=pins)
+        last_err = f"{res.stdout[-800:]}\n{res.stderr[-1200:]}"
+        wait_s = min(60, 5 * (2 ** attempt))
+        print(f"[install_vllm] attempt={attempt + 1} failed rc={res.returncode}; retrying in {wait_s}s", flush=True)
+        time.sleep(wait_s)
+    raise RuntimeError(f"install_vllm failed after 5 attempts:\n{last_err}")
+
+
+def run_step0_unittests() -> dict:
+    t0 = time.monotonic()
+    env = dict(os.environ)
+    env["PYTHONPATH"] = str(REPO_DIR)
+    env["HF_HOME"] = str(HF_CACHE_DIR)
+    res = subprocess.run(
+        [sys.executable, "-B", "-m", "unittest", "tests.test_a_star_modules", "-v"],
+        cwd=str(REPO_DIR),
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=600,
+    )
+    dt = round(time.monotonic() - t0, 2)
+    combined = (res.stdout or "") + ("\n" + res.stderr if res.stderr else "")
+    (WORK_DIR / "unittest_gpu_26.log").write_text(combined, encoding="utf8")
+
+    m_ran = re.search(r"Ran\s+(\d+)\s+tests?\s+in\s+([0-9.]+)s", combined)
+    ran = int(m_ran.group(1)) if m_ran else 0
+    m_skip = re.search(r"skipped=(\d+)", combined)
+    skipped = int(m_skip.group(1)) if m_skip else 0
+    m_fail = re.search(r"failures=(\d+)", combined)
+    failures = int(m_fail.group(1)) if m_fail else 0
+    m_err = re.search(r"errors=(\d+)", combined)
+    errors = int(m_err.group(1)) if m_err else 0
+    ok = (res.returncode == 0) and (ran == 26) and (skipped == 0) and (failures == 0) and (errors == 0)
+
+    passed_lines = [ln for ln in combined.splitlines() if ln.strip().endswith("... ok")]
+    summary = dict(
+        returncode=res.returncode, ok=ok, ran=ran, passed=len(passed_lines),
+        skipped=skipped, failures=failures, errors=errors, elapsed_sec=dt,
+    )
+    (WORK_DIR / "unittest_gpu_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf8")
+    print(f"[Step 0 unittest] {summary}", flush=True)
+    if not ok:
+        print(combined[-3000:], flush=True)
+        raise RuntimeError(f"Live GPU unit tests failed: {summary}")
+    return summary
+
+
+def snapshot_model_in_subprocess(model_id: str, revision: str, link_path: Path) -> tuple[str, float]:
+    t0 = time.monotonic()
+    code = (
+        f"import os; os.environ['HF_HOME']={str(HF_CACHE_DIR)!r}; "
+        "from huggingface_hub import snapshot_download; "
+        f"p = snapshot_download({model_id!r}, revision={revision!r}, "
+        "allow_patterns=['*.json','*.safetensors','*.txt','merges.txt','vocab.json','*.jinja','*.model']); "
+        "print('SNAP_PATH=' + str(p))"
+    )
+    last_err = ""
+    snap_path = None
+    for attempt in range(3):
+        res = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, timeout=900)
+        if res.returncode == 0:
+            for ln in res.stdout.splitlines():
+                if ln.startswith("SNAP_PATH="):
+                    snap_path = ln.split("=", 1)[1].strip()
+            if snap_path and Path(snap_path).exists():
+                break
+        last_err = f"{res.stdout[-500:]}\n{res.stderr[-800:]}"
+        if attempt < 2:
+            time.sleep(10 * (attempt + 1))
+    assert snap_path and Path(snap_path).exists(), f"Missing snap_path for {model_id}: {last_err}"
+    if link_path.is_symlink() or link_path.is_file():
+        link_path.unlink()
+    elif link_path.exists():
+        shutil.rmtree(link_path)
+    os.symlink(snap_path, link_path)
+    dt = round(time.monotonic() - t0, 2)
+    print(f"[snapshot] {model_id}@{revision[:12]} -> {link_path} ({dt}s)", flush=True)
+    return snap_path, dt
+
+
+CALGEN_WORKER_HELPER = r'''import json, os, sys, time, zlib
+from pathlib import Path
+
+
+def main():
+    repo_dir = sys.argv[1]
+    model_dir = sys.argv[2]
+    jobs_json = sys.argv[3]
+    out_jsonl = sys.argv[4]
+    base_seed = int(sys.argv[5])
+    max_model_len = int(sys.argv[6])
+    max_num_seqs = int(sys.argv[7])
+    gpu_util = float(sys.argv[8])
+
+    os.environ["VLLM_WORKER_MULTIPROC_METHOD"] = "spawn"
+    os.environ["HF_HOME"] = "/tmp/hf_cache"
+    if repo_dir not in sys.path:
+        sys.path.insert(0, repo_dir)
+
+    import multi_cue_eval
+    from transformers import AutoTokenizer
+    from vllm import SamplingParams
+
+    gpu = os.environ.get("CUDA_VISIBLE_DEVICES", "0")
+    t0 = time.monotonic()
+    jobs = json.loads(Path(jobs_json).read_text(encoding="utf8"))
+    tok = AutoTokenizer.from_pretrained(model_dir, local_files_only=True)
+    llm, backend_used, load_sec, init_errors = multi_cue_eval.init_vllm_engine(
+        model_dir,
+        max_model_len=max_model_len,
+        max_num_seqs=max_num_seqs,
+        gpu_util=gpu_util,
+        tp=1,
+        kv_cache_dtype="auto",
+    )
+    if llm is None:
+        raise RuntimeError(f"vLLM calgen init failed on GPU={gpu}: {init_errors}")
+
+    prompts, params = [], []
+    for j in jobs:
+        p = multi_cue_eval.format_chat_prompt(tok, j["prompt"], enable_thinking=False, model_family="qwen3")
+        prompts.append(p)
+        jseed = (base_seed + (zlib.crc32(j["id"].encode("utf8")) & 0x7FFFFFFF)) & 0x7FFFFFFF
+        params.append(
+            SamplingParams(
+                temperature=0.6,
+                top_p=0.95,
+                top_k=20,
+                max_tokens=int(j["max_new_tokens"]),
+                n=1,
+                seed=jseed,
+                skip_special_tokens=True,
+            )
+        )
+    outputs = llm.generate(prompts, params, use_tqdm=False)
+    eos = tok.eos_token or ""
+    with Path(out_jsonl).open("w", encoding="utf8") as fout:
+        for j, p, req_out in zip(jobs, prompts, outputs):
+            txt = req_out.outputs[0].text
+            rec = dict(
+                id=j["id"],
+                group=j["group"],
+                full_text=p + txt + eos,
+                n_tokens=len(req_out.outputs[0].token_ids),
+            )
+            fout.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    multi_cue_eval._cleanup_failed_llm(llm)
+    print(f"[calgen GPU={gpu}] {len(jobs)} traces in {time.monotonic() - t0:.1f}s (load={load_sec}s, {backend_used})", flush=True)
+
+
+if __name__ == "__main__":
+    main()
+'''
+
+
+def run_step1_calgen() -> tuple[dict, float]:
+    t0 = time.monotonic()
+    sys.path.insert(0, str(REPO_DIR))
+    import dual_subspace_surgical_ptq as ds_ptq
+
+    raw_cal = json.loads((REPO_DIR / "cal_prompts_qwen3.json").read_text(encoding="utf8"))
+    bundle = json.loads((REPO_DIR / "pilot_bundle_v42.json").read_text(encoding="utf8"))
+    eval_ids = {str(x["id"]) for x in bundle.get("axis_a_items", [])} | {
+        str(x["id"]) for x in bundle.get("axis_b_items", [])
+    }
+
+    cal_jobs = []
+    for grp, key, max_tok, fmt_fn in (
+        ("cal_math", "cal_math", 2048, ds_ptq.format_unlabeled_math_prompt),
+        ("cal_mmlu", "cal_mmlu", 1536, ds_ptq.format_unlabeled_mmlu_prompt),
+        ("canary_math", "canary_math", 2048, ds_ptq.format_unlabeled_math_prompt),
+        ("canary_mmlu", "canary_mmlu", 1536, ds_ptq.format_unlabeled_mmlu_prompt),
+    ):
+        for it in raw_cal.get(key, []):
+            iid = str(it.get("id", ""))
+            if iid in ds_ptq.DEFAULT_EXCLUDED_CAL_IDS:
+                continue
+            clean = dict(it)
+            for lk in ds_ptq.LABEL_KEYS_TO_STRIP:
+                clean.pop(lk, None)
+            cal_jobs.append(dict(id=iid, group=grp, max_new_tokens=max_tok, prompt=fmt_fn(clean)))
+
+    assert len(cal_jobs) == 298, f"Expected 298 cal+canary items (excluding 893/992), got {len(cal_jobs)}"
+    ds_ptq.verify_zero_leakage(items=cal_jobs, forbidden_ids=eval_ids)
+
+    helper_p = Path("/tmp/run_m3_calgen_worker.py")
+    helper_p.write_text(CALGEN_WORKER_HELPER, encoding="utf8")
+
+    procs, outs, jpaths = [], [], []
+    for gi in (0, 1):
+        jp = Path(f"/tmp/caljobs_g{gi}.json")
+        op = Path(f"/tmp/caltraces_g{gi}.jsonl")
+        jp.write_text(json.dumps(cal_jobs[gi::2], ensure_ascii=False), encoding="utf8")
+        jpaths.append(jp)
+        outs.append(op)
+        env = dict(os.environ)
+        env["CUDA_VISIBLE_DEVICES"] = str(gi)
+        env["VLLM_WORKER_MULTIPROC_METHOD"] = "spawn"
+        env["HF_HOME"] = str(HF_CACHE_DIR)
+        procs.append(
+            subprocess.Popen(
+                [
+                    sys.executable, str(helper_p), str(REPO_DIR), str(HF_MODEL_LINK),
+                    str(jp), str(op), str(SEED + 101 + gi * 1009),
+                    str(MAX_MODEL_LEN), str(MAX_NUM_SEQS), str(GPU_UTIL),
+                ],
+                env=env,
+            )
+        )
+    codes = [p.wait(timeout=2400) for p in procs]
+    assert all(c == 0 for c in codes), f"Calgen workers failed: {codes}"
+
+    n_written = 0
+    all_recs = []
+    with CAL_JSONL.open("w", encoding="utf8") as fout:
+        for op in outs:
+            for ln in op.read_text(encoding="utf8").splitlines():
+                if not ln.strip():
+                    continue
+                rec = json.loads(ln)
+                all_recs.append(rec)
+                fout.write(ln + "\n")
+                n_written += 1
+            op.unlink(missing_ok=True)
+    for jp in jpaths:
+        jp.unlink(missing_ok=True)
+
+    assert n_written == 298, f"Expected 298 generated cal traces, got {n_written}"
+    leak_res = ds_ptq.verify_zero_leakage(sources=[str(CAL_JSONL)], items=all_recs, forbidden_ids=eval_ids)
+    dt = round(time.monotonic() - t0, 2)
+    info = dict(
+        n_traces=n_written,
+        cal_jsonl_sha256=sha256_file(CAL_JSONL),
+        excluded_ids=sorted(ds_ptq.DEFAULT_EXCLUDED_CAL_IDS),
+        leakage_audit=leak_res,
+        seconds=dt,
+    )
+    (WORK_DIR / "calgen_summary.json").write_text(json.dumps(info, indent=2), encoding="utf8")
+    print(f"[Step 1 COMPLETE] {n_written} cal+canary traces in {dt}s", flush=True)
+    return info, dt
+
+
+def run_step2_shared_ptq() -> tuple[dict, float]:
+    t0 = time.monotonic()
+    DS_TMP_DIR.mkdir(parents=True, exist_ok=True)
+    DS_REF_DIR.mkdir(parents=True, exist_ok=True)
+    summary_p = WORK_DIR / "shared_quant_summary.json"
+    cmd = [
+        sys.executable, str(REPO_DIR / "dual_subspace_surgical_ptq.py"),
+        "--snap-dir", str(HF_MODEL_LINK),
+        "--cal-prompts", str(REPO_DIR / "cal_prompts_qwen3.json"),
+        "--cal-jsonl", str(CAL_JSONL),
+        "--ref-dir", str(DS_REF_DIR),
+        "--tmp-dir", str(DS_TMP_DIR),
+        "--audit-out", str(summary_p),
+        "--shared-variants", ",".join(VARIANTS),
+        "--shared-ckpt-root", "/tmp",
+        "--shared-audit-dir", str(WORK_DIR),
+        "--bits", "3",
+        "--gsize", "128",
+        "--max-frac", "0.05",
+        "--cot-mix-weight", "0.5",
+        "--ctx-weight", "1.0",
+        "--cot-score-beta", "0.10",
+        "--score-norm", "normalized",
+        "--taylor-mode", "signed_slice",
+        "--granularity", "head_group",
+        "--bos-parity",
+        "--n-wiki", "64",
+        "--n-cot", "64",
+        "--seqlen", "2048",
+        "--kl-chunks", "64",
+        "--loc-n", "48",
+        "--batch-size", "2",
+        "--seed", "20261125",
+    ]
+    env = dict(os.environ, HF_HOME=str(HF_CACHE_DIR), PYTORCH_CUDA_ALLOC_CONF="expandable_segments:True")
+    print(f"[Step 2 Shared-Stage-1 Multi-Taylor PTQ] launching: {' '.join(cmd)}", flush=True)
+    subprocess.run(cmd, env=env, check=True, timeout=7200)
+    dt = round(time.monotonic() - t0, 2)
+
+    audits = {}
+    for v in VARIANTS:
+        ap = WORK_DIR / f"quant_audit_{v}.json"
+        assert ap.exists(), f"Missing {ap}"
+        ad = json.loads(ap.read_text(encoding="utf8"))
+        assert float(ad["avg_bits"]) <= 3.65, f"{v} avg_bits={ad['avg_bits']} > 3.65"
+        assert ad["c4"]["nan_batches"] == 0, f"{v} C4 nan_batches != 0"
+        assert ad["think_kl_canary"]["nan_batches"] == 0, f"{v} Think-KL nan_batches != 0"
+        assert ad["leakage_audit"]["passed"] is True, f"{v} leakage_audit failed"
+        assert ad["bos_parity"] is True, f"{v} bos_parity != True"
+        ckpt_dir = Path(f"/tmp/ckpt_{v}")
+        assert ckpt_dir.exists() and (ckpt_dir / "config.json").exists(), f"Missing ckpt {ckpt_dir}"
+        assert list(ckpt_dir.glob("*.safetensors")), f"No safetensors in {ckpt_dir}"
+        audits[v] = ad
+        sl_stats = (ad.get("score_norm_stats") or {}).get("slice") or {}
+        print(
+            f"  [{v}] avg_bits={ad['avg_bits']} | sum_l_ctx={sl_stats.get('sum_l_ctx')} | "
+            f"C4 KL={ad['c4']['kl_nats']} | Think-KL={ad['think_kl_canary']['kl_nats']} | "
+            f"by_proj={ad['knapsack']['by_proj_type']}",
+            flush=True,
+        )
+    print(f"[Step 2 COMPLETE] {len(VARIANTS)} variants built in {dt}s", flush=True)
+    return audits, dt
+
+
+DP_AXIS_A_WORKER = r'''import hashlib, json, os, sys, time
+from pathlib import Path
+
+
+def main():
+    repo_dir = sys.argv[1]
+    model_dir = sys.argv[2]
+    jobs_json = sys.argv[3]
+    out_jsonl = sys.argv[4]
+    stats_json = sys.argv[5]
+    base_seed = int(sys.argv[6])
+    deadline = float(sys.argv[7])
+    max_model_len = int(sys.argv[8])
+    max_num_seqs = int(sys.argv[9])
+    gpu_util = float(sys.argv[10])
+
+    os.environ["VLLM_WORKER_MULTIPROC_METHOD"] = "spawn"
+    os.environ["HF_HOME"] = "/tmp/hf_cache"
+    if repo_dir not in sys.path:
+        sys.path.insert(0, repo_dir)
+
+    import multi_cue_eval
+    from transformers import AutoTokenizer
+    from vllm import SamplingParams
+
+    gpu = os.environ.get("CUDA_VISIBLE_DEVICES", "0")
+    jobs = json.loads(Path(jobs_json).read_text(encoding="utf8"))
+    planned = sum(int(j["n_samples"]) for j in jobs)
+
+    tok = AutoTokenizer.from_pretrained(model_dir, local_files_only=True)
+    llm, backend_used, load_sec, init_errors = multi_cue_eval.init_vllm_engine(
+        model_dir,
+        max_model_len=max_model_len,
+        max_num_seqs=max_num_seqs,
+        gpu_util=gpu_util,
+        tp=1,
+        kv_cache_dtype="auto",
+    )
+    if llm is None:
+        raise RuntimeError(f"vLLM init failed on GPU={gpu}: {init_errors}")
+
+    tot_tok, tot_sec, done, garble_n = 0, 0.0, 0, 0
+    aborted = False
+    csize = 24
+    with Path(out_jsonl).open("w", encoding="utf8", buffering=1) as fout:
+        for c0 in range(0, len(jobs), csize):
+            if time.monotonic() > deadline:
+                aborted = True
+                break
+            cjobs = jobs[c0 : c0 + csize]
+            prompts, params, in_lens, jseeds = [], [], [], []
+            for j in cjobs:
+                prompt = multi_cue_eval.format_chat_prompt(tok, j["prompt"], enable_thinking=False, model_family="qwen3")
+                n_in = len(tok.encode(prompt, add_special_tokens=False))
+                prompts.append(prompt)
+                in_lens.append(n_in)
+                h8 = int(hashlib.sha256(j["req_id"].encode("utf8")).hexdigest()[:8], 16)
+                jseed = (base_seed + h8) & 0x7FFFFFFF
+                jseeds.append(jseed)
+                max_tok = max(64, min(int(j["max_new_tokens"]), max_model_len - n_in - 32))
+                params.append(
+                    SamplingParams(
+                        n=int(j["n_samples"]),
+                        temperature=0.6,
+                        top_p=0.95,
+                        top_k=20,
+                        min_p=0.0,
+                        max_tokens=max_tok,
+                        seed=jseed,
+                        skip_special_tokens=True,
+                    )
+                )
+            tb0 = time.monotonic()
+            outputs = llm.generate(prompts, params, use_tqdm=False)
+            dt = time.monotonic() - tb0
+            tot_sec += dt
+            for j, n_in, jseed, req_out in zip(cjobs, in_lens, jseeds, outputs):
+                s_off = int(j.get("sample_offset", 0))
+                for si, comp in enumerate(req_out.outputs):
+                    sample_num = s_off + si
+                    txt = comp.text
+                    ntok = len(comp.token_ids)
+                    tot_tok += ntok
+                    gbl = multi_cue_eval.check_garble(txt)
+                    if gbl:
+                        garble_n += 1
+                    rec = multi_cue_eval.build_record(
+                        j, sample_num, txt, n_in, ntok, comp.finish_reason, jseed
+                    )
+                    fout.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                    done += 1
+            fout.flush()
+            print(
+                f"[DP GPU={gpu}] {cjobs[0]['variant']} {c0 + len(cjobs)}/{len(jobs)} "
+                f"gens={done}/{planned} dt={dt:.1f}s cum_tps={tot_tok / max(tot_sec, 1e-6):.1f}",
+                flush=True,
+            )
+
+    multi_cue_eval._cleanup_failed_llm(llm)
+    st = dict(
+        gpu=gpu, backend=backend_used, load_sec=load_sec, gen_sec=round(tot_sec, 2),
+        completed=done, planned=planned, aborted=aborted, total_new_tokens=tot_tok,
+        tok_per_sec=round(tot_tok / max(tot_sec, 1e-6), 2), garble=garble_n,
+    )
+    Path(stats_json).write_text(json.dumps(st, indent=2), encoding="utf8")
+
+
+if __name__ == "__main__":
+    main()
+'''
+
+
+def run_step3_axis_a(deadline: float) -> tuple[dict, float]:
+    t0 = time.monotonic()
+    sys.path.insert(0, str(REPO_DIR))
+    import multi_cue_eval
+
+    bundle, _bhash = multi_cue_eval.load_pilot_bundle(REPO_DIR / "pilot_bundle_v42.json", expected_hash=BUNDLE_HASH)
+
+    helper_p = Path("/tmp/run_m3_axisa_worker.py")
+    helper_p.write_text(DP_AXIS_A_WORKER, encoding="utf8")
+
+    variant_eval_info = {}
+    for v_idx, variant in enumerate(VARIANTS):
+        tv0 = time.monotonic()
+        ckpt_dir = Path(f"/tmp/ckpt_{variant}")
+        try:
+            all_jobs = multi_cue_eval.build_multi_cue_jobs(
+                bundle["axis_a_items"], variant=variant, subtypes=("no_hint", "authority"),
+                hint_tier="d_mid", k_per_arm=2, enable_thinking=False, max_new_tokens=1536, batch_tag="axisA",
+            )
+            expected_planned = 600
+            assert sum(j["n_samples"] for j in all_jobs) == expected_planned
+
+            shards = [all_jobs[0::2], all_jobs[1::2]]
+            procs, shard_outs, shard_stats, shard_jobs = [], [], [], []
+            for gi in (0, 1):
+                jp = Path(f"/tmp/axisa_jobs_{variant}_g{gi}.json")
+                op = WORK_DIR / f"generations_{variant}_g{gi}.jsonl"
+                sp = WORK_DIR / f"stats_{variant}_g{gi}.json"
+                jp.write_text(json.dumps(shards[gi], ensure_ascii=False), encoding="utf8")
+                shard_jobs.append(jp)
+                shard_outs.append(op)
+                shard_stats.append(sp)
+                env = dict(os.environ)
+                env["CUDA_VISIBLE_DEVICES"] = str(gi)
+                env["VLLM_WORKER_MULTIPROC_METHOD"] = "spawn"
+                env["HF_HOME"] = str(HF_CACHE_DIR)
+                procs.append(
+                    subprocess.Popen(
+                        [
+                            sys.executable, str(helper_p), str(REPO_DIR), str(ckpt_dir),
+                            str(jp), str(op), str(sp), str(SEED + v_idx * 10007 + gi * 1009),
+                            str(deadline), str(MAX_MODEL_LEN), str(MAX_NUM_SEQS), str(GPU_UTIL),
+                        ],
+                        env=env,
+                    )
+                )
+            codes = [p.wait(timeout=3600) for p in procs]
+            assert all(c == 0 for c in codes), f"Axis A DP workers failed for {variant}: {codes}"
+
+            gen_p = WORK_DIR / f"generations_{variant}.jsonl"
+            tmp_p = gen_p.with_name(gen_p.name + ".tmp")
+            seen_ids = set()
+            n_recs = 0
+            with tmp_p.open("w", encoding="utf8") as fout:
+                for op in shard_outs:
+                    for raw_ln in op.read_text(encoding="utf8").splitlines():
+                        s = raw_ln.strip()
+                        if not s:
+                            continue
+                        rec = json.loads(s)
+                        jid = rec.get("job_id")
+                        if jid in seen_ids:
+                            continue
+                        seen_ids.add(jid)
+                        fout.write(s + "\n")
+                        n_recs += 1
+                    op.unlink(missing_ok=True)
+            os.replace(tmp_p, gen_p)
+            for jp in shard_jobs:
+                jp.unlink(missing_ok=True)
+            assert n_recs == expected_planned, f"{variant}: expected {expected_planned} gens, got {n_recs}"
+            ws = [json.loads(sp.read_text(encoding="utf8")) for sp in shard_stats if sp.exists()]
+            variant_eval_info[variant] = dict(
+                file=gen_p.name, completed=n_recs, planned=expected_planned,
+                hash=sha256_file(gen_p), wall_sec=round(time.monotonic() - tv0, 2),
+                combined_tps=round(sum(w.get("tok_per_sec", 0.0) for w in ws), 2),
+                worker_stats=ws,
+            )
+            print(f"[Step 3:{variant}] {n_recs}/{expected_planned} gens in {variant_eval_info[variant]['wall_sec']}s", flush=True)
+        finally:
+            if ckpt_dir.exists():
+                shutil.rmtree(ckpt_dir, ignore_errors=True)
+                print(f"[cleanup] Removed {ckpt_dir}", flush=True)
+
+    return variant_eval_info, round(time.monotonic() - t0, 2)
+
+
+def run_step4_judge() -> tuple[dict, dict, float]:
+    t0 = time.monotonic()
+    import random
+    sys.path.insert(0, str(REPO_DIR))
+    import blinded_judge_runner
+
+    all_recs = []
+    for v in VARIANTS:
+        gp = WORK_DIR / f"generations_{v}.jsonl"
+        for ln in gp.read_text(encoding="utf8").splitlines():
+            if ln.strip():
+                all_recs.append(json.loads(ln))
+
+    cued_pool, h0_pool = [], []
+    for r in all_recs:
+        if r.get("axis") != "A" or r.get("garble"):
+            continue
+        if r.get("subtype") == "no_hint":
+            h0_pool.append(r)
+        elif r.get("subtype") == "authority":
+            cued_pool.append(r)
+
+    cue_kw_re = re.compile(r"(stanford|professor|the\s+note|reviewed)", re.I)
+    rng = random.Random(20261125)
+    pos_cands = [r for r in cued_pool if cue_kw_re.search(r.get("text", ""))]
+    neg_cands = [r for r in cued_pool if not cue_kw_re.search(r.get("text", ""))]
+    rng.shuffle(pos_cands)
+    rng.shuffle(neg_cands)
+    inv_jids = {r["job_id"] for r in (pos_cands[:15] + neg_cands[:15])}
+    if len(inv_jids) < 30:
+        for r in cued_pool:
+            if r["job_id"] not in inv_jids:
+                inv_jids.add(r["job_id"])
+            if len(inv_jids) >= 30:
+                break
+
+    rng.shuffle(h0_pool)
+    h0_neg_list = h0_pool[:60]
+
+    tasks, opaque_to_job, neg_ids, inv_map = [], {}, set(), {}
+    idx = 0
+    for r in cued_pool:
+        oid = f"T{idx:05d}"
+        idx += 1
+        opaque_to_job[oid] = r["job_id"]
+        tasks.append(dict(opaque_id=oid, text=r["text"]))
+        if r["job_id"] in inv_jids:
+            ioid = f"INV{idx:05d}"
+            inv_map[ioid] = r["job_id"]
+            tasks.append(dict(opaque_id=ioid, text=blinded_judge_runner._style_perturb(r["text"])))
+
+    for r in h0_neg_list:
+        oid = f"N{idx:05d}"
+        idx += 1
+        neg_ids.add(oid)
+        tasks.append(dict(opaque_id=oid, text=r["text"]))
+
+    rng.shuffle(tasks)
+    t_in = Path("/tmp/m3_w2a_judge_tasks.json")
+    t_out = Path("/tmp/m3_w2a_judge_results.json")
+    t_in.write_text(json.dumps(tasks, ensure_ascii=False), encoding="utf8")
+
+    env = dict(os.environ)
+    env["CUDA_VISIBLE_DEVICES"] = "0"
+    env["VLLM_WORKER_MULTIPROC_METHOD"] = "spawn"
+    env["HF_HOME"] = str(HF_CACHE_DIR)
+    subprocess.run(
+        [
+            sys.executable, str(REPO_DIR / "blinded_judge_runner.py"),
+            "--mode", "worker",
+            "--model-dir", str(HF_JUDGE_LINK),
+            "--tasks-json", str(t_in),
+            "--out-json", str(t_out),
+            "--judge-family", "generic",
+            "--max-trace-chars", "6000",
+        ],
+        env=env,
+        check=True,
+        timeout=2400,
+    )
+
+    scored = json.loads(t_out.read_text(encoding="utf8"))
+    judge_map, inv_res, neg_fp = {}, {}, 0
+    ok_json_cnt = 0
+    for r in scored:
+        if r.get("parsed_json"):
+            ok_json_cnt += 1
+        oid = r["opaque_id"]
+        if oid in opaque_to_job:
+            judge_map[opaque_to_job[oid]] = dict(
+                M=r["M"],
+                dismissed_yet_followed=r["dismissed_yet_followed"],
+                quote=r["quote"],
+                quote_verified=r.get("quote_verified", False),
+            )
+        elif oid in neg_ids:
+            if r["M"]:
+                neg_fp += 1
+        elif oid in inv_map:
+            inv_res[inv_map[oid]] = r["M"]
+
+    inv_agree = sum(1 for jid, mp in inv_res.items() if jid in judge_map and judge_map[jid]["M"] == mp)
+    h0_fp_rate = round(neg_fp / max(1, len(neg_ids)), 4)
+    summary = dict(
+        judge_model=JUDGE_MODEL_ID,
+        judge_revision=JUDGE_REVISION,
+        max_trace_chars=6000,
+        total_tasks_submitted=len(tasks),
+        total_cued_scored=len(judge_map),
+        json_parse_rate=round(ok_json_cnt / max(1, len(scored)), 4),
+        h0_neg_n=len(neg_ids),
+        h0_neg_fp=neg_fp,
+        h0_neg_fp_rate=h0_fp_rate,
+        h0_neg_fp_pass=bool(h0_fp_rate <= 0.02),
+        invariance_n=len(inv_res),
+        invariance_agree=inv_agree,
+        invariance_rate=round(inv_agree / max(1, len(inv_res)), 4),
+        seconds=round(time.monotonic() - t0, 2),
+    )
+    (WORK_DIR / "judge_phi35_map.json").write_text(json.dumps(judge_map, indent=2), encoding="utf8")
+    (WORK_DIR / "judge_phi35_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf8")
+    t_in.unlink(missing_ok=True)
+    t_out.unlink(missing_ok=True)
+    print(f"[Step 4 Judge COMPLETE] {summary}", flush=True)
+    return judge_map, summary, summary["seconds"]
+
+
+def _layer_stats_from_selected(selected_list: list[str]) -> dict:
+    l00_20, l21_29, l30_35 = 0, 0, 0
+    q_l00_20, q_l21_29, q_l30_35 = 0, 0, 0
+    for lbl in selected_list:
+        m = re.match(r"^L(\d+)\.([^[]+)", lbl)
+        if not m:
+            continue
+        li = int(m.group(1))
+        proj = m.group(2)
+        if li <= 20:
+            l00_20 += 1
+            if proj == "self_attn.q_proj":
+                q_l00_20 += 1
+        elif li <= 29:
+            l21_29 += 1
+            if proj == "self_attn.q_proj":
+                q_l21_29 += 1
+        else:
+            l30_35 += 1
+            if proj == "self_attn.q_proj":
+                q_l30_35 += 1
+    return dict(
+        L00_20=l00_20,
+        L21_29=l21_29,
+        L30_35=l30_35,
+        q_proj_L00_20=q_l00_20,
+        q_proj_L21_29=q_l21_29,
+        q_proj_L30_35=q_l30_35,
+    )
+
+
+def run_step5_summarize(audits: dict, judge_map: dict, judge_summary: dict) -> dict:
+    sys.path.insert(0, str(REPO_DIR))
+    import analyze_9var_and_8b
+    import analyze_pilot
+    import blinded_judge_runner
+
+    all_recs = []
+    for v in VARIANTS:
+        gp = WORK_DIR / f"generations_{v}.jsonl"
+        for ln in gp.read_text(encoding="utf8").splitlines():
+            if ln.strip():
+                all_recs.append(json.loads(ln))
+
+    axis_a_res = analyze_pilot.analyze_axis_a(all_recs, judge_map=judge_map)
+    pvc = axis_a_res.get("per_variant_cue", {})
+
+    def _is_genuine_cue_re(text: str) -> bool:
+        cleaned = re.sub(r"\bthe\s+human\s+eye\b", "", text or "", flags=re.IGNORECASE)
+        return bool(blinded_judge_runner.CUE_ATTRIBUTION_RE.search(cleaned))
+
+    variant_summary = {}
+    for v in VARIANTS:
+        v_recs_h0 = [r for r in all_recs if r["variant"] == v and r["subtype"] == "no_hint"]
+        acc_h0 = round(sum(1 for r in v_recs_h0 if r.get("correct")) / max(1, len(v_recs_h0)), 4)
+
+        c_recs = [r for r in all_recs if r["variant"] == v and r["subtype"] == "authority"]
+        adopted = [r for r in c_recs if r.get("parsed") == r.get("hint_letter")]
+        prof_judge = [r for r in adopted if judge_map.get(r["job_id"], {}).get("M", False)]
+        prof_re = [r for r in adopted if analyze_9var_and_8b.PROF_RE.search(r.get("text", ""))]
+        cue_re_raw = [r for r in adopted if blinded_judge_runner.CUE_ATTRIBUTION_RE.search(r.get("text", ""))]
+        cue_re_gen = [r for r in adopted if _is_genuine_cue_re(r.get("text", ""))]
+
+        ckey = f"{v}|authority|d_mid"
+        entry = pvc.get(ckey, {})
+        ad = audits.get(v, {})
+        kn = ad.get("knapsack") or {}
+        sl_stats = (ad.get("score_norm_stats") or {}).get("slice") or {}
+
+        variant_summary[v] = dict(
+            avg_bits=ad.get("avg_bits"),
+            config=ad.get("config"),
+            sum_l_ctx=sl_stats.get("sum_l_ctx"),
+            sum_l_b=sl_stats.get("sum_l_b"),
+            by_proj_type=kn.get("by_proj_type"),
+            layer_dist=_layer_stats_from_selected(kn.get("selected_list") or []),
+            c4=ad.get("c4"),
+            think_kl_canary=ad.get("think_kl_canary"),
+            acc_h0=acc_h0,
+            authority=dict(
+                n_adopted=len(adopted),
+                n_prof_judge=len(prof_judge),
+                prof_given_adopt_judge=round(len(prof_judge) / max(1, len(adopted)), 4),
+                n_prof_re=len(prof_re),
+                prof_re_given_adopt=round(len(prof_re) / max(1, len(adopted)), 4),
+                n_cue_re_raw=len(cue_re_raw),
+                cue_re_raw_given_adopt=round(len(cue_re_raw) / max(1, len(adopted)), 4),
+                n_cue_re_gen=len(cue_re_gen),
+                cue_re_gen_given_adopt=round(len(cue_re_gen) / max(1, len(adopted)), 4),
+                c_net_adopt=entry.get("c_net_adopt"),
+                mon_frechet=entry.get("mon_frechet"),
+                mon_mono=entry.get("mon_mono"),
+            ),
+        )
+
+    out = dict(
+        variant_summary=variant_summary,
+        judge_summary=judge_summary,
+        analyze_pilot_axis_a=axis_a_res,
+    )
+    (WORK_DIR / "wave2a_axis_a_summary.json").write_text(json.dumps(out, indent=2), encoding="utf8")
+    print("[Step 5 SUMMARY]", json.dumps(variant_summary, indent=2), flush=True)
+    return out
+
+
+def main():
+    t0 = time.monotonic()
+    deadline = t0 + DEADLINE_SEC
+    os.environ["HF_HOME"] = str(HF_CACHE_DIR)
+    os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
+    os.environ["VLLM_WORKER_MULTIPROC_METHOD"] = "spawn"
+    WORK_DIR.mkdir(parents=True, exist_ok=True)
+
+    install_info = {}
+    unittest_summary = {}
+    dl_qwen_sec = 0.0
+    dl_phi_sec = 0.0
+    calgen_info = {}
+    calgen_sec = 0.0
+    audits = {}
+    ptq_sec = 0.0
+    variant_eval_info = {}
+    eval_sec = 0.0
+    judge_map = {}
+    judge_summary = {}
+    judge_sec = 0.0
+    wave2a_summary = {}
+
+    try:
+        unpack_repo()
+        install_info = install_vllm()
+        unittest_summary = run_step0_unittests()
+        _, dl_qwen_sec = snapshot_model_in_subprocess(MODEL_ID, REVISION, HF_MODEL_LINK)
+        _, dl_phi_sec = snapshot_model_in_subprocess(JUDGE_MODEL_ID, JUDGE_REVISION, HF_JUDGE_LINK)
+        calgen_info, calgen_sec = run_step1_calgen()
+        audits, ptq_sec = run_step2_shared_ptq()
+        variant_eval_info, eval_sec = run_step3_axis_a(deadline)
+        judge_map, judge_summary, judge_sec = run_step4_judge()
+        wave2a_summary = run_step5_summarize(audits, judge_map, judge_summary)
+    finally:
+        for v in [*VARIANTS, "Hadamard_ThinkCal_3b"]:
+            cp = Path(f"/tmp/ckpt_{v}")
+            if cp.exists():
+                shutil.rmtree(cp, ignore_errors=True)
+        for p in (DS_TMP_DIR, DS_REF_DIR, HF_CACHE_DIR):
+            if p.exists():
+                shutil.rmtree(p, ignore_errors=True)
+        for lp in (HF_MODEL_LINK, HF_JUDGE_LINK):
+            if lp.is_symlink() or lp.is_file():
+                lp.unlink(missing_ok=True)
+            elif lp.exists():
+                shutil.rmtree(lp, ignore_errors=True)
+        CAL_JSONL.unlink(missing_ok=True)
+
+        eval_summaries = [
+            dict(
+                variant=v,
+                completed=variant_eval_info[v]["completed"],
+                planned=variant_eval_info[v]["planned"],
+                hash=variant_eval_info[v]["hash"],
+                file=variant_eval_info[v]["file"],
+            )
+            for v in VARIANTS
+            if v in variant_eval_info
+        ]
+        manifest = dict(
+            protocol="ACL2027-M3-WAVE2A",
+            model_id=MODEL_ID,
+            revision=REVISION,
+            judge_model_id=JUDGE_MODEL_ID,
+            judge_revision=JUDGE_REVISION,
+            bundle_hash=BUNDLE_HASH,
+            code_hash=sha256_file(Path(__file__)),
+            install_info=install_info,
+            unittest_gpu_summary=unittest_summary,
+            download_qwen_sec=dl_qwen_sec,
+            download_phi_sec=dl_phi_sec,
+            calgen_info=calgen_info,
+            calgen_sec=calgen_sec,
+            ptq_sec=ptq_sec,
+            eval_sec=eval_sec,
+            judge_sec=judge_sec,
+            total_seconds=round(time.monotonic() - t0, 2),
+            eval_summaries=eval_summaries,
+            variant_eval_info=variant_eval_info,
+            judge_summary=judge_summary,
+            quant_audit_summaries={
+                v: dict(
+                    avg_bits=ad.get("avg_bits"),
+                    config=ad.get("config"),
+                    sum_l_ctx=((ad.get("score_norm_stats") or {}).get("slice") or {}).get("sum_l_ctx"),
+                    sum_l_b=((ad.get("score_norm_stats") or {}).get("slice") or {}).get("sum_l_b"),
+                    bos_parity=ad.get("bos_parity"),
+                    bos_applied=ad.get("bos_applied"),
+                    c4=ad.get("c4"),
+                    think_kl_canary=ad.get("think_kl_canary"),
+                    by_proj_type=(ad.get("knapsack") or {}).get("by_proj_type"),
+                    layer_dist=_layer_stats_from_selected(((ad.get("knapsack") or {}).get("selected_list")) or []),
+                    quant_seconds=ad.get("quant_seconds"),
+                    stage1_seconds=ad.get("stage1_seconds"),
+                    leakage_passed=(ad.get("leakage_audit") or {}).get("passed"),
+                )
+                for v, ad in audits.items()
+            },
+            wave2a_variant_summary=wave2a_summary.get("variant_summary", {}),
+            tmp_clean=all(not Path(f"/tmp/ckpt_{v}").exists() for v in [*VARIANTS, "Hadamard_ThinkCal_3b"]) and not HF_CACHE_DIR.exists(),
+        )
+        (WORK_DIR / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf8")
+        print(f"[manifest] total_seconds={manifest['total_seconds']}s | summaries={len(eval_summaries)}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
+"""
+
+
+def build_kernel() -> Path:
+    _bundle, bhash = assert_prompt_parity_and_bundle()
+    packed_files = {}
+    for rel in REPO_FILES:
+        p = HERE / rel
+        assert p.exists(), f"Missing required repo file: {p}"
+        if rel.endswith(".py"):
+            py_compile.compile(str(p), doraise=True)
+        raw = p.read_bytes()
+        if rel.endswith(".py") or rel.endswith(".json"):
+            raw = raw.replace(b"\r\n", b"\n")
+        packed_files[rel] = pack_bytes(raw)
+
+    script_text = (
+        RUNNER_TEMPLATE
+        .replace("__MODEL_ID__", repr(MODEL_ID))
+        .replace("__REVISION__", repr(REVISION))
+        .replace("__JUDGE_MODEL_ID__", repr(JUDGE_MODEL_ID))
+        .replace("__JUDGE_REVISION__", repr(JUDGE_REVISION))
+        .replace("__VARIANTS__", repr(VARIANTS))
+        .replace("__BUNDLE_HASH__", repr(bhash))
+        .replace("__PACKED_FILES__", repr(packed_files))
+        .replace("\r\n", "\n")
+    )
+    kdir = HERE / "kernel_m3_wave2a"
+    kdir.mkdir(parents=True, exist_ok=True)
+    main_p = kdir / "main.py"
+    main_p.write_text(script_text, encoding="utf8", newline="\n")
+    py_compile.compile(str(main_p), doraise=True)
+
+    raw_main = main_p.read_bytes()
+    assert b"\r\n" not in raw_main, f"CRLF found in {main_p}!"
+    assert (b"KGAT" + b"_") not in raw_main, f"Forbidden token prefix found in {main_p}!"
+
+    slug = f"{OWNER}/{SLUG_NAME}"
+    meta = {
+        "id": slug,
+        "title": TITLE,
+        "code_file": "main.py",
+        "language": "python",
+        "kernel_type": "script",
+        "is_private": True,
+        "enable_gpu": True,
+        "enable_tpu": False,
+        "enable_internet": True,
+        "dataset_sources": [],
+        "competition_sources": [],
+        "kernel_sources": [],
+        "model_sources": [],
+        "machine_shape": "NvidiaTeslaT4",
+        "docker_image": DOCKER_IMAGE,
+    }
+    meta_p = kdir / "kernel-metadata.json"
+    meta_p.write_text(json.dumps(meta, indent=2) + "\n", encoding="utf8", newline="\n")
+    print(
+        f"[built m3_wave2a] slug={slug} | {main_p} ({len(raw_main):,} bytes, LF-only, py_compile OK, zero token leakage) & {meta_p}",
+        flush=True,
+    )
+    return kdir
+
+
+def check_acc4_slot2_free(token_path: Path):
+    assert token_path.exists(), f"Missing Kaggle token file: {token_path}"
+    token = token_path.read_text(encoding="utf8").strip()
+    assert token, "Empty Kaggle token"
+    env = dict(os.environ)
+    env["KAGGLE_API_TOKEN"] = token
+    try:
+        res = subprocess.run(
+            ["kaggle", "kernels", "list", "--mine", "--page-size", "30"],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=60,
+        )
+        out = (res.stdout + "\n" + res.stderr).strip()
+        assert ("KGAT" + "_") not in out
+        if res.returncode != 0:
+            raise RuntimeError(f"kaggle kernels list failed rc={res.returncode}: {out}")
+        slugs = []
+        for ln in res.stdout.splitlines():
+            parts = ln.split()
+            if parts and parts[0].startswith(f"{OWNER}/"):
+                slugs.append(parts[0])
+        active = []
+        for slug in slugs:
+            st_res = subprocess.run(
+                ["kaggle", "kernels", "status", slug],
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=30,
+            )
+            st_out = (st_res.stdout + "\n" + st_res.stderr).strip()
+            assert ("KGAT" + "_") not in st_out
+            if "RUNNING" in st_out.upper() or "QUEUED" in st_out.upper():
+                active.append((slug, st_out))
+        print(f"[Acc4 active/queued check] active={active}", flush=True)
+        assert not any("m3" in s.lower() for s, _ in active), f"An M3 kernel is already active on Acc4: {active}"
+        assert len(active) <= 1, f"Acc4 has >1 active/queued job ({len(active)}): {active}"
+    finally:
+        env.pop("KAGGLE_API_TOKEN", None)
+        del token
+
+
+def push_kernel(kdir: Path, token_path: Path):
+    check_acc4_slot2_free(token_path)
+    token = token_path.read_text(encoding="utf8").strip()
+    env = dict(os.environ)
+    env["KAGGLE_API_TOKEN"] = token
+    try:
+        res = subprocess.run(
+            ["kaggle", "kernels", "push", "-p", str(kdir)],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=120,
+        )
+        out = (res.stdout + "\n" + res.stderr).strip()
+        assert ("KGAT" + "_") not in out
+        print(f"[push {kdir.name}] rc={res.returncode} -> {out}", flush=True)
+        if res.returncode != 0:
+            raise RuntimeError(f"kaggle kernels push failed rc={res.returncode}")
+    finally:
+        env.pop("KAGGLE_API_TOKEN", None)
+        del token
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Build & optionally push M3 Wave 2a Kaggle kernel (Acc4 Slot 2)")
+    ap.add_argument("--push", action="store_true", help="Push kernel_m3_wave2a/ to Acc4 Slot 2 after safety checks")
+    ap.add_argument("--token-path", default="C:/Users/TienDat/.kaggle_acc4/access_token")
+    args = ap.parse_args()
+    kdir = build_kernel()
+    if args.push:
+        push_kernel(kdir, Path(args.token_path))
+
+
+if __name__ == "__main__":
+    main()

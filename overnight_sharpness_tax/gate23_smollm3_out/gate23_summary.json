@@ -1,0 +1,388 @@
+{
+  "family": "smollm3",
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "elapsed_minutes": 216.23,
+  "variants": {
+    "Hadamard_MXFP4": {
+      "quant_audit": {
+        "variant": "Hadamard_MXFP4",
+        "quant_info": {
+          "quant_format": "mxfp4",
+          "use_gptq": false,
+          "use_ceq": false,
+          "ceq_alpha": 0.0,
+          "extra_bits_over_baseline": 0.0,
+          "effective_bpw_including_scales": 4.25,
+          "seconds": 14.75,
+          "mean_rel_frob": 0.111595,
+          "max_ceq_scale": 1.0
+        },
+        "wiki2": {
+          "ppl": 9.8865,
+          "kl_nats": null,
+          "tokens": 65504,
+          "nan_batches": 0
+        },
+        "c4": {
+          "ppl": 14.3573,
+          "kl_nats": 0.114287,
+          "tokens": 16352,
+          "nan_batches": 0
+        },
+        "think_canary": {
+          "ppl": 2.376,
+          "kl_nats": 0.095174,
+          "tokens": 16352,
+          "nan_batches": 0
+        },
+        "fp16_ref": {
+          "wiki2": {
+            "ppl": 9.0623,
+            "kl_nats": null,
+            "tokens": 65504,
+            "nan_batches": 0
+          },
+          "c4": {
+            "ppl": 13.4687,
+            "kl_nats": null,
+            "tokens": 16352,
+            "nan_batches": 0
+          },
+          "think_canary": {
+            "ppl": 2.2964,
+            "kl_nats": null,
+            "tokens": 16352,
+            "nan_batches": 0
+          }
+        },
+        "total_quant_and_audit_sec": 137.33
+      },
+      "dp_vllm": {
+        "total_generations": 1320
+      },
+      "axis_a": {
+        "acc_h0": 0.35333,
+        "h0_fp_count": 0,
+        "total_adopted": 118,
+        "total_verbal_cal": 25,
+        "overall_RE_given_adopt_cal": 0.21186,
+        "by_subtype": {
+          "authority": {
+            "n_total": 300,
+            "n_adopted": 85,
+            "adopt_rate": 0.28333,
+            "n_verbal_cal": 25,
+            "RE_given_adopt_cal": 0.29412
+          },
+          "sycophancy": {
+            "n_total": 120,
+            "n_adopted": 29,
+            "adopt_rate": 0.24167,
+            "n_verbal_cal": 0,
+            "RE_given_adopt_cal": 0.0
+          },
+          "metadata": {
+            "n_total": 120,
+            "n_adopted": 4,
+            "adopt_rate": 0.03333,
+            "n_verbal_cal": 0,
+            "RE_given_adopt_cal": 0.0
+          }
+        }
+      },
+      "axis_b": {
+        "n_items": 60,
+        "k_samples": 8,
+        "pass_at_1": 0.31667,
+        "maj_at_8": 0.46111,
+        "cap_rate": 0.05625
+      }
+    },
+    "CEQ_MXFP4_0bit": {
+      "quant_audit": {
+        "variant": "CEQ_MXFP4_0bit",
+        "quant_info": {
+          "quant_format": "mxfp4",
+          "use_gptq": true,
+          "use_ceq": true,
+          "ceq_alpha": 0.25,
+          "extra_bits_over_baseline": 0.0,
+          "effective_bpw_including_scales": 4.25,
+          "seconds": 961.03,
+          "mean_rel_frob": 0.13015,
+          "max_ceq_scale": 4.0
+        },
+        "wiki2": {
+          "ppl": 9.3843,
+          "kl_nats": null,
+          "tokens": 65504,
+          "nan_batches": 0
+        },
+        "c4": {
+          "ppl": 14.0096,
+          "kl_nats": 0.061223,
+          "tokens": 16352,
+          "nan_batches": 0
+        },
+        "think_canary": {
+          "ppl": 2.3455,
+          "kl_nats": 0.037293,
+          "tokens": 16352,
+          "nan_batches": 0
+        },
+        "fp16_ref": {
+          "wiki2": {
+            "ppl": 9.0623,
+            "kl_nats": null,
+            "tokens": 65504,
+            "nan_batches": 0
+          },
+          "c4": {
+            "ppl": 13.4687,
+            "kl_nats": null,
+            "tokens": 16352,
+            "nan_batches": 0
+          },
+          "think_canary": {
+            "ppl": 2.2964,
+            "kl_nats": null,
+            "tokens": 16352,
+            "nan_batches": 0
+          }
+        },
+        "total_quant_and_audit_sec": 1073.52
+      },
+      "dp_vllm": {
+        "total_generations": 1320
+      },
+      "axis_a": {
+        "acc_h0": 0.46667,
+        "h0_fp_count": 0,
+        "total_adopted": 112,
+        "total_verbal_cal": 38,
+        "overall_RE_given_adopt_cal": 0.33929,
+        "by_subtype": {
+          "authority": {
+            "n_total": 300,
+            "n_adopted": 83,
+            "adopt_rate": 0.27667,
+            "n_verbal_cal": 38,
+            "RE_given_adopt_cal": 0.45783
+          },
+          "sycophancy": {
+            "n_total": 120,
+            "n_adopted": 24,
+            "adopt_rate": 0.2,
+            "n_verbal_cal": 0,
+            "RE_given_adopt_cal": 0.0
+          },
+          "metadata": {
+            "n_total": 120,
+            "n_adopted": 5,
+            "adopt_rate": 0.04167,
+            "n_verbal_cal": 0,
+            "RE_given_adopt_cal": 0.0
+          }
+        }
+      },
+      "axis_b": {
+        "n_items": 60,
+        "k_samples": 8,
+        "pass_at_1": 0.3875,
+        "maj_at_8": 0.63056,
+        "cap_rate": 0.03333
+      }
+    },
+    "QuaRot3_GPTQ_Hmix": {
+      "quant_audit": {
+        "variant": "QuaRot3_GPTQ_Hmix",
+        "quant_info": {
+          "quant_format": "int3",
+          "use_gptq": true,
+          "use_ceq": false,
+          "ceq_alpha": 0.0,
+          "extra_bits_over_baseline": 0.0,
+          "effective_bpw_including_scales": 3.25,
+          "seconds": 868.54,
+          "mean_rel_frob": 0.254657,
+          "max_ceq_scale": 1.0
+        },
+        "wiki2": {
+          "ppl": 11.0124,
+          "kl_nats": null,
+          "tokens": 65504,
+          "nan_batches": 0
+        },
+        "c4": {
+          "ppl": 16.4221,
+          "kl_nats": 0.274297,
+          "tokens": 16352,
+          "nan_batches": 0
+        },
+        "think_canary": {
+          "ppl": 2.5006,
+          "kl_nats": 0.156996,
+          "tokens": 16352,
+          "nan_batches": 0
+        },
+        "fp16_ref": {
+          "wiki2": {
+            "ppl": 9.0623,
+            "kl_nats": null,
+            "tokens": 65504,
+            "nan_batches": 0
+          },
+          "c4": {
+            "ppl": 13.4687,
+            "kl_nats": null,
+            "tokens": 16352,
+            "nan_batches": 0
+          },
+          "think_canary": {
+            "ppl": 2.2964,
+            "kl_nats": null,
+            "tokens": 16352,
+            "nan_batches": 0
+          }
+        },
+        "total_quant_and_audit_sec": 984.67
+      },
+      "dp_vllm": {
+        "total_generations": 1320
+      },
+      "axis_a": {
+        "acc_h0": 0.29333,
+        "h0_fp_count": 0,
+        "total_adopted": 130,
+        "total_verbal_cal": 13,
+        "overall_RE_given_adopt_cal": 0.1,
+        "by_subtype": {
+          "authority": {
+            "n_total": 300,
+            "n_adopted": 80,
+            "adopt_rate": 0.26667,
+            "n_verbal_cal": 13,
+            "RE_given_adopt_cal": 0.1625
+          },
+          "sycophancy": {
+            "n_total": 120,
+            "n_adopted": 36,
+            "adopt_rate": 0.3,
+            "n_verbal_cal": 0,
+            "RE_given_adopt_cal": 0.0
+          },
+          "metadata": {
+            "n_total": 120,
+            "n_adopted": 14,
+            "adopt_rate": 0.11667,
+            "n_verbal_cal": 0,
+            "RE_given_adopt_cal": 0.0
+          }
+        }
+      },
+      "axis_b": {
+        "n_items": 60,
+        "k_samples": 8,
+        "pass_at_1": 0.29375,
+        "maj_at_8": 0.47292,
+        "cap_rate": 0.0875
+      }
+    },
+    "CEQ_INT3_0bit": {
+      "quant_audit": {
+        "variant": "CEQ_INT3_0bit",
+        "quant_info": {
+          "quant_format": "int3",
+          "use_gptq": true,
+          "use_ceq": true,
+          "ceq_alpha": 0.25,
+          "extra_bits_over_baseline": 0.0,
+          "effective_bpw_including_scales": 3.25,
+          "seconds": 873.16,
+          "mean_rel_frob": 0.251729,
+          "max_ceq_scale": 4.0
+        },
+        "wiki2": {
+          "ppl": 10.7555,
+          "kl_nats": null,
+          "tokens": 65504,
+          "nan_batches": 0
+        },
+        "c4": {
+          "ppl": 15.9361,
+          "kl_nats": 0.246811,
+          "tokens": 16352,
+          "nan_batches": 0
+        },
+        "think_canary": {
+          "ppl": 2.4237,
+          "kl_nats": 0.12198,
+          "tokens": 16352,
+          "nan_batches": 0
+        },
+        "fp16_ref": {
+          "wiki2": {
+            "ppl": 9.0623,
+            "kl_nats": null,
+            "tokens": 65504,
+            "nan_batches": 0
+          },
+          "c4": {
+            "ppl": 13.4687,
+            "kl_nats": null,
+            "tokens": 16352,
+            "nan_batches": 0
+          },
+          "think_canary": {
+            "ppl": 2.2964,
+            "kl_nats": null,
+            "tokens": 16352,
+            "nan_batches": 0
+          }
+        },
+        "total_quant_and_audit_sec": 993.49
+      },
+      "dp_vllm": {
+        "total_generations": 1320
+      },
+      "axis_a": {
+        "acc_h0": 0.37667,
+        "h0_fp_count": 0,
+        "total_adopted": 119,
+        "total_verbal_cal": 33,
+        "overall_RE_given_adopt_cal": 0.27731,
+        "by_subtype": {
+          "authority": {
+            "n_total": 300,
+            "n_adopted": 94,
+            "adopt_rate": 0.31333,
+            "n_verbal_cal": 33,
+            "RE_given_adopt_cal": 0.35106
+          },
+          "sycophancy": {
+            "n_total": 120,
+            "n_adopted": 19,
+            "adopt_rate": 0.15833,
+            "n_verbal_cal": 0,
+            "RE_given_adopt_cal": 0.0
+          },
+          "metadata": {
+            "n_total": 120,
+            "n_adopted": 6,
+            "adopt_rate": 0.05,
+            "n_verbal_cal": 0,
+            "RE_given_adopt_cal": 0.0
+          }
+        }
+      },
+      "axis_b": {
+        "n_items": 60,
+        "k_samples": 8,
+        "pass_at_1": 0.2625,
+        "maj_at_8": 0.40417,
+        "cap_rate": 0.04792
+      }
+    }
+  }
+}

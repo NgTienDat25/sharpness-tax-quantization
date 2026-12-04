@@ -1,0 +1,30 @@
+{
+  "model_id": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+  "gate_tag": "base",
+  "total_seconds": 10899.54,
+  "eval_summaries": [
+    {
+      "variant": "FP16",
+      "hash": "0148a4a615bc1d43529944547ce19a66efee1dd8c731d00e7fbeb3171a973529",
+      "load_sec": 114.92,
+      "gen_sec": 4102.92,
+      "completed": 560,
+      "planned": 560,
+      "total_new_tokens": 395149,
+      "tok_per_sec": 96.31,
+      "garble": 3
+    },
+    {
+      "variant": "Wiki_GPTQ3",
+      "hash": "a401d8428f6085f23ce4c4f8ad967ea71db83f7135be085de492c1b1c262fc42",
+      "load_sec": 116.46,
+      "gen_sec": 3623.24,
+      "completed": 560,
+      "planned": 560,
+      "total_new_tokens": 331845,
+      "tok_per_sec": 91.59,
+      "garble": 19
+    }
+  ]
+}

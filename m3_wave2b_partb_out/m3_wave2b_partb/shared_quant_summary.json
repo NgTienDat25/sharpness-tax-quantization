@@ -1,0 +1,102 @@
+{
+  "shared_stage1_seconds": 1085.46,
+  "total_suite_seconds": 1753.75,
+  "variants": {
+    "AttrSurgical_Signed_NP_B10": {
+      "avg_bits": 3.6495,
+      "c4": {
+        "ppl": 21.0053,
+        "kl_nats": 0.227213,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.107,
+        "kl_nats": 0.062924,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 245,
+        "mlp.gate_proj": 37,
+        "mlp.up_proj": 36,
+        "self_attn.k_proj": 27,
+        "self_attn.o_proj": 99,
+        "self_attn.q_proj": 11,
+        "self_attn.v_proj": 99
+      },
+      "selected_count": 554,
+      "sum_l_ctx": 103.775972,
+      "sum_l_b": 30297.136445,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 16,
+        "loc_ablation_mode": "neutral_prefix",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      }
+    },
+    "AttrSurgical_Signed_B10": {
+      "avg_bits": 3.6495,
+      "c4": {
+        "ppl": 20.5133,
+        "kl_nats": 0.218849,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0844,
+        "kl_nats": 0.059377,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 236,
+        "mlp.gate_proj": 32,
+        "mlp.up_proj": 45,
+        "self_attn.k_proj": 38,
+        "self_attn.o_proj": 66,
+        "self_attn.q_proj": 17,
+        "self_attn.v_proj": 120
+      },
+      "selected_count": 554,
+      "sum_l_ctx": 1304.436879,
+      "sum_l_b": 30297.136445,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      }
+    }
+  }
+}

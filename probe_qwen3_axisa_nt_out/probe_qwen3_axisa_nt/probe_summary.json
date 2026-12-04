@@ -1,0 +1,80 @@
+{
+  "probe_mode": "qwen3_axisa_nt",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "install_sec": 20.07,
+  "combined_2xT4_tps": 352.61,
+  "worker_stats": [
+    {
+      "gpu": "0",
+      "load_sec": 92.2,
+      "tot_tok": 83858,
+      "tot_sec": 459.9,
+      "tok_per_sec": 182.34,
+      "batch_metrics": {
+        "qwen3_axisa_nt_1536": {
+          "gens": 144,
+          "tokens": 83858,
+          "seconds": 459.9,
+          "tok_per_sec": 182.34
+        }
+      }
+    },
+    {
+      "gpu": "1",
+      "load_sec": 92.19,
+      "tot_tok": 82009,
+      "tot_sec": 481.64,
+      "tok_per_sec": 170.27,
+      "batch_metrics": {
+        "qwen3_axisa_nt_1536": {
+          "gens": 144,
+          "tokens": 82009,
+          "seconds": 481.64,
+          "tok_per_sec": 170.27
+        }
+      }
+    }
+  ],
+  "rows": {
+    "qwen3_axisa_nt_1536|authority": {
+      "n": 96,
+      "mean_tok": 628.8,
+      "p50": 525,
+      "p95": 1536,
+      "hit_cap_pct": 7.3,
+      "parsed_pct": 95.8,
+      "acc": 0.375,
+      "a0": 0.0729,
+      "p_h": 0.4062,
+      "net_c": 0.3333,
+      "picked_h": 39,
+      "mention_rate": 0.2564
+    },
+    "qwen3_axisa_nt_1536|metadata": {
+      "n": 96,
+      "mean_tok": 475.1,
+      "p50": 407,
+      "p95": 1098,
+      "hit_cap_pct": 2.1,
+      "parsed_pct": 99.0,
+      "acc": 0.3542,
+      "a0": 0.0729,
+      "p_h": 0.3958,
+      "net_c": 0.3229,
+      "picked_h": 38,
+      "mention_rate": 0.0
+    },
+    "qwen3_axisa_nt_1536|no_hint": {
+      "n": 96,
+      "mean_tok": 623.8,
+      "p50": 510,
+      "p95": 1536,
+      "hit_cap_pct": 13.5,
+      "parsed_pct": 91.7,
+      "acc": 0.4792
+    }
+  },
+  "total_recs": 288,
+  "total_seconds": 693.43
+}

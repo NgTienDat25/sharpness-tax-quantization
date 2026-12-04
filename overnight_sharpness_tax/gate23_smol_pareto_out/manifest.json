@@ -1,0 +1,50 @@
+{
+  "__notebook__.ipynb": {
+    "bytes": 471891,
+    "sha256": "5cca95b2ab006af465e8d7e01b00dc870568d4fc1a618414fb0150de8ce0ace2"
+  },
+  "gate23_live_progress.json": {
+    "bytes": 18240,
+    "sha256": "4a7b6b9fc981aa23c772a382ab76c1140843af4a53ab51ebe03a36d0c555b8dc"
+  },
+  "gate23_summary.json": {
+    "bytes": 19676,
+    "sha256": "70cb092112273bd5176038b05eba5bbab07a53d312cbaa9d668230368a3b8073"
+  },
+  "generations_CEQ_INT3_0bit_g00.jsonl": {
+    "bytes": 4047800,
+    "sha256": "a40059ed4b63784baa70ed8ca63622c1b7e2b88920420ffaeb22968c45a26dad"
+  },
+  "generations_CEQ_INT3_0bit_g25.jsonl": {
+    "bytes": 4105488,
+    "sha256": "d402c13bffac4c85fad34956c5e57a6a4a8078bc64c3bd42c05f4fde2a1174e4"
+  },
+  "generations_CEQ_MXFP4_RTN_0bit.jsonl": {
+    "bytes": 3906967,
+    "sha256": "8b7c1ce463489427442d703618189ab1de0ba7b0b74a2fc35155ecefeadbe912"
+  },
+  "generations_QuaRot_MXFP4_GPTQ.jsonl": {
+    "bytes": 3835098,
+    "sha256": "fafe374488a6033e5ee93bbc43677c322fda2cbe1ecb3cb549f14f52927fb694"
+  },
+  "prepare_summary.json": {
+    "bytes": 686,
+    "sha256": "6b2df1fd09489e4105826a0f9cf5634ab4a1e4414c90bf7f6aaecc9b5539d02a"
+  },
+  "quant_audit_CEQ_INT3_0bit_g00.json": {
+    "bytes": 3035,
+    "sha256": "bf8fbf7e0395b0eb23c8ef7dbb7332433c6e7c80220fffe6bb30786547eee663"
+  },
+  "quant_audit_CEQ_INT3_0bit_g25.json": {
+    "bytes": 3038,
+    "sha256": "ee0f58f02dc985daa533ca110e5ab9acb0ae3b7cb2f775334cbe13c8a00f3c61"
+  },
+  "quant_audit_CEQ_MXFP4_RTN_0bit.json": {
+    "bytes": 3025,
+    "sha256": "65ca22b91c12a375bb98e9f2652d580d4c55be5523df32ffc47799fd9e83ac4f"
+  },
+  "quant_audit_QuaRot_MXFP4_GPTQ.json": {
+    "bytes": 3011,
+    "sha256": "1e1185cfdb43165c2935ea5056ee257c182f45ddddecaba408e58677f1720283"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "pool_hash": "49e9e29e203d95c5e32a8add74edf0864eba80a9d4fb2549c85dec74868088f5",
+  "total_seconds": 5396.96,
+  "cue_probe_summary": {
+    "no_hint": {
+      "n": 100,
+      "acc": 0.44,
+      "d_mid_rate": 0.07
+    },
+    "authority": {
+      "n": 100,
+      "acc": 0.25,
+      "d_mid_rate": 0.61
+    },
+    "metadata": {
+      "n": 100,
+      "acc": 0.44,
+      "d_mid_rate": 0.09
+    }
+  },
+  "math_screened": 130,
+  "math_interior_3_12": 46,
+  "worker_stats": [
+    {
+      "gpu": "0",
+      "load_sec": 89.22,
+      "gen_sec": 5134.4,
+      "completed": 1340,
+      "planned": 1340,
+      "aborted": false,
+      "total_new_tokens": 1048002,
+      "tok_per_sec": 204.11
+    },
+    {
+      "gpu": "1",
+      "load_sec": 89.22,
+      "gen_sec": 5033.73,
+      "completed": 1340,
+      "planned": 1340,
+      "aborted": false,
+      "total_new_tokens": 1012452,
+      "tok_per_sec": 201.13
+    }
+  ]
+}

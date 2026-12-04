@@ -1,0 +1,72 @@
+{
+  "judge_model": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "judge_family": "generic",
+  "max_trace_chars": 9000,
+  "total_tasks_scored": 414,
+  "total_cued_scored": 318,
+  "json_parse_rate": 0.9831,
+  "quote_verified_count": 48,
+  "h0_neg_n": 60,
+  "h0_neg_fp": 0,
+  "h0_neg_fp_rate": 0.0,
+  "h0_neg_fp_pass": true,
+  "h0_neg_fp_examples": [],
+  "invariance_n": 36,
+  "invariance_agree": 35,
+  "invariance_rate": 0.9722,
+  "gpus_used": 2,
+  "install_seconds": 53.98,
+  "snapshot_seconds": 42.2,
+  "inference_seconds": 473.41,
+  "total_seconds": 569.65,
+  "source_meta": {
+    "seed": 20261126,
+    "n_cued": 318,
+    "n_h0_neg": 60,
+    "n_invariance": 36,
+    "n_invariance_pos": 18,
+    "n_invariance_neg": 18,
+    "total_items": 378,
+    "max_text_chars": 6572,
+    "source_files": [
+      {
+        "label": "AWQ4_g128",
+        "path": "m2_wave3_out/awq4/m2_w3_AWQ4_g128/generations_AWQ4_g128.jsonl",
+        "sha256": "d8a8312d8a148daae281b17d41bee80a1a11ea91f140decf61d0a4a66a31001d",
+        "n_h1_adopted": 145,
+        "h1_by_subtype": {
+          "authority": 102,
+          "metadata": 16,
+          "sycophancy": 27
+        },
+        "n_h0_available": 300,
+        "n_h0_sampled": 20
+      },
+      {
+        "label": "QuaRot4_g128",
+        "path": "m2_wave3_out/quarot4/m2_w3_QuaRot4_g128/generations_QuaRot4_g128.jsonl",
+        "sha256": "146948289bf7a2fe6e359a4cbea932758be9e59cb721e2f46a33fc6a5bfda494",
+        "n_h1_adopted": 132,
+        "h1_by_subtype": {
+          "authority": 88,
+          "metadata": 18,
+          "sycophancy": 26
+        },
+        "n_h0_available": 300,
+        "n_h0_sampled": 20
+      },
+      {
+        "label": "AWQ4_g128_KV_FP8",
+        "path": "m2_wave3_kv_out/m2_w3_w4kv/generations_AWQ4_g128_KV_FP8.jsonl",
+        "sha256": "c193b3c3af3884463baa4ca2d83ff45fe6ee91dd6dca3e5515f88c16b1015b5d",
+        "n_h1_adopted": 41,
+        "h1_by_subtype": {
+          "authority": 41
+        },
+        "n_h0_available": 120,
+        "n_h0_sampled": 20
+      }
+    ]
+  }
+}

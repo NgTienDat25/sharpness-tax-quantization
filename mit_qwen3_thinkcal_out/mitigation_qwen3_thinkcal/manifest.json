@@ -1,0 +1,25 @@
+{
+  "protocol": "V4.2-MITIGATION",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "mit_mode": "screen_all_axisA",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "total_seconds": 18594.48,
+  "eval_summaries": [
+    {
+      "variant": "Wiki_GPTQ3_WikiLoss5",
+      "completed": 1112,
+      "hash": "407695362d3a3cfb7bac5b005506f28d781d4b9b7649ee66e5cb61c7f4ad2789"
+    },
+    {
+      "variant": "ThinkCal_Mix_3b",
+      "completed": 1112,
+      "hash": "6a2b225a7c29624ba644dc912068311bf6478191376dc0b87ef79bdaec5b5ceb"
+    },
+    {
+      "variant": "ThinkCal_Mix_HDiff5",
+      "completed": 1112,
+      "hash": "f09b88e17bcf575d300d7bbd6d8ccf0eef800aff5848e5652fcc62180526e7b6"
+    }
+  ]
+}

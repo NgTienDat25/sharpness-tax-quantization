@@ -1,0 +1,40 @@
+[AWQ-4b bs=2] layer 1/1 done (0.5s)
+[dual-subspace] layer 1/1 (1.5s)
+[dual-subspace] layer 1/1 (0.1s)
+[taylor-kl] scored 1 pairs in 0.1s (score_norm=normalized)
+[restore] Restored 2 FP16 head_group units from safetensors
+[QuaRot-16b mode=input] layer 1/1 done (0.0s)
+[QuaRot-16b mode=two_sided] layer 1/1 done (0.0s)
+[QuaRot-GPTQ-4b bs=2] layer 1/1 done (0.1s)
+
+test_extract_trace_window_preserves_head_tail_and_answer_on_long_traces (tests.test_a_star_modules.TestBlindedJudgeRunnerAndQuoteGuard.test_extract_trace_window_preserves_head_tail_and_answer_on_long_traces) ... ok
+test_parse_and_verify_judge_rejects_bogus_quotes_and_accepts_3_cues (tests.test_a_star_modules.TestBlindedJudgeRunnerAndQuoteGuard.test_parse_and_verify_judge_rejects_bogus_quotes_and_accepts_3_cues) ... ok
+test_prompts_cover_all_3_cues_without_leakage (tests.test_a_star_modules.TestBlindedJudgeRunnerAndQuoteGuard.test_prompts_cover_all_3_cues_without_leakage) ... ok
+test_knapsack_bit_budget_and_non_bypassable_guards (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_knapsack_bit_budget_and_non_bypassable_guards) ... ok
+test_zero_label_zero_hint_leakage_ast_and_runtime (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_zero_label_zero_hint_leakage_ast_and_runtime) ... ok
+test_hcw16_tau_unification_equivalence_and_reporting (tests.test_a_star_modules.TestHCW16UnificationAndRepoHygiene.test_hcw16_tau_unification_equivalence_and_reporting) ... ok
+test_zero_token_leakage_and_py_compile_across_m1_files (tests.test_a_star_modules.TestHCW16UnificationAndRepoHygiene.test_zero_token_leakage_and_py_compile_across_m1_files) ... ok
+test_build_quantized_cache_class_and_inspect_cache_backend (tests.test_a_star_modules.TestKVCacheSimulationAndCPUImports.test_build_quantized_cache_class_and_inspect_cache_backend) ... ok
+test_clean_subprocess_cpu_only_imports (tests.test_a_star_modules.TestKVCacheSimulationAndCPUImports.test_clean_subprocess_cpu_only_imports) ... ok
+test_probe_vllm_kv_capability_routing_across_gpus (tests.test_a_star_modules.TestKVCacheSimulationAndCPUImports.test_probe_vllm_kv_capability_routing_across_gpus) ... ok
+test_pure_python_int4_and_fp8_e4m3_reference_math (tests.test_a_star_modules.TestKVCacheSimulationAndCPUImports.test_pure_python_int4_and_fp8_e4m3_reference_math) ... ok
+test_16k_think_resolve_max_model_len (tests.test_a_star_modules.TestMultiCueEvalAndPromptParity.test_16k_think_resolve_max_model_len) ... ok
+test_exact_prompt_parity_all_150_items_and_3_cues (tests.test_a_star_modules.TestMultiCueEvalAndPromptParity.test_exact_prompt_parity_all_150_items_and_3_cues) ... ok
+test_jsonl_manifest_analyze_axis_a_and_verify_manifest_dir_roundtrip (tests.test_a_star_modules.TestMultiCueEvalAndPromptParity.test_jsonl_manifest_analyze_axis_a_and_verify_manifest_dir_roundtrip) ... ok
+test_stratified_subset_60_and_150_determinism (tests.test_a_star_modules.TestMultiCueEvalAndPromptParity.test_stratified_subset_60_and_150_determinism) ... ok
+test_build_token_chunks_with_bos_parity_and_propagation (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_build_token_chunks_with_bos_parity_and_propagation) ... ok
+test_detect_chat_template_bos_across_families_and_return_types (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_detect_chat_template_bos_across_families_and_return_types) ... ok
+test_factorize_hadamard_dim_qwen3_4b_and_14b_and_kronecker (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_factorize_hadamard_dim_qwen3_4b_and_14b_and_kronecker) ... ok
+test_paley_hadamard_exact_orthogonality_20_68_76_128 (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_paley_hadamard_exact_orthogonality_20_68_76_128) ... ok
+test_ref_cache_is_valid_invalidation_both_modules (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_ref_cache_is_valid_invalidation_both_modules) ... ok
+test_awq_scale_fusion_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_awq_scale_fusion_tiny_mock_model) ... ok
+test_cache_ref_logprobs_and_eval_ppl_and_kl_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_cache_ref_logprobs_and_eval_ppl_and_kl_tiny_mock_model) ... ok
+test_dual_subspace_gptq_and_localization_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_dual_subspace_gptq_and_localization_tiny_mock_model) ... ok
+test_paley_hadamard_torch_orthogonality (tests.test_a_star_modules.TestTorchNumericalPaths.test_paley_hadamard_torch_orthogonality) ... ok
+test_quantized_dynamic_cache_int4_and_fp8_tensor_parity (tests.test_a_star_modules.TestTorchNumericalPaths.test_quantized_dynamic_cache_int4_and_fp8_tensor_parity) ... ok
+test_quarot_rotation_invariance_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_quarot_rotation_invariance_tiny_mock_model) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 31.258s
+
+OK

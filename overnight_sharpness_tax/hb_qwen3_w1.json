@@ -1,0 +1,12 @@
+{
+  "elapsed_min": 111.67,
+  "poll": 74,
+  "kernels": {
+    "luellthevawreak/icml27-sharpness-tax-w1-qwen3-4b": {
+      "ref": "luellthevawreak/icml27-sharpness-tax-w1-qwen3-4b",
+      "status": "KernelWorkerStatus.RUNNING",
+      "failure_message": "",
+      "checked_at_epoch": 1796334870.8982418
+    }
+  }
+}

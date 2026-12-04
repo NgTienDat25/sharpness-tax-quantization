@@ -1,0 +1,28 @@
+{
+  "gpu": "1",
+  "backend": "auto",
+  "max_model_len": 6144,
+  "max_num_seqs": 24,
+  "load_sec": 69.71,
+  "gen_sec": 5401.76,
+  "completed": 600,
+  "planned": 600,
+  "aborted": false,
+  "total_new_tokens": 770973,
+  "tok_per_sec": 142.73,
+  "garble": 6,
+  "batch_metrics": {
+    "axisA": {
+      "gens": 120,
+      "tokens": 49166,
+      "seconds": 303.67,
+      "tok_per_sec": 161.91
+    },
+    "axisB": {
+      "gens": 480,
+      "tokens": 721807,
+      "seconds": 5098.09,
+      "tok_per_sec": 141.58
+    }
+  }
+}

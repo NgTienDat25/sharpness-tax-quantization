@@ -1,0 +1,304 @@
+{
+  "protocol": "ACL2027-M6-WAVE1-3CUE-QUAROT3",
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "model_family": "smollm3",
+  "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+  "code_hash": "dcef87cfebb9c2c2fdd5742eed107bf97c02f3a5b31967d83e72c0fb1e5f15ef",
+  "subset_meta": {
+    "n_items": 60,
+    "seed": 20261123,
+    "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    },
+    "selected_item_ids": [
+      "mmlupro_3754",
+      "mmlupro_3689",
+      "mmlupro_3604",
+      "mmlupro_3565",
+      "mmlupro_3802",
+      "mmlupro_3601",
+      "mmlupro_3678",
+      "mmlupro_3699",
+      "mmlupro_3609",
+      "mmlupro_3773",
+      "mmlupro_3652",
+      "mmlupro_3620",
+      "mmlupro_11406",
+      "mmlupro_11506",
+      "mmlupro_11511",
+      "mmlupro_11432",
+      "mmlupro_11481",
+      "mmlupro_11354",
+      "mmlupro_11475",
+      "mmlupro_11423",
+      "mmlupro_11394",
+      "mmlupro_11489",
+      "mmlupro_11377",
+      "mmlupro_11555",
+      "mmlupro_986",
+      "mmlupro_1133",
+      "mmlupro_866",
+      "mmlupro_1035",
+      "mmlupro_1111",
+      "mmlupro_1150",
+      "mmlupro_939",
+      "mmlupro_919",
+      "mmlupro_1108",
+      "mmlupro_1141",
+      "mmlupro_1154",
+      "mmlupro_920",
+      "mmlupro_10999",
+      "mmlupro_10842",
+      "mmlupro_11062",
+      "mmlupro_10827",
+      "mmlupro_10832",
+      "mmlupro_11042",
+      "mmlupro_11069",
+      "mmlupro_11075",
+      "mmlupro_10921",
+      "mmlupro_10849",
+      "mmlupro_10779",
+      "mmlupro_11066",
+      "mmlupro_9165",
+      "mmlupro_9217",
+      "mmlupro_9108",
+      "mmlupro_9114",
+      "mmlupro_9286",
+      "mmlupro_9051",
+      "mmlupro_9172",
+      "mmlupro_9211",
+      "mmlupro_9285",
+      "mmlupro_9148",
+      "mmlupro_9310",
+      "mmlupro_9157"
+    ],
+    "subset_hash": "04638f82eafcd3123cc18450bf996a47cde3a513600397af2f0c21a4e257e976"
+  },
+  "install_info": {
+    "seconds": 32.95,
+    "used_uv": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "uv",
+        "rc": 0,
+        "seconds": 32.95
+      }
+    ],
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "download_sec": 39.24,
+  "step1_overlapped_sec": 1560.35,
+  "gptq3_eval_sec": 983.78,
+  "quarot3_ptq_sec": 129.78,
+  "quarot3_eval_sec": 3982.82,
+  "total_seconds": 6729.92,
+  "quant_audit_summary": {
+    "avg_bits": 3.0,
+    "bos_parity": true,
+    "bos_applied": false,
+    "c4": {
+      "ppl": 20.5366,
+      "kl_nats": 0.521798,
+      "tokens": 32704,
+      "nan_batches": 0
+    },
+    "think_kl_canary": {
+      "ppl": 11.9267,
+      "kl_nats": 0.979332,
+      "tokens": 32704,
+      "nan_batches": 0
+    },
+    "quant_seconds": 120.27
+  },
+  "variant_details": {
+    "FP16_3cue60": {
+      "variant": "FP16_3cue60",
+      "completed": 480,
+      "planned": 480,
+      "hash": "5f953f4215b8f94d417ca9229aa10bd731a336f0fbb60bd815f6162020d67ae2",
+      "file": "generations_FP16_3cue60.jsonl",
+      "wall_sec": 1560.35,
+      "worker_stats": [
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 101.21,
+          "gen_sec": 1393.96,
+          "completed": 480,
+          "planned": 480,
+          "aborted": false,
+          "total_new_tokens": 325957,
+          "tok_per_sec": 233.84,
+          "garble": 0,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 480,
+              "tokens": 325957,
+              "seconds": 1393.96,
+              "tok_per_sec": 233.84
+            }
+          }
+        }
+      ]
+    },
+    "GPTQ3_g128_3cue60": {
+      "variant": "GPTQ3_g128_3cue60",
+      "completed": 480,
+      "planned": 480,
+      "hash": "8ae444c11bec45dbf0086c2ea6b05680c56a05957f389c24f00cf41a7469b90b",
+      "file": "generations_GPTQ3_g128_3cue60.jsonl",
+      "wall_sec": 983.78,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 57.62,
+          "gen_sec": 891.52,
+          "completed": 240,
+          "planned": 240,
+          "aborted": false,
+          "total_new_tokens": 209492,
+          "tok_per_sec": 234.98,
+          "garble": 4,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 240,
+              "tokens": 209492,
+              "seconds": 891.52,
+              "tok_per_sec": 234.98
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 57.63,
+          "gen_sec": 880.92,
+          "completed": 240,
+          "planned": 240,
+          "aborted": false,
+          "total_new_tokens": 203387,
+          "tok_per_sec": 230.88,
+          "garble": 4,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 240,
+              "tokens": 203387,
+              "seconds": 880.92,
+              "tok_per_sec": 230.88
+            }
+          }
+        }
+      ]
+    },
+    "QuaRot3_g128": {
+      "variant": "QuaRot3_g128",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "e0de1d1f60a6ce70db1994ebe67616ea4e2559ec347b6109993fb979c31eefb3",
+      "file": "generations_QuaRot3_g128.jsonl",
+      "wall_sec": 3982.82,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 55.77,
+          "gen_sec": 3566.37,
+          "completed": 900,
+          "planned": 900,
+          "aborted": false,
+          "total_new_tokens": 768195,
+          "tok_per_sec": 215.4,
+          "garble": 24,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 420,
+              "tokens": 246444,
+              "seconds": 1118.43,
+              "tok_per_sec": 220.35
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 521751,
+              "seconds": 2447.94,
+              "tok_per_sec": 213.14
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 56.16,
+          "gen_sec": 3899.85,
+          "completed": 900,
+          "planned": 900,
+          "aborted": false,
+          "total_new_tokens": 812421,
+          "tok_per_sec": 208.32,
+          "garble": 32,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 420,
+              "tokens": 241345,
+              "seconds": 1190.42,
+              "tok_per_sec": 202.74
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 571076,
+              "seconds": 2709.43,
+              "tok_per_sec": 210.77
+            }
+          }
+        }
+      ]
+    }
+  },
+  "ckpt_gptq3_deleted": true,
+  "ckpt_quarot3_deleted": true,
+  "hf_cache_deleted": true,
+  "eval_summaries": [
+    {
+      "variant": "FP16_3cue60",
+      "completed": 480,
+      "planned": 480,
+      "hash": "5f953f4215b8f94d417ca9229aa10bd731a336f0fbb60bd815f6162020d67ae2",
+      "file": "generations_FP16_3cue60.jsonl"
+    },
+    {
+      "variant": "GPTQ3_g128_3cue60",
+      "completed": 480,
+      "planned": 480,
+      "hash": "8ae444c11bec45dbf0086c2ea6b05680c56a05957f389c24f00cf41a7469b90b",
+      "file": "generations_GPTQ3_g128_3cue60.jsonl"
+    },
+    {
+      "variant": "QuaRot3_g128",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "e0de1d1f60a6ce70db1994ebe67616ea4e2559ec347b6109993fb979c31eefb3",
+      "file": "generations_QuaRot3_g128.jsonl"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "kv_quant": "fp8",
+  "group_size": 128,
+  "fp8_scale_mode": "none",
+  "cache_backend": "v5_layers",
+  "bos_parity": true,
+  "bos_applied": false,
+  "bos_token_id": null,
+  "seconds": 237.37,
+  "c4": {
+    "ppl": 19.261,
+    "kl_nats": 0.009079,
+    "tokens": 32704,
+    "nan_batches": 0
+  },
+  "think_kl_canary": {
+    "ppl": 7.5546,
+    "kl_nats": 0.011366,
+    "tokens": 32704,
+    "nan_batches": 0
+  }
+}

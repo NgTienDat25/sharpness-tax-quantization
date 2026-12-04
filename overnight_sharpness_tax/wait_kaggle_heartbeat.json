@@ -1,0 +1,59 @@
+{
+  "total_wait_minutes": 31.28,
+  "polls": 21,
+  "results": {
+    "luellthevawreak/icml27-sharpness-tax-gate23-qwen3-w1": {
+      "ref": "luellthevawreak/icml27-sharpness-tax-gate23-qwen3-w1",
+      "status": "KernelWorkerStatus.QUEUED",
+      "failure_message": "",
+      "checked_at_epoch": 1796324691.6650858,
+      "queued_minutes": 30.67,
+      "verdict": "QUEUED_TIMEOUT"
+    }
+  },
+  "quotas": {
+    "acc_a": {
+      "acc_key": "acc_a",
+      "owner": "bnhmcnh",
+      "allowed_hours": 30.0,
+      "used_hours": 10.0,
+      "remaining_hours": 20.0,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [],
+      "own_active": [],
+      "foreign_active": []
+    },
+    "acc_b": {
+      "acc_key": "acc_b",
+      "owner": "tnm1nh309",
+      "allowed_hours": 30.0,
+      "used_hours": 25.54,
+      "remaining_hours": 4.46,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [],
+      "own_active": [],
+      "foreign_active": []
+    },
+    "acc_c": {
+      "acc_key": "acc_c",
+      "owner": "luellthevawreak",
+      "allowed_hours": 30.0,
+      "used_hours": 1.3,
+      "remaining_hours": 28.7,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [
+        [
+          "luellthevawreak/icml27-sharpness-tax-gate23-qwen3-w1",
+          "KERNELWORKERSTATUS.QUEUED"
+        ]
+      ],
+      "own_active": [
+        [
+          "luellthevawreak/icml27-sharpness-tax-gate23-qwen3-w1",
+          "KERNELWORKERSTATUS.QUEUED"
+        ]
+      ],
+      "foreign_active": []
+    }
+  }
+}

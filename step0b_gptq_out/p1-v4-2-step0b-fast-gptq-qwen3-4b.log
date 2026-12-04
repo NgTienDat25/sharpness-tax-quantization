@@ -1,0 +1,53 @@
+[{"stream_name":"stdout","time":1.151983917,"data":"=== STEP 0b GPTQ PHASE 0: INSTALLING vllm==0.26.0 (cu130) ===\n"}
+,{"stream_name":"stdout","time":26.465137375,"data":"[install pre-check] 2.11.0+cu130 5.20.2\n"}
+,{"stream_name":"stdout","time":45.15837737,"data":"[install] rc=0 used_uv=True elapsed=44.01s\n"}
+,{"stream_name":"stdout","time":62.626594659,"data":"[install verified] 2.11.0+cu130 2 0.26.0 5.20.2\n"}
+,{"stream_name":"stdout","time":62.626654927,"data":"=== STEP 0b GPTQ PHASE 1-2: RUNNING QUANT + BISECTION WORKER ===\n"}
+,{"stream_name":"stdout","time":73.957133578,"data":"[Phase 0] GPUs=[{'id': 0, 'name': 'Tesla T4', 'capability': [7, 5], 'total_gb': 15.636, 'fp16_probe': 128.0}, {'id': 1, 'name': 'Tesla T4', 'capability': [7, 5], 'total_gb': 15.636, 'fp16_probe': 128.0}] | pkgs={'torch': '2.11.0+cu130', 'transformers': '5.20.2', 'accelerate': '1.15.0', 'huggingface_hub': '1.33.0', 'pyarrow': '23.0.1', 'vllm': '0.26.0', 'bitsandbytes': None, 'gptqmodel': None, 'llmcompressor': None, 'datasets': '4.8.5'} | disk={'tmp_free_gb': 2697.61, 'working_free_gb': 20.94}\n"}
+,{"stream_name":"stderr","time":74.179351409,"data":"\rFetching 10 files:   0%|          | 0/10 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":116.736099491,"data":"\rFetching 10 files:  20%|██        | 2/10 [00:00\u003c00:00, 11.23it/s]\rFetching 10 files:  60%|██████    | 6/10 [00:00\u003c00:00, 21.29it/s]\rFetching 10 files:  80%|████████  | 8/10 [00:20\u003c00:00, 21.29it/s]\rFetching 10 files:  90%|█████████ | 9/10 [00:42\u003c00:06,  6.26s/it]\rFetching 10 files: 100%|██████████| 10/10 [00:42\u003c00:00,  4.26s/it]\n"}
+,{"stream_name":"stdout","time":117.37863595,"data":"[Phase 1] Qwen3-4B ready at /tmp/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c (54.6s)\n"}
+,{"stream_name":"stdout","time":120.444148302,"data":"[Phase 1] Texts ready: calib=(128, 2048), wiki=(64, 512), c4=(64, 512)\n"}
+,{"stream_name":"stderr","time":126.711119663,"data":"\rLoading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/398 [00:01\u003c07:58,  1.21s/it]\rLoading weights:  20%|██        | 80/398 [00:01\u003c00:03, 82.49it/s]\rLoading weights:  30%|██▉       | 119/398 [00:01\u003c00:03, 90.94it/s]\rLoading weights:  36%|███▋      | 145/398 [00:01\u003c00:02, 99.98it/s]\rLoading weights:  42%|████▏     | 166/398 [00:02\u003c00:02, 96.09it/s]\rLoading weights:  46%|████▌     | 183/398 [00:02\u003c00:02, 91.84it/s]\rLoading weights:  51%|█████     | 201/398 [00:02\u003c00:02, 96.52it/s]\rLoading weights:  54%|█████▍    | 214/398 [00:02\u003c00:01, 96.45it/s]\rLoading weights:  57%|█████▋    | 226/398 [00:02\u003c00:01, 99.13it/s]\rLoading weights:  60%|█████▉    | 238/398 [00:02\u003c00:01, 100.85it/s]\rLoading weights:  63%|██████▎   | 250/398 [00:02\u003c00:01, 104.74it/s]\rLoading weights:  66%|██████▌   | 262/398 [00:03\u003c00:01, 104.69it/s]\rLoading weights:  70%|██████▉   | 278/398 [00:03\u003c00:01, 101.52it/s]\rLoading weights:  73%|███████▎  | 290/398 [00:03\u003c00:01, 103.60it/s]\rLoading weights:  76%|███████▌  | 302/398 [00:03\u003c00:01, 95.19it/s] \rLoading weights:  81%|████████  | 322/398 [00:03\u003c00:00, 99.27it/s]\rLoading weights:  84%|████████▍ | 335/398 [00:03\u003c00:00, 105.93it/s]\rLoading weights:  87%|████████▋ | 346/398 [00:03\u003c00:00, 104.04it/s]\rLoading weights:  92%|█████████▏| 366/398 [00:04\u003c00:00, 113.25it/s]\rLoading weights:  95%|█████████▍| 378/398 [00:04\u003c00:00, 110.29it/s]\rLoading weights:  98%|█████████▊| 390/398 [00:04\u003c00:00, 105.55it/s]\rLoading weights: 100%|██████████| 398/398 [00:04\u003c00:00, 92.47it/s] \n"}
+,{"stream_name":"stderr","time":130.699622336,"data":"\rLoading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/398 [00:01\u003c07:40,  1.16s/it]\rLoading weights:  28%|██▊       | 113/398 [00:01\u003c00:02, 122.81it/s]\rLoading weights:  44%|████▍     | 175/398 [00:01\u003c00:01, 120.49it/s]\rLoading weights:  54%|█████▍    | 215/398 [00:02\u003c00:01, 116.10it/s]\rLoading weights:  61%|██████    | 243/398 [00:02\u003c00:01, 122.31it/s]\rLoading weights:  67%|██████▋   | 267/398 [00:02\u003c00:01, 110.50it/s]\rLoading weights:  72%|███████▏  | 286/398 [00:02\u003c00:00, 120.25it/s]\rLoading weights:  77%|███████▋  | 305/398 [00:02\u003c00:00, 117.82it/s]\rLoading weights:  81%|████████  | 322/398 [00:03\u003c00:00, 111.89it/s]\rLoading weights:  84%|████████▍ | 336/398 [00:03\u003c00:00, 109.03it/s]\rLoading weights:  89%|████████▉ | 355/398 [00:03\u003c00:00, 112.03it/s]\rLoading weights:  92%|█████████▏| 368/398 [00:03\u003c00:00, 108.93it/s]\rLoading weights:  97%|█████████▋| 388/398 [00:03\u003c00:00, 108.67it/s]\rLoading weights: 100%|██████████| 398/398 [00:03\u003c00:00, 106.93it/s]\n"}
+,{"stream_name":"stdout","time":136.540341628,"data":"[Phase 1] Ranked MMLU-Pro distractors for 24 items\n"}
+,{"stream_name":"stdout","time":234.356761899,"data":"[Phase 2] FP16: {'wiki': {'ppl': 17.1035, 'kl_nats': 0.0, 'tokens': 32704, 'nan_batches': 0}, 'c4': {'ppl': 18.0063, 'kl_nats': 0.0, 'tokens': 32704, 'nan_batches': 0}}\n"}
+,{"stream_name":"stdout","time":342.656880497,"data":"[Phase 2] RTN4_g128: wiki={'ppl': 20.3399, 'kl_nats': 0.170404, 'tokens': 32704, 'nan_batches': 0} c4={'ppl': 20.0632, 'kl_nats': 0.119474, 'tokens': 32704, 'nan_batches': 0}\n"}
+,{"stream_name":"stdout","time":450.454752076,"data":"[Phase 2] RTN3_g128: wiki={'ppl': 30.7056, 'kl_nats': 0.871432, 'tokens': 32704, 'nan_batches': 0} c4={'ppl': 30.257, 'kl_nats': 0.731495, 'tokens': 32704, 'nan_batches': 0}\n"}
+,{"stream_name":"stdout","time":815.505017531,"data":"[GPTQ-4b bs=8] layer 9/36 done (351.7s)\n"}
+,{"stream_name":"stdout","time":1163.739468406,"data":"[GPTQ-4b bs=8] layer 18/36 done (699.9s)\n"}
+,{"stream_name":"stdout","time":1511.788792915,"data":"[GPTQ-4b bs=8] layer 27/36 done (1048.0s)\n"}
+,{"stream_name":"stdout","time":1859.815099157,"data":"[GPTQ-4b bs=8] layer 36/36 done (1396.0s)\n"}
+,{"stream_name":"stdout","time":1958.207868186,"data":"[Phase 2] GPTQ4_g128 (1396.39s): wiki={'ppl': 17.4983, 'kl_nats': 0.068928, 'tokens': 32704, 'nan_batches': 0} c4={'ppl': 18.499, 'kl_nats': 0.06969, 'tokens': 32704, 'nan_batches': 0} cross_pos=1.0 diag/full=5.0498\n"}
+,{"stream_name":"stderr","time":2282.069499906,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2282.071247009,"data":"  File \"/kaggle/src/script.py\", line 1340, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2282.071262794,"data":"    main()\n"}
+,{"stream_name":"stderr","time":2282.071267618,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":2282.071273497,"data":"  File \"/kaggle/src/script.py\", line 1332, in main\n"}
+,{"stream_name":"stderr","time":2282.071281424,"data":"    run_orchestrator()\n"}
+,{"stream_name":"stderr","time":2282.071284723,"data":"    ~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":2282.071302705,"data":"  File \"/kaggle/src/script.py\", line 1269, in run_orchestrator\n"}
+,{"stream_name":"stderr","time":2282.071324458,"data":"    subprocess.run(quant_cmd, check=True, timeout=q_timeout)\n"}
+,{"stream_name":"stderr","time":2282.071343286,"data":"    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2282.071347217,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 557, in run\n"}
+,{"stream_name":"stderr","time":2282.071350804,"data":"    stdout, stderr = process.communicate(input, timeout=timeout)\n"}
+,{"stream_name":"stderr","time":2282.071354418,"data":"                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2282.071358044,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 1223, in communicate\n"}
+,{"stream_name":"stderr","time":2282.071367222,"data":"    stdout, stderr = self._communicate(input, endtime, timeout)\n"}
+,{"stream_name":"stderr","time":2282.071370119,"data":"                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2282.07137254,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 2181, in _communicate\n"}
+,{"stream_name":"stderr","time":2282.07137508,"data":"    self.wait(timeout=self._remaining_time(endtime))\n"}
+,{"stream_name":"stderr","time":2282.071377416,"data":"    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2282.071379848,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 1281, in wait\n"}
+,{"stream_name":"stderr","time":2282.071382657,"data":"    return self._wait(timeout=timeout)\n"}
+,{"stream_name":"stderr","time":2282.071385213,"data":"           ~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2282.071387517,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 2078, in _wait\n"}
+,{"stream_name":"stderr","time":2282.071389897,"data":"    raise TimeoutExpired(self.args, timeout)\n"}
+,{"stream_name":"stderr","time":2282.071392516,"data":"subprocess.TimeoutExpired: Command '['/usr/bin/python3', '/tmp/step0b_fast_gptq.py', '--mode', 'quant', '--bundle', '/tmp/step0_bundle.json', '--out-dir', '/kaggle/working/step0b_gptq', '--ckpt-dir', '/tmp/ckpt_gptq3', '--deadline', '2548.549699966']' timed out after 2218 seconds\n"}
+,{"stream_name":"stderr","time":2284.473163802,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2284.47319489,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2284.753270548,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2284.753293287,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2285.682817133,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2287.019315824,"data":"[NbConvertApp] Writing 579348 bytes to __results__.html\n"}
+]

@@ -1,0 +1,11 @@
+{
+  "protocol": "PROTOCOL_V4.2.md (Step 0b Fast GPTQ + Bisection + vLLM Smoke)",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "bundle_hash": "15838891f304518613346187e8d3179d9cbffd727680cc51a5ed7a700eb12f92",
+  "code_hash": "743c16787f2eb6ebe1d0dbfb6ab8be98850d674c0aab5350923485068840b96f",
+  "quant_audit_hash": "28663bf8a9b50775c053fca6d9840a218506685715ae619556e69b773aeb30dd",
+  "mmlu_distractors_hash": "437c5f83f4c952b1f729c2dddd3025c5a1e39b2aa8f4290805a7d3a841afc903",
+  "ckpt_deleted": true,
+  "total_seconds": 2085.95
+}

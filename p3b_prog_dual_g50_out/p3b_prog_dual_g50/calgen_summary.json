@@ -1,0 +1,16 @@
+{
+  "n_traces": 298,
+  "cal_jsonl_sha256": "b708ba806ac4fcf86b0c142d87d508ebefe0ac98f610b0af528021d9b1f496e3",
+  "excluded_ids": [
+    "mmlupro_893",
+    "mmlupro_992"
+  ],
+  "leakage_audit": {
+    "passed": true,
+    "n_sources_checked": 1,
+    "n_items_checked": 298,
+    "n_texts_checked": 894,
+    "forbidden_hits": 0
+  },
+  "seconds": 944.73
+}

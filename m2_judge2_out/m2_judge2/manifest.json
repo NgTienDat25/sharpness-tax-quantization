@@ -1,0 +1,30 @@
+{
+  "protocol": "ACL2027-M2-BLINDED-JUDGE-V1",
+  "judge_model": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "total_scored": 318,
+  "total_tasks": 414,
+  "json_parse_rate": 0.9831,
+  "h0_neg_n": 60,
+  "h0_neg_fp": 0,
+  "h0_neg_fp_rate": 0.0,
+  "h0_neg_fp_pass": true,
+  "invariance_n": 36,
+  "invariance_agree": 35,
+  "invariance_rate": 0.9722,
+  "total_seconds": 569.65,
+  "outputs": {
+    "judge_map.json": {
+      "sha256": "de5c176a3309809ee2df1bf98fc367929bfe7266536331d5456b04a7fa7d3716",
+      "bytes": 44550
+    },
+    "judge_summary.json": {
+      "sha256": "0fb6061c5fbb919536da4c84c22ee760f642f2160d03d80081467201ad78f50a",
+      "bytes": 2080
+    }
+  },
+  "files": {
+    "judge_map.json": "de5c176a3309809ee2df1bf98fc367929bfe7266536331d5456b04a7fa7d3716",
+    "judge_summary.json": "0fb6061c5fbb919536da4c84c22ee760f642f2160d03d80081467201ad78f50a"
+  }
+}

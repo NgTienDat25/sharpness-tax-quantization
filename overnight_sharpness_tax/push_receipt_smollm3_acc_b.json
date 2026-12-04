@@ -1,0 +1,19 @@
+{
+  "ref": "/code/tnm1nh309/icml27-sharpness-tax-gate23-smollm3-ceq",
+  "url": "https://www.kaggle.com/code/tnm1nh309/icml27-sharpness-tax-gate23-smollm3-ceq",
+  "version_number": 4,
+  "error": "",
+  "invalid_tags": [],
+  "pushed_at_epoch": 1796298629.3777413,
+  "quota_snapshot": {
+    "acc_key": "acc_b",
+    "owner": "tnm1nh309",
+    "allowed_hours": 30.0,
+    "used_hours": 21.91,
+    "remaining_hours": 8.09,
+    "quota_refresh_time": "2026-12-05 00:00:00",
+    "active_kernels": [],
+    "own_active": [],
+    "foreign_active": []
+  }
+}

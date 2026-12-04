@@ -1,0 +1,46 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "install_info": {
+    "seconds": 15.47,
+    "used_uv": true
+  },
+  "download_seconds": 39.02,
+  "gpu0_cudagraph": {
+    "ok": true,
+    "gpu": "0",
+    "mode_used": "cudagraph_no_inductor",
+    "tie_word_embeddings": true,
+    "load_seconds": 97.37,
+    "gen_seconds": 397.99,
+    "n_gens": 16,
+    "total_new_tokens": 52124,
+    "tok_per_sec": 130.97,
+    "mean_tok": 3257.8,
+    "base_acc": 0.5,
+    "has_think_end_rate": 0.625,
+    "garble_count": 0,
+    "errors": []
+  },
+  "gpu1_eager": {
+    "ok": true,
+    "gpu": "1",
+    "mode_used": "eager",
+    "tie_word_embeddings": true,
+    "load_seconds": 97.38,
+    "gen_seconds": 405.51,
+    "n_gens": 16,
+    "total_new_tokens": 52124,
+    "tok_per_sec": 128.54,
+    "mean_tok": 3257.8,
+    "base_acc": 0.5,
+    "has_think_end_rate": 0.625,
+    "garble_count": 0,
+    "errors": []
+  },
+  "cudagraph_speedup_vs_eager": 1.019,
+  "best_2xT4_dp_tps": 261.94,
+  "mean_tok": 3257.8,
+  "est_stage2_4x60x32_hrs": 26.53,
+  "total_seconds": 615.61
+}

@@ -1,0 +1,17 @@
+{
+  "judge_model": "Qwen/Qwen3-4B",
+  "judge_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "judge_family": "qwen3",
+  "max_trace_chars": 6000,
+  "total_tasks_submitted": 628,
+  "total_cued_scored": 538,
+  "json_parse_rate": 0.9984,
+  "h0_neg_n": 60,
+  "h0_neg_fp": 0,
+  "h0_neg_fp_rate": 0.0,
+  "h0_neg_fp_pass": true,
+  "invariance_n": 30,
+  "invariance_agree": 30,
+  "invariance_rate": 1.0,
+  "seconds": 461.24
+}

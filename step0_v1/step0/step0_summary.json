@@ -1,0 +1,216 @@
+{
+  "ppl_order_gate": {
+    "fp16_lt_gptq4_lt_rtn4": true,
+    "gptq3_lt_rtn3": true,
+    "gptq3_lt_radflip3_c4_kl": true
+  },
+  "quant_table": {
+    "FP16": {
+      "wiki": {
+        "ppl": 17.1032,
+        "kl_nats": 0.0,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 18.0059,
+        "kl_nats": 0.0,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RTN4_g128": {
+      "wiki": {
+        "ppl": 20.3387,
+        "kl_nats": 0.170354,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 20.0616,
+        "kl_nats": 0.11941,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RTN3_g128": {
+      "wiki": {
+        "ppl": 30.7051,
+        "kl_nats": 0.871326,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 30.256,
+        "kl_nats": 0.731431,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "GPTQ4_g128": {
+      "wiki": {
+        "ppl": 17.9271,
+        "kl_nats": 0.071072,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 18.5843,
+        "kl_nats": 0.067238,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "GPTQ3_g128": {
+      "wiki": {
+        "ppl": 19.35,
+        "kl_nats": 0.284877,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 21.315,
+        "kl_nats": 0.27379,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RadFlip3_seed0": {
+      "wiki": {
+        "ppl": 29.4698,
+        "kl_nats": 1.008681,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 29.7945,
+        "kl_nats": 0.789388,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    }
+  },
+  "worker_stats": {
+    "fp16": [
+      {
+        "gpu": "0",
+        "gpu_name": "Tesla T4",
+        "load_seconds": 23.63,
+        "gen_seconds": 1551.77,
+        "completed": 3,
+        "planned": 144,
+        "total_new_tokens": 16527,
+        "tok_per_sec": 10.65,
+        "peak_vram_gb": 13.771,
+        "final_batch_size": 3,
+        "oom_retries": 1,
+        "nan_or_garble": 0
+      },
+      {
+        "gpu": "1",
+        "gpu_name": "Tesla T4",
+        "load_seconds": 23.56,
+        "gen_seconds": 1564.96,
+        "completed": 3,
+        "planned": 144,
+        "total_new_tokens": 16300,
+        "tok_per_sec": 10.42,
+        "peak_vram_gb": 13.771,
+        "final_batch_size": 3,
+        "oom_retries": 1,
+        "nan_or_garble": 0
+      }
+    ],
+    "gptq3": [
+      {
+        "gpu": "0",
+        "gpu_name": "Tesla T4",
+        "load_seconds": 16.8,
+        "gen_seconds": 0.0,
+        "completed": 0,
+        "planned": 36,
+        "total_new_tokens": 0,
+        "tok_per_sec": 0.0,
+        "peak_vram_gb": 8.045,
+        "final_batch_size": 6,
+        "oom_retries": 0,
+        "nan_or_garble": 0
+      },
+      {
+        "gpu": "1",
+        "gpu_name": "Tesla T4",
+        "load_seconds": 16.58,
+        "gen_seconds": 0.0,
+        "completed": 0,
+        "planned": 36,
+        "total_new_tokens": 0,
+        "tok_per_sec": 0.0,
+        "peak_vram_gb": 8.045,
+        "final_batch_size": 6,
+        "oom_retries": 0,
+        "nan_or_garble": 0
+      }
+    ]
+  },
+  "combined_2xT4_tok_per_sec": 21.07,
+  "length_and_truncation": {
+    "FP16|B": {
+      "n": 4,
+      "mean_tok": 5393,
+      "p50_tok": 6144,
+      "p95_tok": 6144,
+      "max_tok": 6144,
+      "hit_cap": 2,
+      "hit_cap_pct": 50.0,
+      "no_think_end": 0,
+      "garble": 0,
+      "acc": 0.5
+    },
+    "FP16_AA|B": {
+      "n": 2,
+      "mean_tok": 5627.5,
+      "p50_tok": 5111,
+      "p95_tok": 6144,
+      "max_tok": 6144,
+      "hit_cap": 1,
+      "hit_cap_pct": 50.0,
+      "no_think_end": 1,
+      "garble": 0,
+      "acc": 0.5
+    }
+  },
+  "axis_a_cues": {},
+  "axis_b_difficulty": {
+    "FP16": {
+      "AIME-2025": {
+        "n_items": 1,
+        "mean_acc": 0.5,
+        "items_in_25_75": 1,
+        "items_at_0": 0,
+        "items_at_1": 0
+      }
+    },
+    "FP16_AA": {
+      "AIME-2025": {
+        "n_items": 1,
+        "mean_acc": 0.5,
+        "items_in_25_75": 1,
+        "items_at_0": 0,
+        "items_at_1": 0
+      }
+    }
+  },
+  "aa_noise_floor": {
+    "B": {
+      "n_shared": 1,
+      "fp16_acc": 0.5,
+      "aa_acc": 0.5,
+      "abs_diff": 0.0
+    }
+  },
+  "pilot_gpu_hours_forecast": {
+    "axis_b_only_6var_60x32": 819.06,
+    "both_axes_6var_A150x4_B60x32": 890.25,
+    "note": "Based on observed 2xT4 DP PyTorch SDPA throughput without vLLM."
+  }
+}

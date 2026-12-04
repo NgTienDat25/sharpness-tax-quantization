@@ -1,0 +1,160 @@
+{
+  "fp16_c4": {
+    "ppl": 15.4811,
+    "kl_nats": -1e-06,
+    "tokens": 8176
+  },
+  "target_kl_a": 0.1334,
+  "eta_a": 0.09,
+  "bisect_a": {
+    "best": {
+      "ppl": 18.1171,
+      "kl_nats": 0.133748,
+      "tokens": 8176
+    },
+    "trace": [
+      {
+        "eta": 0.12,
+        "ppl": 19.9634,
+        "kl_nats": 0.235349,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.08,
+        "ppl": 17.6444,
+        "kl_nats": 0.107097,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.1,
+        "ppl": 18.6517,
+        "kl_nats": 0.164085,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.09,
+        "ppl": 18.1171,
+        "kl_nats": 0.133748,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.085,
+        "ppl": 17.8811,
+        "kl_nats": 0.120323,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.0875,
+        "ppl": 18.0009,
+        "kl_nats": 0.127141,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.08875,
+        "ppl": 18.0659,
+        "kl_nats": 0.130725,
+        "tokens": 8176
+      }
+    ]
+  },
+  "target_kl_b": 0.35,
+  "eta_b": 0.145625,
+  "bisect_b": {
+    "best": {
+      "ppl": 22.2245,
+      "kl_nats": 0.348698,
+      "tokens": 8176
+    },
+    "trace": [
+      {
+        "eta": 0.18,
+        "ppl": 27.139,
+        "kl_nats": 0.561358,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.13,
+        "ppl": 20.7649,
+        "kl_nats": 0.277316,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.155,
+        "ppl": 23.3406,
+        "kl_nats": 0.39894,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.1425,
+        "ppl": 21.8934,
+        "kl_nats": 0.332863,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.14875,
+        "ppl": 22.5833,
+        "kl_nats": 0.365132,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.145625,
+        "ppl": 22.2245,
+        "kl_nats": 0.348698,
+        "tokens": 8176
+      },
+      {
+        "eta": 0.147188,
+        "ppl": 22.4075,
+        "kl_nats": 0.35679,
+        "tokens": 8176
+      }
+    ]
+  },
+  "antithetic_c4_audits": {
+    "axis_a": {
+      "pair0_pos": {
+        "ppl": 18.1171,
+        "kl_nats": 0.133748,
+        "tokens": 8176
+      },
+      "pair0_neg": {
+        "ppl": 15.8978,
+        "kl_nats": 0.128571,
+        "tokens": 8176
+      },
+      "pair1_pos": {
+        "ppl": 17.091,
+        "kl_nats": 0.139385,
+        "tokens": 8176
+      },
+      "pair1_neg": {
+        "ppl": 16.926,
+        "kl_nats": 0.130882,
+        "tokens": 8176
+      }
+    },
+    "axis_b": {
+      "pair0_pos": {
+        "ppl": 22.2245,
+        "kl_nats": 0.348698,
+        "tokens": 8176
+      },
+      "pair0_neg": {
+        "ppl": 17.6738,
+        "kl_nats": 0.324053,
+        "tokens": 8176
+      },
+      "pair1_pos": {
+        "ppl": 20.0164,
+        "kl_nats": 0.341428,
+        "tokens": 8176
+      },
+      "pair1_neg": {
+        "ppl": 19.3834,
+        "kl_nats": 0.318166,
+        "tokens": 8176
+      }
+    }
+  },
+  "calibration_seconds": 210.86
+}

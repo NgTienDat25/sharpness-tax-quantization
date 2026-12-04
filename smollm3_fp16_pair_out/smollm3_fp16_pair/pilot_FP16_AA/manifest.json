@@ -1,0 +1,67 @@
+{
+  "protocol": "V4.2-LOCKED-PILOT-SMOLLM3",
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "variant": "FP16_AA",
+  "base_seed": 20269999,
+  "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+  "quant_sec": 0.0,
+  "combined_2xT4_tps": 343.99,
+  "generations_planned": 2520,
+  "generations_completed": 2520,
+  "generations_hash": "b36d5cd6e8c6812f4a098eab8aeacd857d45febe89e46aaec19e3b44cd33a001",
+  "ckpt_deleted": true,
+  "total_seconds": 5828.21,
+  "worker_stats": [
+    {
+      "gpu": "0",
+      "load_sec": 57.79,
+      "gen_sec": 5720.88,
+      "completed": 1260,
+      "planned": 1260,
+      "aborted": false,
+      "total_new_tokens": 990992,
+      "tok_per_sec": 173.22,
+      "garble": 1,
+      "batch_metrics": {
+        "axisA": {
+          "gens": 300,
+          "tokens": 196885,
+          "seconds": 1068.95,
+          "tok_per_sec": 184.18
+        },
+        "axisB": {
+          "gens": 960,
+          "tokens": 794107,
+          "seconds": 4651.92,
+          "tok_per_sec": 170.71
+        }
+      }
+    },
+    {
+      "gpu": "1",
+      "load_sec": 57.54,
+      "gen_sec": 5747.43,
+      "completed": 1260,
+      "planned": 1260,
+      "aborted": false,
+      "total_new_tokens": 981467,
+      "tok_per_sec": 170.77,
+      "garble": 0,
+      "batch_metrics": {
+        "axisA": {
+          "gens": 300,
+          "tokens": 192210,
+          "seconds": 1021.21,
+          "tok_per_sec": 188.22
+        },
+        "axisB": {
+          "gens": 960,
+          "tokens": 789257,
+          "seconds": 4726.22,
+          "tok_per_sec": 167.0
+        }
+      }
+    }
+  ]
+}

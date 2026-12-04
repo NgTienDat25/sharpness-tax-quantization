@@ -1,0 +1,792 @@
+[{"stream_name":"stdout","time":1.356631741,"data":"[unpack] 12 files -\u003e /tmp/m3_repo (bundle=f25f478edb190274...)\n"}
+,{"stream_name":"stdout","time":30.010790168,"data":"[install_vllm] rc=0 attempt=1 used_uv=True elapsed=28.65s\n"}
+,{"stream_name":"stdout","time":78.032061794,"data":"[snapshot] Qwen/Qwen3-4B@1cfa9a720891 -\u003e /tmp/hf_qwen3_4b (48.02s)\n"}
+,{"stream_name":"stdout","time":144.198735912,"data":"INFO 11-25 19:19:33 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 6144, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 24, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/hf_qwen3_4b'}\n"}
+,{"stream_name":"stdout","time":144.200853544,"data":"INFO 11-25 19:19:33 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 6144, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 24, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/hf_qwen3_4b'}\n"}
+,{"stream_name":"stdout","time":163.775000142,"data":"INFO 11-25 19:19:52 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":163.775083261,"data":"WARNING 11-25 19:19:52 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":163.775601012,"data":"INFO 11-25 19:19:52 [model.py:1788] Using max model len 6144\n"}
+,{"stream_name":"stdout","time":163.782489848,"data":"INFO 11-25 19:19:52 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":163.785377146,"data":"INFO 11-25 19:19:52 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":163.785394262,"data":"WARNING 11-25 19:19:52 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":163.785526876,"data":"WARNING 11-25 19:19:52 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":163.78607824,"data":"INFO 11-25 19:19:52 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":163.786265762,"data":"INFO 11-25 19:19:52 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":163.79281318,"data":"INFO 11-25 19:19:52 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":163.792986327,"data":"WARNING 11-25 19:19:52 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":163.793446663,"data":"INFO 11-25 19:19:52 [model.py:1788] Using max model len 6144\n"}
+,{"stream_name":"stdout","time":163.795123535,"data":"INFO 11-25 19:19:52 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":163.795824755,"data":"INFO 11-25 19:19:52 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":163.795965191,"data":"WARNING 11-25 19:19:52 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":163.796029867,"data":"WARNING 11-25 19:19:52 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":163.796537801,"data":"INFO 11-25 19:19:52 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":163.796788123,"data":"INFO 11-25 19:19:52 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":163.914253132,"data":"INFO 11-25 19:19:52 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":163.92899973,"data":"INFO 11-25 19:19:52 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":182.201580087,"data":"(EngineCore pid=246) INFO 11-25 19:20:11 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/hf_qwen3_4b', speculative_config=None, tokenizer='/tmp/hf_qwen3_4b', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=6144, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/hf_qwen3_4b, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":182.798334525,"data":"(EngineCore pid=239) INFO 11-25 19:20:11 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/hf_qwen3_4b', speculative_config=None, tokenizer='/tmp/hf_qwen3_4b', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=6144, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/hf_qwen3_4b, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":184.212852463,"data":"(EngineCore pid=246) INFO 11-25 19:20:13 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:56693 backend=nccl\n"}
+,{"stream_name":"stdout","time":184.353488938,"data":"(EngineCore pid=246) INFO 11-25 19:20:13 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":184.35381319,"data":"(EngineCore pid=246) INFO 11-25 19:20:13 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":184.508896444,"data":"(EngineCore pid=239) INFO 11-25 19:20:13 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:45205 backend=nccl\n"}
+,{"stream_name":"stdout","time":184.546904248,"data":"(EngineCore pid=239) INFO 11-25 19:20:13 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":184.547699407,"data":"(EngineCore pid=239) INFO 11-25 19:20:13 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":186.938557074,"data":"(EngineCore pid=246) INFO 11-25 19:20:15 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":187.14470158,"data":"(EngineCore pid=239) INFO 11-25 19:20:16 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":187.529470782,"data":"(EngineCore pid=246) ERROR 11-25 19:20:16 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":187.548749153,"data":"(EngineCore pid=239) ERROR 11-25 19:20:16 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":197.252157597,"data":"(EngineCore pid=246) INFO 11-25 19:20:26 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":197.2655589,"data":"(EngineCore pid=239) INFO 11-25 19:20:26 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":197.429675185,"data":"(EngineCore pid=246) INFO 11-25 19:20:26 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 7.49 GiB. Available RAM: 24.94 GiB.\n"}
+,{"stream_name":"stdout","time":197.430391601,"data":"(EngineCore pid=246) INFO 11-25 19:20:26 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":197.431343113,"data":"(EngineCore pid=246) \rLoading safetensors checkpoint shards:   0% Completed | 0/3 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":197.512383471,"data":"(EngineCore pid=239) INFO 11-25 19:20:26 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 7.49 GiB. Available RAM: 24.88 GiB.\n"}
+,{"stream_name":"stdout","time":197.513081101,"data":"(EngineCore pid=239) INFO 11-25 19:20:26 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":197.515206536,"data":"(EngineCore pid=239) \rLoading safetensors checkpoint shards:   0% Completed | 0/3 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":203.047780692,"data":"(EngineCore pid=239) \rLoading safetensors checkpoint shards:  33% Completed | 1/3 [00:05\u003c00:11,  5.53s/it]\n"}
+,{"stream_name":"stderr","time":203.535757714,"data":"(EngineCore pid=246) \rLoading safetensors checkpoint shards:  33% Completed | 1/3 [00:06\u003c00:12,  6.10s/it]\n"}
+,{"stream_name":"stderr","time":208.09023011,"data":"(EngineCore pid=239) \rLoading safetensors checkpoint shards:  67% Completed | 2/3 [00:10\u003c00:05,  5.24s/it]\n"}
+,{"stream_name":"stderr","time":208.251660262,"data":"(EngineCore pid=239) \rLoading safetensors checkpoint shards: 100% Completed | 3/3 [00:10\u003c00:00,  2.92s/it]\n"}
+,{"stream_name":"stderr","time":208.251789409,"data":"(EngineCore pid=239) \rLoading safetensors checkpoint shards: 100% Completed | 3/3 [00:10\u003c00:00,  3.58s/it]\n"}
+,{"stream_name":"stderr","time":208.251802685,"data":"(EngineCore pid=239) \n"}
+,{"stream_name":"stdout","time":208.25339379,"data":"(EngineCore pid=239) INFO 11-25 19:20:37 [default_loader.py:430] Loading weights took 10.74 seconds\n"}
+,{"stream_name":"stderr","time":208.409908965,"data":"(EngineCore pid=246) \rLoading safetensors checkpoint shards:  67% Completed | 2/3 [00:10\u003c00:05,  5.38s/it]\n"}
+,{"stream_name":"stderr","time":208.544433383,"data":"(EngineCore pid=246) \rLoading safetensors checkpoint shards: 100% Completed | 3/3 [00:11\u003c00:00,  2.99s/it]\n"}
+,{"stream_name":"stderr","time":208.544608047,"data":"(EngineCore pid=246) \rLoading safetensors checkpoint shards: 100% Completed | 3/3 [00:11\u003c00:00,  3.70s/it]\n"}
+,{"stream_name":"stderr","time":208.544618577,"data":"(EngineCore pid=246) \n"}
+,{"stream_name":"stdout","time":208.546223059,"data":"(EngineCore pid=246) INFO 11-25 19:20:37 [default_loader.py:430] Loading weights took 11.12 seconds\n"}
+,{"stream_name":"stdout","time":209.367470714,"data":"(EngineCore pid=239) INFO 11-25 19:20:38 [model_runner.py:305] Model loading took 7.5 GiB and 23.339950 seconds\n"}
+,{"stream_name":"stdout","time":209.378479468,"data":"(EngineCore pid=239) WARNING 11-25 19:20:38 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":209.58106036,"data":"(EngineCore pid=246) INFO 11-25 19:20:38 [model_runner.py:305] Model loading took 7.5 GiB and 23.523068 seconds\n"}
+,{"stream_name":"stdout","time":209.587758309,"data":"(EngineCore pid=246) WARNING 11-25 19:20:38 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":217.974855009,"data":"(EngineCore pid=239) INFO 11-25 19:20:46 [gpu_worker.py:560] Available KV cache memory: 4.95 GiB\n"}
+,{"stream_name":"stdout","time":217.975583209,"data":"(EngineCore pid=239) INFO 11-25 19:20:46 [kv_cache_utils.py:2177] GPU KV cache size: 36,016 tokens\n"}
+,{"stream_name":"stdout","time":217.97559634,"data":"(EngineCore pid=239) INFO 11-25 19:20:46 [kv_cache_utils.py:2178] Maximum concurrency for 6,144 tokens per request: 5.86x\n"}
+,{"stream_name":"stdout","time":217.982235636,"data":"(EngineCore pid=246) INFO 11-25 19:20:46 [gpu_worker.py:560] Available KV cache memory: 4.95 GiB\n"}
+,{"stream_name":"stdout","time":217.983024728,"data":"(EngineCore pid=246) INFO 11-25 19:20:46 [kv_cache_utils.py:2177] GPU KV cache size: 36,016 tokens\n"}
+,{"stream_name":"stdout","time":217.983814209,"data":"(EngineCore pid=246) INFO 11-25 19:20:46 [kv_cache_utils.py:2178] Maximum concurrency for 6,144 tokens per request: 5.86x\n"}
+,{"stream_name":"stdout","time":218.233908524,"data":"(EngineCore pid=239) INFO 11-25 19:20:47 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":218.233960481,"data":"(EngineCore pid=246) INFO 11-25 19:20:47 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":218.234002064,"data":"(EngineCore pid=239) INFO 11-25 19:20:47 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 7.5 GiB for weight, 0.61 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5154856653` (4.8 GiB) to fit into requested memory, or `--kv-cache-memory=6608491008` (6.15 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.95 GiB.\n"}
+,{"stream_name":"stdout","time":218.234075757,"data":"(EngineCore pid=246) INFO 11-25 19:20:47 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 7.5 GiB for weight, 0.61 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5154856653` (4.8 GiB) to fit into requested memory, or `--kv-cache-memory=6608491008` (6.15 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.95 GiB.\n"}
+,{"stream_name":"stdout","time":238.477626046,"data":"(EngineCore pid=246) INFO 11-25 19:21:07 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":238.477655666,"data":"(EngineCore pid=239) INFO 11-25 19:21:07 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":239.016493024,"data":"(EngineCore pid=239) INFO 11-25 19:21:07 [core.py:347] init engine (profile, create kv cache, warmup model) took 29.64 s\n"}
+,{"stream_name":"stdout","time":239.019398586,"data":"(EngineCore pid=246) INFO 11-25 19:21:07 [core.py:347] init engine (profile, create kv cache, warmup model) took 29.43 s\n"}
+,{"stream_name":"stdout","time":239.850730906,"data":"(EngineCore pid=239) INFO 11-25 19:21:08 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":239.850757442,"data":"(EngineCore pid=239) WARNING 11-25 19:21:08 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":239.850763327,"data":"(EngineCore pid=239) WARNING 11-25 19:21:08 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":239.851412381,"data":"(EngineCore pid=239) INFO 11-25 19:21:08 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":239.851536205,"data":"(EngineCore pid=239) INFO 11-25 19:21:08 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":239.860100454,"data":"(EngineCore pid=246) INFO 11-25 19:21:08 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":239.86019974,"data":"(EngineCore pid=246) WARNING 11-25 19:21:08 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":239.860215824,"data":"(EngineCore pid=246) WARNING 11-25 19:21:08 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":239.860958508,"data":"(EngineCore pid=246) INFO 11-25 19:21:08 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":239.861117744,"data":"(EngineCore pid=246) INFO 11-25 19:21:08 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":239.98379617,"data":"(EngineCore pid=239) INFO 11-25 19:21:08 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":239.998415591,"data":"(EngineCore pid=246) INFO 11-25 19:21:08 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":241.043830723,"data":"(EngineCore pid=246) WARNING 11-25 19:21:09 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":241.046215421,"data":"(EngineCore pid=239) WARNING 11-25 19:21:09 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":242.618260846,"data":"(EngineCore pid=239) WARNING 11-25 19:21:11 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":242.632675207,"data":"(EngineCore pid=246) WARNING 11-25 19:21:11 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":504.314072379,"data":"(EngineCore pid=246) WARNING 11-25 19:25:33 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":943.766070431,"data":"(EngineCore pid=239) WARNING 11-25 19:32:52 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":1003.01331026,"data":"INFO 11-25 19:33:51 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":1003.013506707,"data":"INFO 11-25 19:33:51 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":1003.019055452,"data":"(EngineCore pid=239) INFO 11-25 19:33:51 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":1003.019408785,"data":"(EngineCore pid=239) INFO 11-25 19:33:51 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":1003.019582342,"data":"(EngineCore pid=239) INFO 11-25 19:33:51 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":1003.019655998,"data":"(EngineCore pid=239) INFO 11-25 19:33:51 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":1007.614026293,"data":"INFO 11-25 19:33:56 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":1007.614058874,"data":"INFO 11-25 19:33:56 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":1007.614639542,"data":"INFO 11-25 19:33:56 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":1008.101030603,"data":"[calgen GPU=1] 149 traces in 871.1s (load=99.54s, auto)\n"}
+,{"stream_name":"stdout","time":1060.534378506,"data":"INFO 11-25 19:34:49 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":1060.534649199,"data":"INFO 11-25 19:34:49 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":1060.534796893,"data":"(EngineCore pid=246) INFO 11-25 19:34:49 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":1060.535118722,"data":"(EngineCore pid=246) INFO 11-25 19:34:49 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":1060.535145219,"data":"(EngineCore pid=246) INFO 11-25 19:34:49 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":1060.535300693,"data":"(EngineCore pid=246) INFO 11-25 19:34:49 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":1064.704063137,"data":"INFO 11-25 19:34:53 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":1064.704094053,"data":"INFO 11-25 19:34:53 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":1064.704614768,"data":"INFO 11-25 19:34:53 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":1065.167601134,"data":"[calgen GPU=0] 149 traces in 928.1s (load=99.54s, auto)\n"}
+,{"stream_name":"stdout","time":1067.702251597,"data":"[Step 1 COMPLETE] 298 cal+canary traces in 989.67s (sha256=f9c4d7f1248911e9...)\n"}
+,{"stream_name":"stdout","time":1067.703458762,"data":"[Step 2 Shared-Stage-1 PTQ] launching: /usr/bin/python3 /tmp/m3_repo/dual_subspace_surgical_ptq.py --snap-dir /tmp/hf_qwen3_4b --cal-prompts /tmp/m3_repo/cal_prompts_qwen3.json --cal-jsonl /tmp/cal_traces.jsonl --ref-dir /tmp/ds_ref_cache --tmp-dir /tmp/ds_tmp --audit-out /kaggle/working/m3_wave2b_acc4/shared_quant_summary.json --shared-variants Hadamard_ThinkCal_3b,DualSubspace_HDiff5_Fair,DualSubspace_AttrSurgical --shared-ckpt-root /tmp --shared-audit-dir /kaggle/working/m3_wave2b_acc4 --bits 3 --gsize 128 --max-frac 0.05 --cot-mix-weight 0.5 --ctx-weight 1.0 --cot-score-beta 0.25 --taylor-mode elem_abs --loc-tail-len 64 --loc-ablation-mode premise_ablation --granularity head_group --score-norm normalized --batch-size 2 --bos-parity --loc-n 48 --n-wiki 64 --n-cot 64 --seqlen 2048 --kl-chunks 64 --seed 20261125\n"}
+,{"stream_name":"stderr","time":1085.061806327,"data":"\rLoading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/398 [00:00\u003c06:35,  1.00it/s]\rLoading weights:  17%|█▋        | 69/398 [00:01\u003c00:04, 81.87it/s]\rLoading weights:  25%|██▍       | 98/398 [00:01\u003c00:03, 85.58it/s]\rLoading weights:  30%|██▉       | 118/398 [00:01\u003c00:03, 88.34it/s]\rLoading weights:  34%|███▍      | 135/398 [00:01\u003c00:02, 94.93it/s]\rLoading weights:  38%|███▊      | 150/398 [00:01\u003c00:02, 99.52it/s]\rLoading weights:  41%|████      | 164/398 [00:02\u003c00:02, 102.68it/s]\rLoading weights:  44%|████▍     | 177/398 [00:02\u003c00:02, 99.68it/s] \rLoading weights:  48%|████▊     | 190/398 [00:02\u003c00:02, 89.12it/s]\rLoading weights:  51%|█████     | 202/398 [00:02\u003c00:02, 87.83it/s]\rLoading weights:  56%|█████▌    | 223/398 [00:02\u003c00:01, 103.56it/s]\rLoading weights:  59%|█████▉    | 235/398 [00:02\u003c00:01, 96.31it/s] \rLoading weights:  64%|██████▍   | 256/398 [00:02\u003c00:01, 110.68it/s]\rLoading weights:  67%|██████▋   | 268/398 [00:03\u003c00:01, 108.58it/s]\rLoading weights:  70%|███████   | 280/398 [00:03\u003c00:01, 104.29it/s]\rLoading weights:  73%|███████▎  | 291/398 [00:03\u003c00:01, 96.35it/s] \rLoading weights:  76%|███████▌  | 302/398 [00:03\u003c00:00, 96.29it/s]\rLoading weights:  81%|████████  | 322/398 [00:03\u003c00:00, 102.64it/s]\rLoading weights:  84%|████████▍ | 334/398 [00:03\u003c00:00, 103.31it/s]\rLoading weights:  87%|████████▋ | 346/398 [00:03\u003c00:00, 101.60it/s]\rLoading weights:  90%|████████▉ | 357/398 [00:03\u003c00:00, 100.96it/s]\rLoading weights:  95%|█████████▍| 377/398 [00:04\u003c00:00, 110.40it/s]\rLoading weights:  97%|█████████▋| 388/398 [00:04\u003c00:00, 106.13it/s]\rLoading weights: 100%|██████████| 398/398 [00:04\u003c00:00, 93.14it/s] \n"}
+,{"stream_name":"stderr","time":1202.062076224,"data":"\rLoading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/398 [00:01\u003c06:37,  1.00s/it]\rLoading weights:  23%|██▎       | 91/398 [00:01\u003c00:02, 110.77it/s]\rLoading weights:  34%|███▍      | 137/398 [00:01\u003c00:02, 111.80it/s]\rLoading weights:  42%|████▏     | 167/398 [00:01\u003c00:01, 120.84it/s]\rLoading weights:  48%|████▊     | 191/398 [00:02\u003c00:02, 87.55it/s] \rLoading weights:  53%|█████▎    | 209/398 [00:02\u003c00:01, 95.53it/s]\rLoading weights:  57%|█████▋    | 226/398 [00:02\u003c00:02, 85.55it/s]\rLoading weights:  60%|██████    | 239/398 [00:02\u003c00:01, 86.43it/s]\rLoading weights:  63%|██████▎   | 251/398 [00:02\u003c00:01, 83.12it/s]\rLoading weights:  66%|██████▌   | 262/398 [00:03\u003c00:01, 84.07it/s]\rLoading weights:  68%|██████▊   | 272/398 [00:03\u003c00:01, 77.19it/s]\rLoading weights:  71%|███████   | 281/398 [00:03\u003c00:01, 77.18it/s]\rLoading weights:  73%|███████▎  | 291/398 [00:03\u003c00:01, 79.31it/s]\rLoading weights:  75%|███████▌  | 300/398 [00:03\u003c00:01, 77.56it/s]\rLoading weights:  80%|████████  | 319/398 [00:03\u003c00:00, 101.88it/s]\rLoading weights:  84%|████████▎ | 333/398 [00:03\u003c00:00, 91.24it/s] \rLoading weights:  87%|████████▋ | 346/398 [00:03\u003c00:00, 97.32it/s]\rLoading weights:  90%|████████▉ | 357/398 [00:04\u003c00:00, 98.85it/s]\rLoading weights:  92%|█████████▏| 368/398 [00:04\u003c00:00, 98.29it/s]\rLoading weights:  97%|█████████▋| 385/398 [00:04\u003c00:00, 112.43it/s]\rLoading weights: 100%|██████████| 398/398 [00:04\u003c00:00, 90.00it/s] \n"}
+,{"stream_name":"stdout","time":1484.367361878,"data":"[dual-subspace] layer 8/36 (278.0s)\n"}
+,{"stream_name":"stdout","time":1756.869145082,"data":"[dual-subspace] layer 16/36 (550.6s)\n"}
+,{"stream_name":"stdout","time":2029.331884424,"data":"[dual-subspace] layer 24/36 (823.0s)\n"}
+,{"stream_name":"stdout","time":2302.23433995,"data":"[dual-subspace] layer 32/36 (1095.9s)\n"}
+,{"stream_name":"stdout","time":2439.394770826,"data":"[dual-subspace] layer 36/36 (1233.1s)\n"}
+,{"stream_name":"stderr","time":2465.054047995,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:25\u003c00:00, 25.15s/it]\rWriting model shards: 100%|██████████| 1/1 [00:25\u003c00:00, 25.15s/it]\n"}
+,{"stream_name":"stdout","time":2616.827674378,"data":"[SharedStage1:Hadamard_ThinkCal_3b] avg_bits=3.0 | C4 KL=0.252309 | Think-KL=0.071977\n"}
+,{"stream_name":"stdout","time":2617.220826175,"data":"[restore] Restored 554 FP16 head_group units from safetensors\n"}
+,{"stream_name":"stderr","time":2643.747426976,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:26\u003c00:00, 26.47s/it]\rWriting model shards: 100%|██████████| 1/1 [00:26\u003c00:00, 26.47s/it]\n"}
+,{"stream_name":"stdout","time":2789.643468657,"data":"[SharedStage1:DualSubspace_HDiff5_Fair] avg_bits=3.6495 | C4 KL=0.227656 | Think-KL=0.06453 | by_proj={'mlp.down_proj': 16, 'mlp.gate_proj': 70, 'mlp.up_proj': 117, 'self_attn.k_proj': 52, 'self_attn.o_proj': 17, 'self_attn.q_proj': 223, 'self_attn.v_proj': 59}\n"}
+,{"stream_name":"stderr","time":2805.714276678,"data":"\rLoading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/398 [00:10\u003c1:12:08, 10.90s/it]\rLoading weights:  35%|███▌      | 141/398 [00:11\u003c00:14, 17.84it/s]\rLoading weights:  49%|████▉     | 196/398 [00:13\u003c00:10, 19.87it/s]\rLoading weights:  56%|█████▌    | 221/398 [00:13\u003c00:07, 23.60it/s]\rLoading weights:  60%|██████    | 240/398 [00:13\u003c00:05, 26.85it/s]\rLoading weights:  64%|██████▍   | 255/398 [00:13\u003c00:04, 30.50it/s]\rLoading weights:  68%|██████▊   | 269/398 [00:14\u003c00:03, 34.31it/s]\rLoading weights:  71%|███████   | 281/398 [00:14\u003c00:03, 38.93it/s]\rLoading weights:  74%|███████▎  | 293/398 [00:14\u003c00:02, 44.76it/s]\rLoading weights:  77%|███████▋  | 305/398 [00:14\u003c00:01, 50.70it/s]\rLoading weights:  81%|████████  | 322/398 [00:14\u003c00:01, 57.91it/s]\rLoading weights:  86%|████████▋ | 344/398 [00:14\u003c00:00, 71.47it/s]\rLoading weights:  92%|█████████▏| 366/398 [00:15\u003c00:00, 84.52it/s]\rLoading weights:  95%|█████████▍| 378/398 [00:15\u003c00:00, 87.41it/s]\rLoading weights:  98%|█████████▊| 389/398 [00:15\u003c00:00, 88.48it/s]\rLoading weights: 100%|██████████| 398/398 [00:15\u003c00:00, 26.06it/s]\n"}
+,{"stream_name":"stdout","time":2887.18578077,"data":"[taylor-kl] scored 48 pairs in 81.1s (taylor_mode=elem_abs, loc_ablation_mode=premise_ablation, loc_tail_len=64, score_norm=normalized, nonnull=252, nonzero=252)\n"}
+,{"stream_name":"stderr","time":2888.059251291,"data":"\rLoading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\rLoading weights:  64%|██████▍   | 256/398 [00:00\u003c00:00, 2559.06it/s]\rLoading weights: 100%|██████████| 398/398 [00:00\u003c00:00, 2567.06it/s]\n"}
+,{"stream_name":"stdout","time":2888.765798163,"data":"[restore] Restored 554 FP16 head_group units from safetensors\n"}
+,{"stream_name":"stderr","time":2925.151107113,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:36\u003c00:00, 36.34s/it]\rWriting model shards: 100%|██████████| 1/1 [00:36\u003c00:00, 36.34s/it]\n"}
+,{"stream_name":"stdout","time":3072.886881703,"data":"[SharedStage1:DualSubspace_AttrSurgical] avg_bits=3.6495 | sum_l_ctx=535684.955325 | C4 KL=0.217652 | Think-KL=0.060313 | by_proj={'mlp.down_proj': 43, 'mlp.gate_proj': 5, 'mlp.up_proj': 38, 'self_attn.k_proj': 48, 'self_attn.o_proj': 70, 'self_attn.q_proj': 197, 'self_attn.v_proj': 153}\n"}
+,{"stream_name":"stdout","time":3078.939481564,"data":"  [Hadamard_ThinkCal_3b] avg_bits=3.0 | C4 KL=0.252309 (w1=0.248767, d=0.003542) | Think-KL=0.071977 (w1=0.070739, d=0.001238) | sel=0 exact=True jacc=1.0\n"}
+,{"stream_name":"stdout","time":3078.942276084,"data":"  [DualSubspace_HDiff5_Fair] avg_bits=3.6495 | C4 KL=0.227656 (w1=0.228316, d=0.00066) | Think-KL=0.06453 (w1=0.06442, d=0.00011) | sel=554 exact=False jacc=0.975\n"}
+,{"stream_name":"stdout","time":3078.944198407,"data":"  [DualSubspace_AttrSurgical] avg_bits=3.6495 | C4 KL=0.217652 (w1=0.217236, d=0.000416) | Think-KL=0.060313 (w1=0.06023, d=8.3e-05) | sel=554 exact=False jacc=0.9928\n"}
+,{"stream_name":"stdout","time":3078.944527,"data":"[Step 2 COMPLETE] 3 variants built \u0026 Wave 1 parity checked in 2011.23s\n"}
+,{"stream_name":"stdout","time":3110.104222349,"data":"INFO 11-25 20:08:59 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 6144, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 24, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/ckpt_Hadamard_ThinkCal_3b'}\n"}
+,{"stream_name":"stdout","time":3110.106158547,"data":"INFO 11-25 20:08:59 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 6144, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 24, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/ckpt_Hadamard_ThinkCal_3b'}\n"}
+,{"stream_name":"stdout","time":3110.108970448,"data":"INFO 11-25 20:08:59 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":3110.109111172,"data":"WARNING 11-25 20:08:59 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":3110.109533752,"data":"INFO 11-25 20:08:59 [model.py:1788] Using max model len 6144\n"}
+,{"stream_name":"stdout","time":3110.11073247,"data":"INFO 11-25 20:08:59 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":3110.110907329,"data":"WARNING 11-25 20:08:59 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":3110.11131086,"data":"INFO 11-25 20:08:59 [model.py:1788] Using max model len 6144\n"}
+,{"stream_name":"stdout","time":3110.112412766,"data":"INFO 11-25 20:08:59 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":3110.113052058,"data":"INFO 11-25 20:08:59 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":3110.113384781,"data":"INFO 11-25 20:08:59 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":3110.113550718,"data":"WARNING 11-25 20:08:59 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":3110.113580365,"data":"WARNING 11-25 20:08:59 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":3110.113951739,"data":"INFO 11-25 20:08:59 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":3110.114022895,"data":"WARNING 11-25 20:08:59 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":3110.114073018,"data":"INFO 11-25 20:08:59 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":3110.114428421,"data":"WARNING 11-25 20:08:59 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":3110.114533165,"data":"INFO 11-25 20:08:59 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":3110.257737478,"data":"INFO 11-25 20:08:59 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":3110.258013093,"data":"INFO 11-25 20:08:59 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":3110.381265271,"data":"INFO 11-25 20:08:59 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":3110.388264595,"data":"INFO 11-25 20:08:59 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":3128.750055523,"data":"(EngineCore pid=905) INFO 11-25 20:09:17 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/ckpt_Hadamard_ThinkCal_3b', speculative_config=None, tokenizer='/tmp/ckpt_Hadamard_ThinkCal_3b', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=6144, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/ckpt_Hadamard_ThinkCal_3b, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":3128.9047881,"data":"(EngineCore pid=898) INFO 11-25 20:09:17 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/ckpt_Hadamard_ThinkCal_3b', speculative_config=None, tokenizer='/tmp/ckpt_Hadamard_ThinkCal_3b', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=6144, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/ckpt_Hadamard_ThinkCal_3b, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":3130.687147737,"data":"(EngineCore pid=898) INFO 11-25 20:09:19 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:56393 backend=nccl\n"}
+,{"stream_name":"stdout","time":3130.759957233,"data":"(EngineCore pid=898) INFO 11-25 20:09:19 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":3130.759985856,"data":"(EngineCore pid=898) INFO 11-25 20:09:19 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":3130.777518797,"data":"(EngineCore pid=905) INFO 11-25 20:09:19 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:53969 backend=nccl\n"}
+,{"stream_name":"stdout","time":3130.806792746,"data":"(EngineCore pid=905) INFO 11-25 20:09:19 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":3130.809917837,"data":"(EngineCore pid=905) INFO 11-25 20:09:19 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":3133.064422817,"data":"(EngineCore pid=898) INFO 11-25 20:09:21 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":3133.356063855,"data":"(EngineCore pid=898) ERROR 11-25 20:09:22 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":3133.531101515,"data":"(EngineCore pid=905) INFO 11-25 20:09:22 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":3133.894588179,"data":"(EngineCore pid=905) ERROR 11-25 20:09:22 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":3137.724557622,"data":"(EngineCore pid=898) INFO 11-25 20:09:26 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":3137.724588698,"data":"(EngineCore pid=905) INFO 11-25 20:09:26 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":3137.898838793,"data":"(EngineCore pid=898) INFO 11-25 20:09:26 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 7.49 GiB. Available RAM: 25.50 GiB.\n"}
+,{"stream_name":"stdout","time":3137.89930287,"data":"(EngineCore pid=898) INFO 11-25 20:09:26 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":3137.900163288,"data":"(EngineCore pid=898) \rLoading safetensors checkpoint shards:   0% Completed | 0/1 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":3137.900962859,"data":"(EngineCore pid=905) INFO 11-25 20:09:26 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 7.49 GiB. Available RAM: 25.50 GiB.\n"}
+,{"stream_name":"stdout","time":3137.901574336,"data":"(EngineCore pid=905) INFO 11-25 20:09:26 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":3137.902520822,"data":"(EngineCore pid=905) \rLoading safetensors checkpoint shards:   0% Completed | 0/1 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":3144.868958285,"data":"(EngineCore pid=898) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:06\u003c00:00,  6.97s/it]\n"}
+,{"stream_name":"stderr","time":3144.868998465,"data":"(EngineCore pid=905) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:06\u003c00:00,  6.97s/it]\n"}
+,{"stream_name":"stderr","time":3144.869099599,"data":"(EngineCore pid=905) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:06\u003c00:00,  6.97s/it]\n"}
+,{"stream_name":"stderr","time":3144.869109843,"data":"(EngineCore pid=898) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:06\u003c00:00,  6.97s/it]\n"}
+,{"stream_name":"stderr","time":3144.869114336,"data":"(EngineCore pid=905) \n"}
+,{"stream_name":"stderr","time":3144.869118657,"data":"(EngineCore pid=898) \n"}
+,{"stream_name":"stdout","time":3144.935369817,"data":"(EngineCore pid=898) INFO 11-25 20:09:33 [default_loader.py:430] Loading weights took 7.04 seconds\n"}
+,{"stream_name":"stdout","time":3144.965424364,"data":"(EngineCore pid=905) INFO 11-25 20:09:33 [default_loader.py:430] Loading weights took 7.06 seconds\n"}
+,{"stream_name":"stdout","time":3145.972591022,"data":"(EngineCore pid=898) INFO 11-25 20:09:34 [model_runner.py:305] Model loading took 7.5 GiB and 13.562451 seconds\n"}
+,{"stream_name":"stdout","time":3145.975217541,"data":"(EngineCore pid=905) INFO 11-25 20:09:34 [model_runner.py:305] Model loading took 7.5 GiB and 13.568672 seconds\n"}
+,{"stream_name":"stdout","time":3145.98519037,"data":"(EngineCore pid=898) WARNING 11-25 20:09:34 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":3145.985214356,"data":"(EngineCore pid=905) WARNING 11-25 20:09:34 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":3151.542166127,"data":"(EngineCore pid=898) INFO 11-25 20:09:40 [gpu_worker.py:560] Available KV cache memory: 4.95 GiB\n"}
+,{"stream_name":"stdout","time":3151.543029873,"data":"(EngineCore pid=898) INFO 11-25 20:09:40 [kv_cache_utils.py:2177] GPU KV cache size: 36,016 tokens\n"}
+,{"stream_name":"stdout","time":3151.543847097,"data":"(EngineCore pid=898) INFO 11-25 20:09:40 [kv_cache_utils.py:2178] Maximum concurrency for 6,144 tokens per request: 5.86x\n"}
+,{"stream_name":"stdout","time":3151.554648579,"data":"(EngineCore pid=905) INFO 11-25 20:09:40 [gpu_worker.py:560] Available KV cache memory: 4.95 GiB\n"}
+,{"stream_name":"stdout","time":3151.555427977,"data":"(EngineCore pid=905) INFO 11-25 20:09:40 [kv_cache_utils.py:2177] GPU KV cache size: 36,016 tokens\n"}
+,{"stream_name":"stdout","time":3151.555824495,"data":"(EngineCore pid=905) INFO 11-25 20:09:40 [kv_cache_utils.py:2178] Maximum concurrency for 6,144 tokens per request: 5.86x\n"}
+,{"stream_name":"stdout","time":3151.663092099,"data":"(EngineCore pid=898) INFO 11-25 20:09:40 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":3151.663114072,"data":"(EngineCore pid=905) INFO 11-25 20:09:40 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":3151.663269342,"data":"(EngineCore pid=898) INFO 11-25 20:09:40 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 7.5 GiB for weight, 0.61 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5154856653` (4.8 GiB) to fit into requested memory, or `--kv-cache-memory=6608491008` (6.15 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.95 GiB.\n"}
+,{"stream_name":"stdout","time":3151.663405583,"data":"(EngineCore pid=905) INFO 11-25 20:09:40 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 7.5 GiB for weight, 0.61 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5154856653` (4.8 GiB) to fit into requested memory, or `--kv-cache-memory=6608491008` (6.15 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.95 GiB.\n"}
+,{"stream_name":"stdout","time":3152.833826511,"data":"(EngineCore pid=905) INFO 11-25 20:09:41 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":3152.833856196,"data":"(EngineCore pid=898) INFO 11-25 20:09:41 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":3153.373993709,"data":"(EngineCore pid=898) INFO 11-25 20:09:42 [core.py:347] init engine (profile, create kv cache, warmup model) took 7.39 s\n"}
+,{"stream_name":"stdout","time":3153.375679169,"data":"(EngineCore pid=905) INFO 11-25 20:09:42 [core.py:347] init engine (profile, create kv cache, warmup model) took 7.39 s\n"}
+,{"stream_name":"stdout","time":3154.45829443,"data":"(EngineCore pid=905) INFO 11-25 20:09:43 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":3154.459243587,"data":"(EngineCore pid=905) WARNING 11-25 20:09:43 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":3154.459440773,"data":"(EngineCore pid=905) WARNING 11-25 20:09:43 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":3154.460272606,"data":"(EngineCore pid=905) INFO 11-25 20:09:43 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":3154.46051597,"data":"(EngineCore pid=905) INFO 11-25 20:09:43 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":3154.503791413,"data":"(EngineCore pid=898) INFO 11-25 20:09:43 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":3154.503889164,"data":"(EngineCore pid=898) WARNING 11-25 20:09:43 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":3154.504242957,"data":"(EngineCore pid=898) WARNING 11-25 20:09:43 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":3154.504871735,"data":"(EngineCore pid=898) INFO 11-25 20:09:43 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":3154.505095748,"data":"(EngineCore pid=898) INFO 11-25 20:09:43 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":3154.597044608,"data":"(EngineCore pid=905) INFO 11-25 20:09:43 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":3154.65074755,"data":"(EngineCore pid=898) INFO 11-25 20:09:43 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":3154.742549151,"data":"(EngineCore pid=905) WARNING 11-25 20:09:43 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":3154.797846098,"data":"(EngineCore pid=898) WARNING 11-25 20:09:43 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":3154.868771096,"data":"(EngineCore pid=905) WARNING 11-25 20:09:43 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":3154.923683247,"data":"(EngineCore pid=898) WARNING 11-25 20:09:43 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":3155.602726792,"data":"[DP GPU=0] vLLM READY backend=auto max_model_len=6144 max_num_seqs=24 load=45.57s planned=480\n"}
+,{"stream_name":"stdout","time":3155.672269559,"data":"[DP GPU=1] vLLM READY backend=auto max_model_len=6144 max_num_seqs=24 load=45.64s planned=480\n"}
+,{"stream_name":"stdout","time":3295.823357085,"data":"(EngineCore pid=905) WARNING 11-25 20:12:04 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":3357.58031747,"data":"(EngineCore pid=898) WARNING 11-25 20:13:06 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":3453.341275909,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 2/30 gens=32/480 chunk_dt=297.5s cum_tps=161.2\n"}
+,{"stream_name":"stdout","time":3501.97564304,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 2/30 gens=32/480 chunk_dt=346.3s cum_tps=141.7\n"}
+,{"stream_name":"stdout","time":3897.252402677,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 4/30 gens=64/480 chunk_dt=395.2s cum_tps=137.9\n"}
+,{"stream_name":"stdout","time":3931.757388736,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 4/30 gens=64/480 chunk_dt=478.3s cum_tps=142.6\n"}
+,{"stream_name":"stdout","time":4081.644626787,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 6/30 gens=96/480 chunk_dt=149.8s cum_tps=145.7\n"}
+,{"stream_name":"stdout","time":4215.393308015,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 6/30 gens=96/480 chunk_dt=318.1s cum_tps=143.0\n"}
+,{"stream_name":"stdout","time":4261.287058552,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 8/30 gens=128/480 chunk_dt=179.6s cum_tps=149.4\n"}
+,{"stream_name":"stdout","time":4557.04013052,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 8/30 gens=128/480 chunk_dt=341.6s cum_tps=143.4\n"}
+,{"stream_name":"stdout","time":4628.361629316,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 10/30 gens=160/480 chunk_dt=367.0s cum_tps=147.7\n"}
+,{"stream_name":"stdout","time":4924.078454947,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 12/30 gens=192/480 chunk_dt=295.6s cum_tps=147.2\n"}
+,{"stream_name":"stdout","time":4950.867925284,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 10/30 gens=160/480 chunk_dt=393.7s cum_tps=142.9\n"}
+,{"stream_name":"stdout","time":5200.226347151,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 12/30 gens=192/480 chunk_dt=249.3s cum_tps=142.6\n"}
+,{"stream_name":"stdout","time":5267.290027166,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 14/30 gens=224/480 chunk_dt=343.1s cum_tps=145.5\n"}
+,{"stream_name":"stdout","time":5481.311062903,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 14/30 gens=224/480 chunk_dt=281.0s cum_tps=142.4\n"}
+,{"stream_name":"stdout","time":5509.395313601,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 16/30 gens=256/480 chunk_dt=242.0s cum_tps=145.3\n"}
+,{"stream_name":"stdout","time":5847.4227615,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 18/30 gens=288/480 chunk_dt=337.9s cum_tps=144.9\n"}
+,{"stream_name":"stdout","time":5973.471061359,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 16/30 gens=256/480 chunk_dt=492.0s cum_tps=139.1\n"}
+,{"stream_name":"stdout","time":6309.794192786,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 18/30 gens=288/480 chunk_dt=336.2s cum_tps=140.0\n"}
+,{"stream_name":"stdout","time":6332.72076927,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 20/30 gens=320/480 chunk_dt=485.2s cum_tps=142.5\n"}
+,{"stream_name":"stdout","time":6579.989951735,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 22/30 gens=352/480 chunk_dt=247.2s cum_tps=144.2\n"}
+,{"stream_name":"stdout","time":6686.896500385,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 20/30 gens=320/480 chunk_dt=377.0s cum_tps=141.1\n"}
+,{"stream_name":"stdout","time":6928.705186386,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 22/30 gens=352/480 chunk_dt=241.7s cum_tps=143.1\n"}
+,{"stream_name":"stdout","time":7198.431534441,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 24/30 gens=384/480 chunk_dt=618.3s cum_tps=140.6\n"}
+,{"stream_name":"stdout","time":7279.881597878,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 24/30 gens=384/480 chunk_dt=351.1s cum_tps=143.3\n"}
+,{"stream_name":"stdout","time":7462.980135266,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 26/30 gens=416/480 chunk_dt=264.5s cum_tps=141.0\n"}
+,{"stream_name":"stdout","time":7533.379817455,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 26/30 gens=416/480 chunk_dt=253.4s cum_tps=144.3\n"}
+,{"stream_name":"stdout","time":7738.711946857,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 28/30 gens=448/480 chunk_dt=275.7s cum_tps=140.8\n"}
+,{"stream_name":"stdout","time":7872.303582891,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 28/30 gens=448/480 chunk_dt=338.8s cum_tps=143.6\n"}
+,{"stream_name":"stdout","time":8185.802139642,"data":"[DP GPU=1] Hadamard_ThinkCal_3b axisB 30/30 gens=480/480 chunk_dt=447.0s cum_tps=140.1\n"}
+,{"stream_name":"stdout","time":8185.802517756,"data":"INFO 11-25 21:33:34 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":8185.802657704,"data":"INFO 11-25 21:33:34 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":8185.803134608,"data":"(EngineCore pid=898) INFO 11-25 21:33:34 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":8185.803462678,"data":"(EngineCore pid=898) INFO 11-25 21:33:34 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":8185.803493356,"data":"(EngineCore pid=898) INFO 11-25 21:33:34 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":8185.80362707,"data":"(EngineCore pid=898) INFO 11-25 21:33:34 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":8190.569071539,"data":"INFO 11-25 21:33:39 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":8190.569170918,"data":"INFO 11-25 21:33:39 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":8190.569809067,"data":"INFO 11-25 21:33:39 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":8191.077123742,"data":"[DP GPU=1] FINISHED 480/480 | 140.09 tok/s\n"}
+,{"stream_name":"stdout","time":8198.401299437,"data":"[DP GPU=0] Hadamard_ThinkCal_3b axisB 30/30 gens=480/480 chunk_dt=326.0s cum_tps=143.5\n"}
+,{"stream_name":"stdout","time":8198.401514919,"data":"INFO 11-25 21:33:47 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":8198.401679785,"data":"INFO 11-25 21:33:47 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":8198.402110857,"data":"(EngineCore pid=905) INFO 11-25 21:33:47 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":8198.402439749,"data":"(EngineCore pid=905) INFO 11-25 21:33:47 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":8198.40245185,"data":"(EngineCore pid=905) INFO 11-25 21:33:47 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":8198.402613193,"data":"(EngineCore pid=905) INFO 11-25 21:33:47 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":8202.541042077,"data":"INFO 11-25 21:33:51 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":8202.541077602,"data":"INFO 11-25 21:33:51 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":8202.541744702,"data":"INFO 11-25 21:33:51 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":8203.023483581,"data":"[DP GPU=0] FINISHED 480/480 | 143.47 tok/s\n"}
+,{"stream_name":"stdout","time":8205.564561405,"data":"[Step 3:Hadamard_ThinkCal_3b] 960/960 gens in 5126.58s (283.56 tok/s)\n"}
+,{"stream_name":"stdout","time":8205.745457666,"data":"[cleanup] Removed /tmp/ckpt_Hadamard_ThinkCal_3b\n"}
+,{"stream_name":"stdout","time":8222.037670291,"data":"INFO 11-25 21:34:10 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 6144, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 24, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/ckpt_DualSubspace_HDiff5_Fair'}\n"}
+,{"stream_name":"stdout","time":8222.042639196,"data":"INFO 11-25 21:34:10 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":8222.042744299,"data":"WARNING 11-25 21:34:10 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":8222.043278653,"data":"INFO 11-25 21:34:10 [model.py:1788] Using max model len 6144\n"}
+,{"stream_name":"stdout","time":8222.045252805,"data":"INFO 11-25 21:34:10 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":8222.046139367,"data":"INFO 11-25 21:34:10 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":8222.046239238,"data":"WARNING 11-25 21:34:10 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":8222.046464629,"data":"WARNING 11-25 21:34:10 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":8222.046955336,"data":"INFO 11-25 21:34:10 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":8222.184133842,"data":"INFO 11-25 21:34:11 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 6144, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 24, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/ckpt_DualSubspace_HDiff5_Fair'}\n"}
+,{"stream_name":"stdout","time":8222.189009817,"data":"INFO 11-25 21:34:11 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":8222.189167449,"data":"WARNING 11-25 21:34:11 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":8222.189601063,"data":"INFO 11-25 21:34:11 [model.py:1788] Using max model len 6144\n"}
+,{"stream_name":"stdout","time":8222.191429445,"data":"INFO 11-25 21:34:11 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":8222.192297667,"data":"INFO 11-25 21:34:11 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":8222.192383355,"data":"WARNING 11-25 21:34:11 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":8222.192493402,"data":"WARNING 11-25 21:34:11 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":8222.193008652,"data":"INFO 11-25 21:34:11 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":8222.195670272,"data":"INFO 11-25 21:34:11 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":8222.31088655,"data":"INFO 11-25 21:34:11 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":8222.330816141,"data":"INFO 11-25 21:34:11 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":8222.438041223,"data":"INFO 11-25 21:34:11 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":8240.656175723,"data":"(EngineCore pid=1181) INFO 11-25 21:34:29 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/ckpt_DualSubspace_HDiff5_Fair', speculative_config=None, tokenizer='/tmp/ckpt_DualSubspace_HDiff5_Fair', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=6144, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/ckpt_DualSubspace_HDiff5_Fair, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":8240.975311172,"data":"(EngineCore pid=1188) INFO 11-25 21:34:29 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/ckpt_DualSubspace_HDiff5_Fair', speculative_config=None, tokenizer='/tmp/ckpt_DualSubspace_HDiff5_Fair', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=6144, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/ckpt_DualSubspace_HDiff5_Fair, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":8241.810100645,"data":"(EngineCore pid=1181) INFO 11-25 21:34:30 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:35217 backend=nccl\n"}
+,{"stream_name":"stdout","time":8241.833669032,"data":"(EngineCore pid=1181) INFO 11-25 21:34:30 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":8241.833782235,"data":"(EngineCore pid=1181) INFO 11-25 21:34:30 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":8242.803246558,"data":"(EngineCore pid=1188) INFO 11-25 21:34:31 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:41131 backend=nccl\n"}
+,{"stream_name":"stdout","time":8242.833076917,"data":"(EngineCore pid=1188) INFO 11-25 21:34:31 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":8242.83310227,"data":"(EngineCore pid=1188) INFO 11-25 21:34:31 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":8244.479109829,"data":"(EngineCore pid=1181) INFO 11-25 21:34:33 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":8244.796261592,"data":"(EngineCore pid=1181) ERROR 11-25 21:34:33 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":8245.277560107,"data":"(EngineCore pid=1188) INFO 11-25 21:34:34 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":8245.614999827,"data":"(EngineCore pid=1188) ERROR 11-25 21:34:34 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":8248.43106342,"data":"(EngineCore pid=1181) INFO 11-25 21:34:37 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":8248.597185318,"data":"(EngineCore pid=1181) INFO 11-25 21:34:37 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 7.49 GiB. Available RAM: 25.24 GiB.\n"}
+,{"stream_name":"stdout","time":8248.59761708,"data":"(EngineCore pid=1181) INFO 11-25 21:34:37 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":8248.598447262,"data":"(EngineCore pid=1181) \rLoading safetensors checkpoint shards:   0% Completed | 0/1 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":8248.862043108,"data":"(EngineCore pid=1188) INFO 11-25 21:34:37 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":8249.049588982,"data":"(EngineCore pid=1188) INFO 11-25 21:34:37 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 7.49 GiB. Available RAM: 25.23 GiB.\n"}
+,{"stream_name":"stdout","time":8249.050237063,"data":"(EngineCore pid=1188) INFO 11-25 21:34:37 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":8249.051130646,"data":"(EngineCore pid=1188) \rLoading safetensors checkpoint shards:   0% Completed | 0/1 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":8280.494695491,"data":"(EngineCore pid=1181) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:31\u003c00:00, 31.90s/it]\n"}
+,{"stream_name":"stderr","time":8280.494823015,"data":"(EngineCore pid=1188) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:31\u003c00:00, 31.44s/it]\n"}
+,{"stream_name":"stderr","time":8280.494833989,"data":"(EngineCore pid=1181) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:31\u003c00:00, 31.90s/it]\n"}
+,{"stream_name":"stderr","time":8280.494839009,"data":"(EngineCore pid=1181) \n"}
+,{"stream_name":"stderr","time":8280.494866602,"data":"(EngineCore pid=1188) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:31\u003c00:00, 31.44s/it]\n"}
+,{"stream_name":"stderr","time":8280.494872935,"data":"(EngineCore pid=1188) \n"}
+,{"stream_name":"stdout","time":8280.543285358,"data":"(EngineCore pid=1181) INFO 11-25 21:35:09 [default_loader.py:430] Loading weights took 31.95 seconds\n"}
+,{"stream_name":"stdout","time":8280.555083448,"data":"(EngineCore pid=1188) INFO 11-25 21:35:09 [default_loader.py:430] Loading weights took 31.51 seconds\n"}
+,{"stream_name":"stdout","time":8281.603629082,"data":"(EngineCore pid=1181) INFO 11-25 21:35:10 [model_runner.py:305] Model loading took 7.5 GiB and 38.118639 seconds\n"}
+,{"stream_name":"stdout","time":8281.609999679,"data":"(EngineCore pid=1181) WARNING 11-25 21:35:10 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":8281.621484545,"data":"(EngineCore pid=1188) INFO 11-25 21:35:10 [model_runner.py:305] Model loading took 7.5 GiB and 37.212268 seconds\n"}
+,{"stream_name":"stdout","time":8281.627360106,"data":"(EngineCore pid=1188) WARNING 11-25 21:35:10 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":8287.212695097,"data":"(EngineCore pid=1181) INFO 11-25 21:35:16 [gpu_worker.py:560] Available KV cache memory: 4.95 GiB\n"}
+,{"stream_name":"stdout","time":8287.213425363,"data":"(EngineCore pid=1181) INFO 11-25 21:35:16 [kv_cache_utils.py:2177] GPU KV cache size: 36,016 tokens\n"}
+,{"stream_name":"stdout","time":8287.213446726,"data":"(EngineCore pid=1181) INFO 11-25 21:35:16 [kv_cache_utils.py:2178] Maximum concurrency for 6,144 tokens per request: 5.86x\n"}
+,{"stream_name":"stdout","time":8287.229968498,"data":"(EngineCore pid=1188) INFO 11-25 21:35:16 [gpu_worker.py:560] Available KV cache memory: 4.95 GiB\n"}
+,{"stream_name":"stdout","time":8287.230672239,"data":"(EngineCore pid=1188) INFO 11-25 21:35:16 [kv_cache_utils.py:2177] GPU KV cache size: 36,016 tokens\n"}
+,{"stream_name":"stdout","time":8287.231842977,"data":"(EngineCore pid=1188) INFO 11-25 21:35:16 [kv_cache_utils.py:2178] Maximum concurrency for 6,144 tokens per request: 5.86x\n"}
+,{"stream_name":"stdout","time":8287.303590765,"data":"(EngineCore pid=1181) INFO 11-25 21:35:16 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":8287.303725573,"data":"(EngineCore pid=1181) INFO 11-25 21:35:16 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 7.5 GiB for weight, 0.61 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5154856653` (4.8 GiB) to fit into requested memory, or `--kv-cache-memory=6608491008` (6.15 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.95 GiB.\n"}
+,{"stream_name":"stdout","time":8287.320750887,"data":"(EngineCore pid=1188) INFO 11-25 21:35:16 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":8287.320979155,"data":"(EngineCore pid=1188) INFO 11-25 21:35:16 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 7.5 GiB for weight, 0.61 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5154856653` (4.8 GiB) to fit into requested memory, or `--kv-cache-memory=6608491008` (6.15 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.95 GiB.\n"}
+,{"stream_name":"stdout","time":8288.152210594,"data":"(EngineCore pid=1181) INFO 11-25 21:35:17 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":8288.161180409,"data":"(EngineCore pid=1188) INFO 11-25 21:35:17 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":8288.685040161,"data":"(EngineCore pid=1181) INFO 11-25 21:35:17 [core.py:347] init engine (profile, create kv cache, warmup model) took 7.07 s\n"}
+,{"stream_name":"stdout","time":8288.68544816,"data":"(EngineCore pid=1188) INFO 11-25 21:35:17 [core.py:347] init engine (profile, create kv cache, warmup model) took 7.06 s\n"}
+,{"stream_name":"stdout","time":8289.755637991,"data":"(EngineCore pid=1181) INFO 11-25 21:35:18 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":8289.755674445,"data":"(EngineCore pid=1181) WARNING 11-25 21:35:18 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":8289.756496135,"data":"(EngineCore pid=1181) WARNING 11-25 21:35:18 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":8289.756530725,"data":"(EngineCore pid=1181) INFO 11-25 21:35:18 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":8289.756664682,"data":"(EngineCore pid=1181) INFO 11-25 21:35:18 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":8289.757129993,"data":"(EngineCore pid=1188) INFO 11-25 21:35:18 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":8289.757146312,"data":"(EngineCore pid=1188) WARNING 11-25 21:35:18 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":8289.757425989,"data":"(EngineCore pid=1188) WARNING 11-25 21:35:18 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":8289.759008302,"data":"(EngineCore pid=1188) INFO 11-25 21:35:18 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":8289.759240536,"data":"(EngineCore pid=1188) INFO 11-25 21:35:18 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":8289.8941036,"data":"(EngineCore pid=1181) INFO 11-25 21:35:18 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":8289.895973107,"data":"(EngineCore pid=1188) INFO 11-25 21:35:18 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":8290.034261118,"data":"(EngineCore pid=1181) WARNING 11-25 21:35:18 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":8290.037531534,"data":"(EngineCore pid=1188) WARNING 11-25 21:35:18 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":8290.152822415,"data":"(EngineCore pid=1181) WARNING 11-25 21:35:19 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":8290.155236379,"data":"(EngineCore pid=1188) WARNING 11-25 21:35:19 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":8290.85426168,"data":"[DP GPU=0] vLLM READY backend=auto max_model_len=6144 max_num_seqs=24 load=68.81s planned=480\n"}
+,{"stream_name":"stdout","time":8290.861913617,"data":"[DP GPU=1] vLLM READY backend=auto max_model_len=6144 max_num_seqs=24 load=68.9s planned=480\n"}
+,{"stream_name":"stdout","time":8454.662785981,"data":"(EngineCore pid=1188) WARNING 11-25 21:38:03 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":8498.755304106,"data":"(EngineCore pid=1181) WARNING 11-25 21:38:47 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":8602.507191224,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 2/30 gens=32/480 chunk_dt=311.5s cum_tps=158.8\n"}
+,{"stream_name":"stdout","time":8637.146794979,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 2/30 gens=32/480 chunk_dt=346.2s cum_tps=141.8\n"}
+,{"stream_name":"stdout","time":8997.748666004,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 4/30 gens=64/480 chunk_dt=360.5s cum_tps=144.8\n"}
+,{"stream_name":"stdout","time":9013.371572401,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 4/30 gens=64/480 chunk_dt=410.8s cum_tps=147.2\n"}
+,{"stream_name":"stdout","time":9175.194302238,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 6/30 gens=96/480 chunk_dt=161.8s cum_tps=151.1\n"}
+,{"stream_name":"stdout","time":9299.637178721,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 6/30 gens=96/480 chunk_dt=301.8s cum_tps=146.3\n"}
+,{"stream_name":"stdout","time":9380.729882491,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 8/30 gens=128/480 chunk_dt=205.5s cum_tps=153.5\n"}
+,{"stream_name":"stdout","time":9660.952001258,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 8/30 gens=128/480 chunk_dt=361.2s cum_tps=145.1\n"}
+,{"stream_name":"stdout","time":9715.914688279,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 10/30 gens=160/480 chunk_dt=335.1s cum_tps=151.1\n"}
+,{"stream_name":"stdout","time":10018.947977309,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 10/30 gens=160/480 chunk_dt=357.9s cum_tps=145.5\n"}
+,{"stream_name":"stdout","time":10022.340148945,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 12/30 gens=192/480 chunk_dt=306.3s cum_tps=149.4\n"}
+,{"stream_name":"stdout","time":10221.559909672,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 12/30 gens=192/480 chunk_dt=202.5s cum_tps=146.8\n"}
+,{"stream_name":"stdout","time":10364.090292077,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 14/30 gens=224/480 chunk_dt=341.7s cum_tps=147.1\n"}
+,{"stream_name":"stdout","time":10441.7026748,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 14/30 gens=224/480 chunk_dt=220.1s cum_tps=148.4\n"}
+,{"stream_name":"stdout","time":10590.261158009,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 16/30 gens=256/480 chunk_dt=226.1s cum_tps=149.3\n"}
+,{"stream_name":"stdout","time":10901.20250051,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 18/30 gens=288/480 chunk_dt=310.8s cum_tps=148.8\n"}
+,{"stream_name":"stdout","time":10971.433735821,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 16/30 gens=256/480 chunk_dt=529.6s cum_tps=142.5\n"}
+,{"stream_name":"stdout","time":11331.553342256,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 20/30 gens=320/480 chunk_dt=430.3s cum_tps=147.0\n"}
+,{"stream_name":"stdout","time":11336.625327786,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 18/30 gens=288/480 chunk_dt=365.1s cum_tps=143.8\n"}
+,{"stream_name":"stdout","time":11562.264018353,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 22/30 gens=352/480 chunk_dt=230.6s cum_tps=148.7\n"}
+,{"stream_name":"stdout","time":11774.700792716,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 20/30 gens=320/480 chunk_dt=438.0s cum_tps=143.0\n"}
+,{"stream_name":"stdout","time":12009.436974255,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 22/30 gens=352/480 chunk_dt=234.6s cum_tps=144.5\n"}
+,{"stream_name":"stdout","time":12134.571698051,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 24/30 gens=384/480 chunk_dt=572.2s cum_tps=144.9\n"}
+,{"stream_name":"stdout","time":12361.286519972,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 24/30 gens=384/480 chunk_dt=351.8s cum_tps=144.7\n"}
+,{"stream_name":"stdout","time":12451.674692646,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 26/30 gens=416/480 chunk_dt=317.0s cum_tps=144.6\n"}
+,{"stream_name":"stdout","time":12615.710808502,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 26/30 gens=416/480 chunk_dt=254.3s cum_tps=145.6\n"}
+,{"stream_name":"stdout","time":12698.916907015,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 28/30 gens=448/480 chunk_dt=247.2s cum_tps=144.2\n"}
+,{"stream_name":"stdout","time":12951.009095584,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 28/30 gens=448/480 chunk_dt=335.2s cum_tps=144.8\n"}
+,{"stream_name":"stdout","time":13164.326680221,"data":"[DP GPU=1] DualSubspace_HDiff5_Fair axisB 30/30 gens=480/480 chunk_dt=465.3s cum_tps=143.1\n"}
+,{"stream_name":"stdout","time":13164.3270079,"data":"INFO 11-25 22:56:33 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":13164.327135295,"data":"INFO 11-25 22:56:33 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":13164.327564889,"data":"(EngineCore pid=1181) INFO 11-25 22:56:33 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":13164.32793728,"data":"(EngineCore pid=1181) INFO 11-25 22:56:33 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":13164.328019289,"data":"(EngineCore pid=1181) INFO 11-25 22:56:33 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":13164.328144015,"data":"(EngineCore pid=1181) INFO 11-25 22:56:33 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":13168.497369993,"data":"INFO 11-25 22:56:37 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":13168.497408047,"data":"INFO 11-25 22:56:37 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":13168.498020758,"data":"INFO 11-25 22:56:37 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":13169.01450118,"data":"[DP GPU=1] FINISHED 480/480 | 143.06 tok/s\n"}
+,{"stream_name":"stdout","time":13264.051924493,"data":"[DP GPU=0] DualSubspace_HDiff5_Fair axisB 30/30 gens=480/480 chunk_dt=313.0s cum_tps=144.5\n"}
+,{"stream_name":"stdout","time":13264.052126068,"data":"INFO 11-25 22:58:12 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":13264.052272243,"data":"INFO 11-25 22:58:12 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":13264.052612782,"data":"(EngineCore pid=1188) INFO 11-25 22:58:12 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":13264.052976957,"data":"(EngineCore pid=1188) INFO 11-25 22:58:12 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":13264.053051312,"data":"(EngineCore pid=1188) INFO 11-25 22:58:12 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":13264.05320546,"data":"(EngineCore pid=1188) INFO 11-25 22:58:12 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":13268.134337895,"data":"INFO 11-25 22:58:17 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":13268.135832757,"data":"INFO 11-25 22:58:17 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":13268.135852876,"data":"INFO 11-25 22:58:17 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":13268.601300304,"data":"[DP GPU=0] FINISHED 480/480 | 144.45 tok/s\n"}
+,{"stream_name":"stdout","time":13271.153486811,"data":"[Step 3:DualSubspace_HDiff5_Fair] 960/960 gens in 5065.41s (287.51 tok/s)\n"}
+,{"stream_name":"stdout","time":13271.274369686,"data":"[cleanup] Removed /tmp/ckpt_DualSubspace_HDiff5_Fair\n"}
+,{"stream_name":"stdout","time":13287.419521681,"data":"INFO 11-25 22:58:36 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 6144, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 24, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/ckpt_DualSubspace_AttrSurgical'}\n"}
+,{"stream_name":"stdout","time":13287.423852112,"data":"INFO 11-25 22:58:36 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":13287.424830396,"data":"WARNING 11-25 22:58:36 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":13287.424849733,"data":"INFO 11-25 22:58:36 [model.py:1788] Using max model len 6144\n"}
+,{"stream_name":"stdout","time":13287.425673683,"data":"INFO 11-25 22:58:36 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 6144, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 24, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/ckpt_DualSubspace_AttrSurgical'}\n"}
+,{"stream_name":"stdout","time":13287.425953575,"data":"INFO 11-25 22:58:36 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":13287.426654424,"data":"INFO 11-25 22:58:36 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":13287.426773616,"data":"WARNING 11-25 22:58:36 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":13287.426877994,"data":"WARNING 11-25 22:58:36 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":13287.42730653,"data":"INFO 11-25 22:58:36 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":13287.430439681,"data":"INFO 11-25 22:58:36 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":13287.430792512,"data":"WARNING 11-25 22:58:36 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":13287.431020632,"data":"INFO 11-25 22:58:36 [model.py:1788] Using max model len 6144\n"}
+,{"stream_name":"stdout","time":13287.432641205,"data":"INFO 11-25 22:58:36 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":13287.433376224,"data":"INFO 11-25 22:58:36 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":13287.433453068,"data":"WARNING 11-25 22:58:36 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":13287.433610078,"data":"WARNING 11-25 22:58:36 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":13287.434045385,"data":"INFO 11-25 22:58:36 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":13287.539833,"data":"INFO 11-25 22:58:36 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":13287.548040664,"data":"INFO 11-25 22:58:36 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":13287.660893804,"data":"INFO 11-25 22:58:36 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":13287.674790395,"data":"INFO 11-25 22:58:36 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":13306.099557546,"data":"(EngineCore pid=1463) INFO 11-25 22:58:55 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/ckpt_DualSubspace_AttrSurgical', speculative_config=None, tokenizer='/tmp/ckpt_DualSubspace_AttrSurgical', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=6144, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/ckpt_DualSubspace_AttrSurgical, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":13306.164864612,"data":"(EngineCore pid=1470) INFO 11-25 22:58:55 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/ckpt_DualSubspace_AttrSurgical', speculative_config=None, tokenizer='/tmp/ckpt_DualSubspace_AttrSurgical', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=6144, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/ckpt_DualSubspace_AttrSurgical, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":13307.562828971,"data":"(EngineCore pid=1463) INFO 11-25 22:58:56 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:60687 backend=nccl\n"}
+,{"stream_name":"stdout","time":13307.599418558,"data":"(EngineCore pid=1463) INFO 11-25 22:58:56 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":13307.602015629,"data":"(EngineCore pid=1463) INFO 11-25 22:58:56 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":13308.097715644,"data":"(EngineCore pid=1470) INFO 11-25 22:58:56 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:41033 backend=nccl\n"}
+,{"stream_name":"stdout","time":13308.136594638,"data":"(EngineCore pid=1470) INFO 11-25 22:58:57 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":13308.136790796,"data":"(EngineCore pid=1470) INFO 11-25 22:58:57 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":13309.852575465,"data":"(EngineCore pid=1463) INFO 11-25 22:58:58 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":13310.176192315,"data":"(EngineCore pid=1463) ERROR 11-25 22:58:59 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":13310.875970811,"data":"(EngineCore pid=1470) INFO 11-25 22:58:59 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":13311.193792095,"data":"(EngineCore pid=1470) ERROR 11-25 22:59:00 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":13313.884079029,"data":"(EngineCore pid=1463) INFO 11-25 22:59:02 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":13314.060813962,"data":"(EngineCore pid=1470) INFO 11-25 22:59:02 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":13314.102844681,"data":"(EngineCore pid=1463) INFO 11-25 22:59:03 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 7.49 GiB. Available RAM: 24.92 GiB.\n"}
+,{"stream_name":"stdout","time":13314.103368267,"data":"(EngineCore pid=1463) INFO 11-25 22:59:03 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":13314.104315055,"data":"(EngineCore pid=1463) \rLoading safetensors checkpoint shards:   0% Completed | 0/1 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":13314.266760324,"data":"(EngineCore pid=1470) INFO 11-25 22:59:03 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 7.49 GiB. Available RAM: 24.92 GiB.\n"}
+,{"stream_name":"stdout","time":13314.267410424,"data":"(EngineCore pid=1470) INFO 11-25 22:59:03 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":13314.268269092,"data":"(EngineCore pid=1470) \rLoading safetensors checkpoint shards:   0% Completed | 0/1 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":13345.948640489,"data":"(EngineCore pid=1470) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:31\u003c00:00, 31.68s/it]\n"}
+,{"stream_name":"stderr","time":13345.948684068,"data":"(EngineCore pid=1463) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:31\u003c00:00, 31.84s/it]\n"}
+,{"stream_name":"stderr","time":13345.948718552,"data":"(EngineCore pid=1463) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:31\u003c00:00, 31.84s/it]\n"}
+,{"stream_name":"stderr","time":13345.948727913,"data":"(EngineCore pid=1470) \rLoading safetensors checkpoint shards: 100% Completed | 1/1 [00:31\u003c00:00, 31.68s/it]\n"}
+,{"stream_name":"stderr","time":13345.948732755,"data":"(EngineCore pid=1463) \n"}
+,{"stream_name":"stderr","time":13345.948737269,"data":"(EngineCore pid=1470) \n"}
+,{"stream_name":"stdout","time":13346.000323174,"data":"(EngineCore pid=1463) INFO 11-25 22:59:34 [default_loader.py:430] Loading weights took 31.90 seconds\n"}
+,{"stream_name":"stdout","time":13346.010107567,"data":"(EngineCore pid=1470) INFO 11-25 22:59:34 [default_loader.py:430] Loading weights took 31.74 seconds\n"}
+,{"stream_name":"stdout","time":13347.033006807,"data":"(EngineCore pid=1470) INFO 11-25 22:59:35 [model_runner.py:305] Model loading took 7.5 GiB and 37.249080 seconds\n"}
+,{"stream_name":"stdout","time":13347.037314994,"data":"(EngineCore pid=1463) INFO 11-25 22:59:35 [model_runner.py:305] Model loading took 7.5 GiB and 38.089305 seconds\n"}
+,{"stream_name":"stdout","time":13347.039433139,"data":"(EngineCore pid=1470) WARNING 11-25 22:59:35 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":13347.043315757,"data":"(EngineCore pid=1463) WARNING 11-25 22:59:35 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":13352.347081982,"data":"(EngineCore pid=1463) INFO 11-25 22:59:41 [gpu_worker.py:560] Available KV cache memory: 4.95 GiB\n"}
+,{"stream_name":"stdout","time":13352.347839929,"data":"(EngineCore pid=1463) INFO 11-25 22:59:41 [kv_cache_utils.py:2177] GPU KV cache size: 36,016 tokens\n"}
+,{"stream_name":"stdout","time":13352.347945396,"data":"(EngineCore pid=1463) INFO 11-25 22:59:41 [kv_cache_utils.py:2178] Maximum concurrency for 6,144 tokens per request: 5.86x\n"}
+,{"stream_name":"stdout","time":13352.436088606,"data":"(EngineCore pid=1463) INFO 11-25 22:59:41 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":13352.436137276,"data":"(EngineCore pid=1463) INFO 11-25 22:59:41 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 7.5 GiB for weight, 0.61 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5154856653` (4.8 GiB) to fit into requested memory, or `--kv-cache-memory=6608491008` (6.15 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.95 GiB.\n"}
+,{"stream_name":"stdout","time":13352.590748889,"data":"(EngineCore pid=1470) INFO 11-25 22:59:41 [gpu_worker.py:560] Available KV cache memory: 4.95 GiB\n"}
+,{"stream_name":"stdout","time":13352.591495279,"data":"(EngineCore pid=1470) INFO 11-25 22:59:41 [kv_cache_utils.py:2177] GPU KV cache size: 36,016 tokens\n"}
+,{"stream_name":"stdout","time":13352.5915094,"data":"(EngineCore pid=1470) INFO 11-25 22:59:41 [kv_cache_utils.py:2178] Maximum concurrency for 6,144 tokens per request: 5.86x\n"}
+,{"stream_name":"stdout","time":13352.678683512,"data":"(EngineCore pid=1470) INFO 11-25 22:59:41 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":13352.678907747,"data":"(EngineCore pid=1470) INFO 11-25 22:59:41 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 7.5 GiB for weight, 0.61 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5154856653` (4.8 GiB) to fit into requested memory, or `--kv-cache-memory=6608491008` (6.15 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.95 GiB.\n"}
+,{"stream_name":"stdout","time":13353.289323988,"data":"(EngineCore pid=1463) INFO 11-25 22:59:42 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":13353.517547551,"data":"(EngineCore pid=1470) INFO 11-25 22:59:42 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":13353.830136981,"data":"(EngineCore pid=1463) INFO 11-25 22:59:42 [core.py:347] init engine (profile, create kv cache, warmup model) took 6.79 s\n"}
+,{"stream_name":"stdout","time":13354.054119731,"data":"(EngineCore pid=1470) INFO 11-25 22:59:42 [core.py:347] init engine (profile, create kv cache, warmup model) took 7.01 s\n"}
+,{"stream_name":"stdout","time":13354.915083959,"data":"(EngineCore pid=1463) INFO 11-25 22:59:43 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":13354.915252188,"data":"(EngineCore pid=1463) WARNING 11-25 22:59:43 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":13354.915359418,"data":"(EngineCore pid=1463) WARNING 11-25 22:59:43 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":13354.91611216,"data":"(EngineCore pid=1463) INFO 11-25 22:59:43 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":13354.916916504,"data":"(EngineCore pid=1463) INFO 11-25 22:59:43 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":13355.050721931,"data":"(EngineCore pid=1463) INFO 11-25 22:59:43 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":13355.130392501,"data":"(EngineCore pid=1470) INFO 11-25 22:59:44 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":13355.131154668,"data":"(EngineCore pid=1470) WARNING 11-25 22:59:44 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":13355.131256378,"data":"(EngineCore pid=1470) WARNING 11-25 22:59:44 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":13355.132838534,"data":"(EngineCore pid=1470) INFO 11-25 22:59:44 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":13355.132859452,"data":"(EngineCore pid=1470) INFO 11-25 22:59:44 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":13355.18728333,"data":"(EngineCore pid=1463) WARNING 11-25 22:59:44 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":13355.274025886,"data":"(EngineCore pid=1470) INFO 11-25 22:59:44 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":13355.30641005,"data":"(EngineCore pid=1463) WARNING 11-25 22:59:44 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":13355.41277421,"data":"(EngineCore pid=1470) WARNING 11-25 22:59:44 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":13355.539325517,"data":"(EngineCore pid=1470) WARNING 11-25 22:59:44 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":13356.031507994,"data":"[DP GPU=1] vLLM READY backend=auto max_model_len=6144 max_num_seqs=24 load=68.69s planned=480\n"}
+,{"stream_name":"stdout","time":13356.279202353,"data":"[DP GPU=0] vLLM READY backend=auto max_model_len=6144 max_num_seqs=24 load=68.93s planned=480\n"}
+,{"stream_name":"stdout","time":13533.185459528,"data":"(EngineCore pid=1470) WARNING 11-25 23:02:42 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":13553.767213075,"data":"(EngineCore pid=1463) WARNING 11-25 23:03:02 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":13625.130887686,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 2/30 gens=32/480 chunk_dt=269.0s cum_tps=169.6\n"}
+,{"stream_name":"stdout","time":13711.372462824,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 2/30 gens=32/480 chunk_dt=355.0s cum_tps=141.8\n"}
+,{"stream_name":"stdout","time":13988.963752749,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 4/30 gens=64/480 chunk_dt=363.7s cum_tps=154.6\n"}
+,{"stream_name":"stdout","time":14079.128851527,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 4/30 gens=64/480 chunk_dt=367.7s cum_tps=145.2\n"}
+,{"stream_name":"stdout","time":14132.28131457,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 6/30 gens=96/480 chunk_dt=143.3s cum_tps=154.6\n"}
+,{"stream_name":"stdout","time":14348.254872005,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 8/30 gens=128/480 chunk_dt=215.9s cum_tps=154.8\n"}
+,{"stream_name":"stdout","time":14356.300444158,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 6/30 gens=96/480 chunk_dt=277.1s cum_tps=150.4\n"}
+,{"stream_name":"stdout","time":14733.861258829,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 10/30 gens=160/480 chunk_dt=385.5s cum_tps=151.2\n"}
+,{"stream_name":"stdout","time":14741.000565566,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 8/30 gens=128/480 chunk_dt=384.6s cum_tps=147.9\n"}
+,{"stream_name":"stdout","time":14997.205201289,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 12/30 gens=192/480 chunk_dt=263.3s cum_tps=150.3\n"}
+,{"stream_name":"stdout","time":15109.949452462,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 10/30 gens=160/480 chunk_dt=368.8s cum_tps=146.6\n"}
+,{"stream_name":"stdout","time":15326.874885461,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 14/30 gens=224/480 chunk_dt=329.6s cum_tps=148.2\n"}
+,{"stream_name":"stdout","time":15386.152231508,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 12/30 gens=192/480 chunk_dt=276.1s cum_tps=146.3\n"}
+,{"stream_name":"stdout","time":15592.370468038,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 16/30 gens=256/480 chunk_dt=265.4s cum_tps=148.0\n"}
+,{"stream_name":"stdout","time":15607.23900383,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 14/30 gens=224/480 chunk_dt=221.0s cum_tps=147.6\n"}
+,{"stream_name":"stdout","time":15913.882143887,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 18/30 gens=288/480 chunk_dt=321.4s cum_tps=146.9\n"}
+,{"stream_name":"stdout","time":16210.683804912,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 16/30 gens=256/480 chunk_dt=603.2s cum_tps=142.0\n"}
+,{"stream_name":"stdout","time":16348.391146508,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 20/30 gens=320/480 chunk_dt=434.4s cum_tps=145.6\n"}
+,{"stream_name":"stdout","time":16500.664389233,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 18/30 gens=288/480 chunk_dt=289.9s cum_tps=143.5\n"}
+,{"stream_name":"stdout","time":16674.146357764,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 22/30 gens=352/480 chunk_dt=325.6s cum_tps=146.1\n"}
+,{"stream_name":"stdout","time":16894.465941974,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 20/30 gens=320/480 chunk_dt=393.7s cum_tps=143.8\n"}
+,{"stream_name":"stdout","time":17206.751627255,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 22/30 gens=352/480 chunk_dt=312.2s cum_tps=143.3\n"}
+,{"stream_name":"stdout","time":17276.147428471,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 24/30 gens=384/480 chunk_dt=601.9s cum_tps=142.5\n"}
+,{"stream_name":"stdout","time":17569.231832249,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 24/30 gens=384/480 chunk_dt=362.3s cum_tps=143.8\n"}
+,{"stream_name":"stdout","time":17638.73468498,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 26/30 gens=416/480 chunk_dt=362.5s cum_tps=142.5\n"}
+,{"stream_name":"stdout","time":17778.640523192,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 26/30 gens=416/480 chunk_dt=209.3s cum_tps=145.4\n"}
+,{"stream_name":"stdout","time":17901.501323049,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 28/30 gens=448/480 chunk_dt=262.7s cum_tps=142.2\n"}
+,{"stream_name":"stdout","time":18055.598030009,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 28/30 gens=448/480 chunk_dt=276.9s cum_tps=144.8\n"}
+,{"stream_name":"stdout","time":18349.509479015,"data":"[DP GPU=0] DualSubspace_AttrSurgical axisB 30/30 gens=480/480 chunk_dt=293.8s cum_tps=144.9\n"}
+,{"stream_name":"stdout","time":18349.50980748,"data":"INFO 11-26 00:22:58 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":18349.50998454,"data":"INFO 11-26 00:22:58 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":18349.510418243,"data":"(EngineCore pid=1470) INFO 11-26 00:22:58 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":18349.510841028,"data":"(EngineCore pid=1470) INFO 11-26 00:22:58 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":18349.510940219,"data":"(EngineCore pid=1470) INFO 11-26 00:22:58 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":18349.511054691,"data":"(EngineCore pid=1470) INFO 11-26 00:22:58 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":18353.720097688,"data":"INFO 11-26 00:23:02 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":18353.720136031,"data":"INFO 11-26 00:23:02 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":18353.720782828,"data":"INFO 11-26 00:23:02 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":18354.214750217,"data":"[DP GPU=0] FINISHED 480/480 | 144.88 tok/s\n"}
+,{"stream_name":"stdout","time":18377.649467375,"data":"[DP GPU=1] DualSubspace_AttrSurgical axisB 30/30 gens=480/480 chunk_dt=476.0s cum_tps=141.2\n"}
+,{"stream_name":"stdout","time":18377.64972639,"data":"INFO 11-26 00:23:26 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":18377.649869646,"data":"INFO 11-26 00:23:26 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":18377.650310991,"data":"(EngineCore pid=1463) INFO 11-26 00:23:26 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":18377.650746017,"data":"(EngineCore pid=1463) INFO 11-26 00:23:26 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":18377.65085499,"data":"(EngineCore pid=1463) INFO 11-26 00:23:26 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":18377.650937535,"data":"(EngineCore pid=1463) INFO 11-26 00:23:26 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":18381.785462683,"data":"INFO 11-26 00:23:30 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":18381.785500386,"data":"INFO 11-26 00:23:30 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":18381.786131691,"data":"INFO 11-26 00:23:30 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":18382.255800975,"data":"[DP GPU=1] FINISHED 480/480 | 141.18 tok/s\n"}
+,{"stream_name":"stdout","time":18384.770099546,"data":"[Step 3:DualSubspace_AttrSurgical] 960/960 gens in 5113.5s (286.06 tok/s)\n"}
+,{"stream_name":"stdout","time":18384.850253346,"data":"[cleanup] Removed /tmp/ckpt_DualSubspace_AttrSurgical\n"}
+,{"stream_name":"stdout","time":18393.071135942,"data":"[Step 4 SUMMARY] {\n"}
+,{"stream_name":"stdout","time":18393.071167813,"data":"  \"Hadamard_ThinkCal_3b\": {\n"}
+,{"stream_name":"stdout","time":18393.071173767,"data":"    \"avg_bits\": 3.0,\n"}
+,{"stream_name":"stdout","time":18393.071178144,"data":"    \"c4\": {\n"}
+,{"stream_name":"stdout","time":18393.071182357,"data":"      \"ppl\": 21.3631,\n"}
+,{"stream_name":"stdout","time":18393.071196663,"data":"      \"kl_nats\": 0.252309,\n"}
+,{"stream_name":"stdout","time":18393.07120013,"data":"      \"tokens\": 32704,\n"}
+,{"stream_name":"stdout","time":18393.071203043,"data":"      \"nan_batches\": 0\n"}
+,{"stream_name":"stdout","time":18393.071206048,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071208883,"data":"    \"think_kl_canary\": {\n"}
+,{"stream_name":"stdout","time":18393.071211948,"data":"      \"ppl\": 2.1208,\n"}
+,{"stream_name":"stdout","time":18393.071214876,"data":"      \"kl_nats\": 0.071977,\n"}
+,{"stream_name":"stdout","time":18393.071217782,"data":"      \"tokens\": 32704,\n"}
+,{"stream_name":"stdout","time":18393.071220745,"data":"      \"nan_batches\": 0\n"}
+,{"stream_name":"stdout","time":18393.071223768,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071226581,"data":"    \"by_proj_type\": {},\n"}
+,{"stream_name":"stdout","time":18393.07122976,"data":"    \"n_b_items\": 60,\n"}
+,{"stream_name":"stdout","time":18393.071257258,"data":"    \"n_b_gens\": 960,\n"}
+,{"stream_name":"stdout","time":18393.071262844,"data":"    \"Pass_at_1\": 0.3896,\n"}
+,{"stream_name":"stdout","time":18393.071268015,"data":"    \"Maj_at_16\": 0.5417,\n"}
+,{"stream_name":"stdout","time":18393.071273,"data":"    \"Maj_at_16_s9\": 0.5417,\n"}
+,{"stream_name":"stdout","time":18393.071277767,"data":"    \"SC_lift\": 0.1521,\n"}
+,{"stream_name":"stdout","time":18393.071281903,"data":"    \"HCW_16_060\": 0.05,\n"}
+,{"stream_name":"stdout","time":18393.071286196,"data":"    \"HCW_16_060_pilot\": 0.05,\n"}
+,{"stream_name":"stdout","time":18393.071290655,"data":"    \"HCW_16_075\": 0.0333,\n"}
+,{"stream_name":"stdout","time":18393.071294803,"data":"    \"HCW_16_075_pilot\": 0.0333,\n"}
+,{"stream_name":"stdout","time":18393.071300055,"data":"    \"Q_bar\": 0.2187,\n"}
+,{"stream_name":"stdout","time":18393.071309962,"data":"    \"Q_bar_all_wrong\": 0.2187,\n"}
+,{"stream_name":"stdout","time":18393.071313296,"data":"    \"N_eff_wrong_modes\": 4.572,\n"}
+,{"stream_name":"stdout","time":18393.071316292,"data":"    \"hit_cap\": 0.1719,\n"}
+,{"stream_name":"stdout","time":18393.071319197,"data":"    \"unparseable_rate\": 0.0,\n"}
+,{"stream_name":"stdout","time":18393.071322455,"data":"    \"garble_rate\": 0.0052,\n"}
+,{"stream_name":"stdout","time":18393.071325367,"data":"    \"mean_tokens\": 1487.2,\n"}
+,{"stream_name":"stdout","time":18393.071336757,"data":"    \"maj_ladder\": {\n"}
+,{"stream_name":"stdout","time":18393.071339222,"data":"      \"1\": 0.3896,\n"}
+,{"stream_name":"stdout","time":18393.071342528,"data":"      \"2\": 0.3906,\n"}
+,{"stream_name":"stdout","time":18393.071358225,"data":"      \"4\": 0.4711,\n"}
+,{"stream_name":"stdout","time":18393.071361846,"data":"      \"8\": 0.5286,\n"}
+,{"stream_name":"stdout","time":18393.071365732,"data":"      \"16\": 0.5417,\n"}
+,{"stream_name":"stdout","time":18393.071369478,"data":"      \"32\": null\n"}
+,{"stream_name":"stdout","time":18393.07137327,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071377186,"data":"    \"w1_parity\": {\n"}
+,{"stream_name":"stdout","time":18393.071380527,"data":"      \"avg_bits\": 3.0,\n"}
+,{"stream_name":"stdout","time":18393.071383908,"data":"      \"w1_avg_bits\": 3.0,\n"}
+,{"stream_name":"stdout","time":18393.071387232,"data":"      \"selected_count\": 0,\n"}
+,{"stream_name":"stdout","time":18393.071390621,"data":"      \"w1_selected_count\": 0,\n"}
+,{"stream_name":"stdout","time":18393.071394089,"data":"      \"selected_list_sha256\": \"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\n"}
+,{"stream_name":"stdout","time":18393.07139779,"data":"      \"w1_selected_list_sha256\": \"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945\",\n"}
+,{"stream_name":"stdout","time":18393.071401497,"data":"      \"exact_selected_match\": true,\n"}
+,{"stream_name":"stdout","time":18393.071404889,"data":"      \"selected_jaccard\": 1.0,\n"}
+,{"stream_name":"stdout","time":18393.07140822,"data":"      \"c4_kl\": 0.252309,\n"}
+,{"stream_name":"stdout","time":18393.071411515,"data":"      \"w1_c4_kl\": 0.248767,\n"}
+,{"stream_name":"stdout","time":18393.071414751,"data":"      \"c4_kl_abs_diff\": 0.003542,\n"}
+,{"stream_name":"stdout","time":18393.071418219,"data":"      \"think_kl\": 0.071977,\n"}
+,{"stream_name":"stdout","time":18393.071423165,"data":"      \"w1_think_kl\": 0.070739,\n"}
+,{"stream_name":"stdout","time":18393.07143079,"data":"      \"think_kl_abs_diff\": 0.001238,\n"}
+,{"stream_name":"stdout","time":18393.071433135,"data":"      \"by_proj_type\": {},\n"}
+,{"stream_name":"stdout","time":18393.071435382,"data":"      \"w1_by_proj_type\": {}\n"}
+,{"stream_name":"stdout","time":18393.071437622,"data":"    }\n"}
+,{"stream_name":"stdout","time":18393.071440384,"data":"  },\n"}
+,{"stream_name":"stdout","time":18393.071455027,"data":"  \"DualSubspace_HDiff5_Fair\": {\n"}
+,{"stream_name":"stdout","time":18393.071459028,"data":"    \"avg_bits\": 3.6495,\n"}
+,{"stream_name":"stdout","time":18393.071462982,"data":"    \"c4\": {\n"}
+,{"stream_name":"stdout","time":18393.071466498,"data":"      \"ppl\": 20.3108,\n"}
+,{"stream_name":"stdout","time":18393.071470432,"data":"      \"kl_nats\": 0.227656,\n"}
+,{"stream_name":"stdout","time":18393.071474262,"data":"      \"tokens\": 32704,\n"}
+,{"stream_name":"stdout","time":18393.071477679,"data":"      \"nan_batches\": 0\n"}
+,{"stream_name":"stdout","time":18393.071480955,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071484093,"data":"    \"think_kl_canary\": {\n"}
+,{"stream_name":"stdout","time":18393.071487404,"data":"      \"ppl\": 2.0827,\n"}
+,{"stream_name":"stdout","time":18393.071490727,"data":"      \"kl_nats\": 0.06453,\n"}
+,{"stream_name":"stdout","time":18393.071494039,"data":"      \"tokens\": 32704,\n"}
+,{"stream_name":"stdout","time":18393.071497349,"data":"      \"nan_batches\": 0\n"}
+,{"stream_name":"stdout","time":18393.071501777,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071505012,"data":"    \"by_proj_type\": {\n"}
+,{"stream_name":"stdout","time":18393.071513357,"data":"      \"mlp.down_proj\": 16,\n"}
+,{"stream_name":"stdout","time":18393.071516943,"data":"      \"mlp.gate_proj\": 70,\n"}
+,{"stream_name":"stdout","time":18393.071520358,"data":"      \"mlp.up_proj\": 117,\n"}
+,{"stream_name":"stdout","time":18393.071523665,"data":"      \"self_attn.k_proj\": 52,\n"}
+,{"stream_name":"stdout","time":18393.071526933,"data":"      \"self_attn.o_proj\": 17,\n"}
+,{"stream_name":"stdout","time":18393.071530194,"data":"      \"self_attn.q_proj\": 223,\n"}
+,{"stream_name":"stdout","time":18393.071534942,"data":"      \"self_attn.v_proj\": 59\n"}
+,{"stream_name":"stdout","time":18393.071539911,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071543278,"data":"    \"n_b_items\": 60,\n"}
+,{"stream_name":"stdout","time":18393.071548417,"data":"    \"n_b_gens\": 960,\n"}
+,{"stream_name":"stdout","time":18393.071552186,"data":"    \"Pass_at_1\": 0.4094,\n"}
+,{"stream_name":"stdout","time":18393.071556249,"data":"    \"Maj_at_16\": 0.6399,\n"}
+,{"stream_name":"stdout","time":18393.07156055,"data":"    \"Maj_at_16_s9\": 0.6399,\n"}
+,{"stream_name":"stdout","time":18393.071564565,"data":"    \"SC_lift\": 0.2305,\n"}
+,{"stream_name":"stdout","time":18393.07156846,"data":"    \"HCW_16_060\": 0.05,\n"}
+,{"stream_name":"stdout","time":18393.071571858,"data":"    \"HCW_16_060_pilot\": 0.05,\n"}
+,{"stream_name":"stdout","time":18393.071575194,"data":"    \"HCW_16_075\": 0.0167,\n"}
+,{"stream_name":"stdout","time":18393.071578528,"data":"    \"HCW_16_075_pilot\": 0.0167,\n"}
+,{"stream_name":"stdout","time":18393.071582084,"data":"    \"Q_bar\": 0.1901,\n"}
+,{"stream_name":"stdout","time":18393.071585427,"data":"    \"Q_bar_all_wrong\": 0.1901,\n"}
+,{"stream_name":"stdout","time":18393.07158874,"data":"    \"N_eff_wrong_modes\": 5.259,\n"}
+,{"stream_name":"stdout","time":18393.071592127,"data":"    \"hit_cap\": 0.1479,\n"}
+,{"stream_name":"stdout","time":18393.071595401,"data":"    \"unparseable_rate\": 0.0,\n"}
+,{"stream_name":"stdout","time":18393.071598718,"data":"    \"garble_rate\": 0.0083,\n"}
+,{"stream_name":"stdout","time":18393.071602001,"data":"    \"mean_tokens\": 1474.1,\n"}
+,{"stream_name":"stdout","time":18393.071605267,"data":"    \"maj_ladder\": {\n"}
+,{"stream_name":"stdout","time":18393.071608582,"data":"      \"1\": 0.4094,\n"}
+,{"stream_name":"stdout","time":18393.071611867,"data":"      \"2\": 0.4088,\n"}
+,{"stream_name":"stdout","time":18393.071615075,"data":"      \"4\": 0.5141,\n"}
+,{"stream_name":"stdout","time":18393.071618334,"data":"      \"8\": 0.5985,\n"}
+,{"stream_name":"stdout","time":18393.071621653,"data":"      \"16\": 0.6399,\n"}
+,{"stream_name":"stdout","time":18393.071630533,"data":"      \"32\": null\n"}
+,{"stream_name":"stdout","time":18393.07163404,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071648904,"data":"    \"w1_parity\": {\n"}
+,{"stream_name":"stdout","time":18393.07165291,"data":"      \"avg_bits\": 3.6495,\n"}
+,{"stream_name":"stdout","time":18393.071656738,"data":"      \"w1_avg_bits\": 3.6495,\n"}
+,{"stream_name":"stdout","time":18393.071660578,"data":"      \"selected_count\": 554,\n"}
+,{"stream_name":"stdout","time":18393.07166533,"data":"      \"w1_selected_count\": 554,\n"}
+,{"stream_name":"stdout","time":18393.071668722,"data":"      \"selected_list_sha256\": \"3ff8c1a1222ab535ae30cc4765d0edfad3808eeab319f32857abc057774617f4\",\n"}
+,{"stream_name":"stdout","time":18393.0716723,"data":"      \"w1_selected_list_sha256\": \"76fa53ebc55c3d2f0e903e57d6f4bc079d1fca5b6c9bbf3122cdd6f8abf80453\",\n"}
+,{"stream_name":"stdout","time":18393.071676088,"data":"      \"exact_selected_match\": false,\n"}
+,{"stream_name":"stdout","time":18393.071683348,"data":"      \"selected_jaccard\": 0.975,\n"}
+,{"stream_name":"stdout","time":18393.071686966,"data":"      \"c4_kl\": 0.227656,\n"}
+,{"stream_name":"stdout","time":18393.071690315,"data":"      \"w1_c4_kl\": 0.228316,\n"}
+,{"stream_name":"stdout","time":18393.07169358,"data":"      \"c4_kl_abs_diff\": 0.00066,\n"}
+,{"stream_name":"stdout","time":18393.071696883,"data":"      \"think_kl\": 0.06453,\n"}
+,{"stream_name":"stdout","time":18393.071700117,"data":"      \"w1_think_kl\": 0.06442,\n"}
+,{"stream_name":"stdout","time":18393.071703483,"data":"      \"think_kl_abs_diff\": 0.00011,\n"}
+,{"stream_name":"stdout","time":18393.071707461,"data":"      \"by_proj_type\": {\n"}
+,{"stream_name":"stdout","time":18393.071730802,"data":"        \"mlp.down_proj\": 16,\n"}
+,{"stream_name":"stdout","time":18393.071737165,"data":"        \"mlp.gate_proj\": 70,\n"}
+,{"stream_name":"stdout","time":18393.071740549,"data":"        \"mlp.up_proj\": 117,\n"}
+,{"stream_name":"stdout","time":18393.071743829,"data":"        \"self_attn.k_proj\": 52,\n"}
+,{"stream_name":"stdout","time":18393.071747236,"data":"        \"self_attn.o_proj\": 17,\n"}
+,{"stream_name":"stdout","time":18393.071751981,"data":"        \"self_attn.q_proj\": 223,\n"}
+,{"stream_name":"stdout","time":18393.071755332,"data":"        \"self_attn.v_proj\": 59\n"}
+,{"stream_name":"stdout","time":18393.07175895,"data":"      },\n"}
+,{"stream_name":"stdout","time":18393.07176209,"data":"      \"w1_by_proj_type\": {\n"}
+,{"stream_name":"stdout","time":18393.071765443,"data":"        \"mlp.down_proj\": 15,\n"}
+,{"stream_name":"stdout","time":18393.071768788,"data":"        \"mlp.gate_proj\": 70,\n"}
+,{"stream_name":"stdout","time":18393.071772069,"data":"        \"mlp.up_proj\": 119,\n"}
+,{"stream_name":"stdout","time":18393.071775307,"data":"        \"self_attn.k_proj\": 52,\n"}
+,{"stream_name":"stdout","time":18393.071778702,"data":"        \"self_attn.o_proj\": 18,\n"}
+,{"stream_name":"stdout","time":18393.07178205,"data":"        \"self_attn.q_proj\": 223,\n"}
+,{"stream_name":"stdout","time":18393.071790709,"data":"        \"self_attn.v_proj\": 57\n"}
+,{"stream_name":"stdout","time":18393.071794047,"data":"      }\n"}
+,{"stream_name":"stdout","time":18393.071813828,"data":"    }\n"}
+,{"stream_name":"stdout","time":18393.071817716,"data":"  },\n"}
+,{"stream_name":"stdout","time":18393.071821307,"data":"  \"DualSubspace_AttrSurgical\": {\n"}
+,{"stream_name":"stdout","time":18393.071824923,"data":"    \"avg_bits\": 3.6495,\n"}
+,{"stream_name":"stdout","time":18393.071829002,"data":"    \"c4\": {\n"}
+,{"stream_name":"stdout","time":18393.071832427,"data":"      \"ppl\": 20.1811,\n"}
+,{"stream_name":"stdout","time":18393.071835832,"data":"      \"kl_nats\": 0.217652,\n"}
+,{"stream_name":"stdout","time":18393.071839132,"data":"      \"tokens\": 32704,\n"}
+,{"stream_name":"stdout","time":18393.071842495,"data":"      \"nan_batches\": 0\n"}
+,{"stream_name":"stdout","time":18393.071845738,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071848955,"data":"    \"think_kl_canary\": {\n"}
+,{"stream_name":"stdout","time":18393.071852337,"data":"      \"ppl\": 2.0726,\n"}
+,{"stream_name":"stdout","time":18393.071855643,"data":"      \"kl_nats\": 0.060313,\n"}
+,{"stream_name":"stdout","time":18393.071858952,"data":"      \"tokens\": 32704,\n"}
+,{"stream_name":"stdout","time":18393.071862279,"data":"      \"nan_batches\": 0\n"}
+,{"stream_name":"stdout","time":18393.071865576,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.071868762,"data":"    \"by_proj_type\": {\n"}
+,{"stream_name":"stdout","time":18393.071872682,"data":"      \"mlp.down_proj\": 43,\n"}
+,{"stream_name":"stdout","time":18393.071880124,"data":"      \"mlp.gate_proj\": 5,\n"}
+,{"stream_name":"stdout","time":18393.071883759,"data":"      \"mlp.up_proj\": 38,\n"}
+,{"stream_name":"stdout","time":18393.071892339,"data":"      \"self_attn.k_proj\": 48,\n"}
+,{"stream_name":"stdout","time":18393.071895538,"data":"      \"self_attn.o_proj\": 70,\n"}
+,{"stream_name":"stdout","time":18393.071911718,"data":"      \"self_attn.q_proj\": 197,\n"}
+,{"stream_name":"stdout","time":18393.071916271,"data":"      \"self_attn.v_proj\": 153\n"}
+,{"stream_name":"stdout","time":18393.071920079,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.0719241,"data":"    \"n_b_items\": 60,\n"}
+,{"stream_name":"stdout","time":18393.071927856,"data":"    \"n_b_gens\": 960,\n"}
+,{"stream_name":"stdout","time":18393.071931256,"data":"    \"Pass_at_1\": 0.4271,\n"}
+,{"stream_name":"stdout","time":18393.071934502,"data":"    \"Maj_at_16\": 0.65,\n"}
+,{"stream_name":"stdout","time":18393.071937746,"data":"    \"Maj_at_16_s9\": 0.65,\n"}
+,{"stream_name":"stdout","time":18393.071941002,"data":"    \"SC_lift\": 0.2229,\n"}
+,{"stream_name":"stdout","time":18393.071944218,"data":"    \"HCW_16_060\": 0.0333,\n"}
+,{"stream_name":"stdout","time":18393.071947539,"data":"    \"HCW_16_060_pilot\": 0.0333,\n"}
+,{"stream_name":"stdout","time":18393.071950833,"data":"    \"HCW_16_075\": 0.0333,\n"}
+,{"stream_name":"stdout","time":18393.071954032,"data":"    \"HCW_16_075_pilot\": 0.0333,\n"}
+,{"stream_name":"stdout","time":18393.071957328,"data":"    \"Q_bar\": 0.2341,\n"}
+,{"stream_name":"stdout","time":18393.071960531,"data":"    \"Q_bar_all_wrong\": 0.2341,\n"}
+,{"stream_name":"stdout","time":18393.071963844,"data":"    \"N_eff_wrong_modes\": 4.271,\n"}
+,{"stream_name":"stdout","time":18393.071967208,"data":"    \"hit_cap\": 0.1583,\n"}
+,{"stream_name":"stdout","time":18393.071970472,"data":"    \"unparseable_rate\": 0.0,\n"}
+,{"stream_name":"stdout","time":18393.071981516,"data":"    \"garble_rate\": 0.0177,\n"}
+,{"stream_name":"stdout","time":18393.071986504,"data":"    \"mean_tokens\": 1491.6,\n"}
+,{"stream_name":"stdout","time":18393.071992788,"data":"    \"maj_ladder\": {\n"}
+,{"stream_name":"stdout","time":18393.072007821,"data":"      \"1\": 0.4271,\n"}
+,{"stream_name":"stdout","time":18393.072011639,"data":"      \"2\": 0.4278,\n"}
+,{"stream_name":"stdout","time":18393.072015434,"data":"      \"4\": 0.5182,\n"}
+,{"stream_name":"stdout","time":18393.07201941,"data":"      \"8\": 0.5991,\n"}
+,{"stream_name":"stdout","time":18393.072023182,"data":"      \"16\": 0.65,\n"}
+,{"stream_name":"stdout","time":18393.072026947,"data":"      \"32\": null\n"}
+,{"stream_name":"stdout","time":18393.072030282,"data":"    },\n"}
+,{"stream_name":"stdout","time":18393.072033487,"data":"    \"w1_parity\": {\n"}
+,{"stream_name":"stdout","time":18393.072036919,"data":"      \"avg_bits\": 3.6495,\n"}
+,{"stream_name":"stdout","time":18393.072040239,"data":"      \"w1_avg_bits\": 3.6495,\n"}
+,{"stream_name":"stdout","time":18393.072043538,"data":"      \"selected_count\": 554,\n"}
+,{"stream_name":"stdout","time":18393.072046912,"data":"      \"w1_selected_count\": 554,\n"}
+,{"stream_name":"stdout","time":18393.072050323,"data":"      \"selected_list_sha256\": \"02bacd28800508850554c64cd61443122975683744638b5ff2a155a312540dea\",\n"}
+,{"stream_name":"stdout","time":18393.072053911,"data":"      \"w1_selected_list_sha256\": \"80d65ad7e3f95232d47cc8af980f6778e284b3cc755f537ee66dab485e077568\",\n"}
+,{"stream_name":"stdout","time":18393.072057474,"data":"      \"exact_selected_match\": false,\n"}
+,{"stream_name":"stdout","time":18393.072060945,"data":"      \"selected_jaccard\": 0.9928,\n"}
+,{"stream_name":"stdout","time":18393.072067876,"data":"      \"c4_kl\": 0.217652,\n"}
+,{"stream_name":"stdout","time":18393.072071187,"data":"      \"w1_c4_kl\": 0.217236,\n"}
+,{"stream_name":"stdout","time":18393.072074452,"data":"      \"c4_kl_abs_diff\": 0.000416,\n"}
+,{"stream_name":"stdout","time":18393.072077806,"data":"      \"think_kl\": 0.060313,\n"}
+,{"stream_name":"stdout","time":18393.072082658,"data":"      \"w1_think_kl\": 0.06023,\n"}
+,{"stream_name":"stdout","time":18393.072090022,"data":"      \"think_kl_abs_diff\": 8.3e-05,\n"}
+,{"stream_name":"stdout","time":18393.072093231,"data":"      \"by_proj_type\": {\n"}
+,{"stream_name":"stdout","time":18393.072108276,"data":"        \"mlp.down_proj\": 43,\n"}
+,{"stream_name":"stdout","time":18393.072112198,"data":"        \"mlp.gate_proj\": 5,\n"}
+,{"stream_name":"stdout","time":18393.072115993,"data":"        \"mlp.up_proj\": 38,\n"}
+,{"stream_name":"stdout","time":18393.072119972,"data":"        \"self_attn.k_proj\": 48,\n"}
+,{"stream_name":"stdout","time":18393.072123892,"data":"        \"self_attn.o_proj\": 70,\n"}
+,{"stream_name":"stdout","time":18393.072127194,"data":"        \"self_attn.q_proj\": 197,\n"}
+,{"stream_name":"stdout","time":18393.072130535,"data":"        \"self_attn.v_proj\": 153\n"}
+,{"stream_name":"stdout","time":18393.072133838,"data":"      },\n"}
+,{"stream_name":"stdout","time":18393.072137031,"data":"      \"w1_by_proj_type\": {\n"}
+,{"stream_name":"stdout","time":18393.072140271,"data":"        \"mlp.down_proj\": 42,\n"}
+,{"stream_name":"stdout","time":18393.072143516,"data":"        \"mlp.gate_proj\": 6,\n"}
+,{"stream_name":"stdout","time":18393.072146729,"data":"        \"mlp.up_proj\": 38,\n"}
+,{"stream_name":"stdout","time":18393.072150141,"data":"        \"self_attn.k_proj\": 48,\n"}
+,{"stream_name":"stdout","time":18393.072153518,"data":"        \"self_attn.o_proj\": 70,\n"}
+,{"stream_name":"stdout","time":18393.072156779,"data":"        \"self_attn.q_proj\": 198,\n"}
+,{"stream_name":"stdout","time":18393.072160016,"data":"        \"self_attn.v_proj\": 152\n"}
+,{"stream_name":"stdout","time":18393.072163238,"data":"      }\n"}
+,{"stream_name":"stdout","time":18393.072166371,"data":"    }\n"}
+,{"stream_name":"stdout","time":18393.072169538,"data":"  }\n"}
+,{"stream_name":"stdout","time":18393.072172736,"data":"}\n"}
+,{"stream_name":"stdout","time":18393.327643481,"data":"[manifest] total_seconds=18392.0s | summaries=3\n"}
+,{"stream_name":"stderr","time":18395.864619353,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18395.864662876,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18396.209173133,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18396.20919701,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":18397.353852855,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":18400.835886792,"data":"[NbConvertApp] Writing 826141 bytes to __results__.html\n"}
+]

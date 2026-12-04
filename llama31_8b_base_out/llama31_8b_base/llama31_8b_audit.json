@@ -1,0 +1,29 @@
+{
+  "variants": {
+    "FP16": {
+      "c4": {
+        "ppl": 8.73,
+        "kl_nats": 0.0,
+        "tokens": 8176
+      },
+      "canary": {
+        "ppl": 2.2443,
+        "kl_nats": 0.0,
+        "tokens": 8176
+      }
+    },
+    "Wiki_GPTQ3": {
+      "quant_sec": 1050.16,
+      "c4": {
+        "ppl": 12.3659,
+        "kl_nats": 0.410512,
+        "tokens": 8176
+      },
+      "canary": {
+        "ppl": 11.7077,
+        "kl_nats": 1.731303,
+        "tokens": 8176
+      }
+    }
+  }
+}

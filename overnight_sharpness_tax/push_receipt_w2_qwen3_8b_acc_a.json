@@ -1,0 +1,19 @@
+{
+  "ref": "/code/bnhmcnh/icml27-sharpness-tax-w2-qwen3-8b",
+  "url": "https://www.kaggle.com/code/bnhmcnh/icml27-sharpness-tax-w2-qwen3-8b",
+  "version_number": 2,
+  "error": "",
+  "invalid_tags": [],
+  "pushed_at_epoch": 1796364932.5297856,
+  "quota_snapshot": {
+    "acc_key": "acc_a",
+    "owner": "bnhmcnh",
+    "allowed_hours": 30.0,
+    "used_hours": 13.81,
+    "remaining_hours": 16.19,
+    "quota_refresh_time": "2026-12-05 00:00:00",
+    "active_kernels": [],
+    "own_active": [],
+    "foreign_active": []
+  }
+}

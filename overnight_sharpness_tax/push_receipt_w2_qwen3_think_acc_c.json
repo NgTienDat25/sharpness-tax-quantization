@@ -1,0 +1,19 @@
+{
+  "ref": "/code/luellthevawreak/icml27-sharpness-tax-w2-qwen3-think",
+  "url": "https://www.kaggle.com/code/luellthevawreak/icml27-sharpness-tax-w2-qwen3-think",
+  "version_number": 1,
+  "error": "",
+  "invalid_tags": [],
+  "pushed_at_epoch": 1796350315.3266501,
+  "quota_snapshot": {
+    "acc_key": "acc_c",
+    "owner": "luellthevawreak",
+    "allowed_hours": 30.0,
+    "used_hours": 6.93,
+    "remaining_hours": 23.07,
+    "quota_refresh_time": "2026-12-05 00:00:00",
+    "active_kernels": [],
+    "own_active": [],
+    "foreign_active": []
+  }
+}

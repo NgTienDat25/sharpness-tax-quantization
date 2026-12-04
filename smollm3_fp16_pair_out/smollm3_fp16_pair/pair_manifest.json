@@ -1,0 +1,140 @@
+{
+  "pair_tag": "fp16_pair",
+  "total_seconds": 11871.46,
+  "variants": [
+    {
+      "protocol": "V4.2-LOCKED-PILOT-SMOLLM3",
+      "model_id": "HuggingFaceTB/SmolLM3-3B",
+      "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+      "variant": "FP16",
+      "base_seed": 20261125,
+      "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+      "quant_sec": 0.0,
+      "combined_2xT4_tps": 343.78,
+      "generations_planned": 2520,
+      "generations_completed": 2520,
+      "generations_hash": "5b34a8a8a5bbad08bad37d64578b33a6bf9864ba8a9bf26526a81cd3aaeb44e9",
+      "ckpt_deleted": true,
+      "total_seconds": 5986.77,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "load_sec": 89.34,
+          "gen_sec": 5628.47,
+          "completed": 1260,
+          "planned": 1260,
+          "aborted": false,
+          "total_new_tokens": 988807,
+          "tok_per_sec": 175.68,
+          "garble": 1,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 300,
+              "tokens": 199922,
+              "seconds": 1128.18,
+              "tok_per_sec": 177.21
+            },
+            "axisB": {
+              "gens": 960,
+              "tokens": 788885,
+              "seconds": 4500.29,
+              "tok_per_sec": 175.3
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "load_sec": 89.33,
+          "gen_sec": 5849.65,
+          "completed": 1260,
+          "planned": 1260,
+          "aborted": false,
+          "total_new_tokens": 983312,
+          "tok_per_sec": 168.1,
+          "garble": 0,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 300,
+              "tokens": 193938,
+              "seconds": 1078.33,
+              "tok_per_sec": 179.85
+            },
+            "axisB": {
+              "gens": 960,
+              "tokens": 789374,
+              "seconds": 4771.32,
+              "tok_per_sec": 165.44
+            }
+          }
+        }
+      ]
+    },
+    {
+      "protocol": "V4.2-LOCKED-PILOT-SMOLLM3",
+      "model_id": "HuggingFaceTB/SmolLM3-3B",
+      "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+      "variant": "FP16_AA",
+      "base_seed": 20269999,
+      "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+      "quant_sec": 0.0,
+      "combined_2xT4_tps": 343.99,
+      "generations_planned": 2520,
+      "generations_completed": 2520,
+      "generations_hash": "b36d5cd6e8c6812f4a098eab8aeacd857d45febe89e46aaec19e3b44cd33a001",
+      "ckpt_deleted": true,
+      "total_seconds": 5828.21,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "load_sec": 57.79,
+          "gen_sec": 5720.88,
+          "completed": 1260,
+          "planned": 1260,
+          "aborted": false,
+          "total_new_tokens": 990992,
+          "tok_per_sec": 173.22,
+          "garble": 1,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 300,
+              "tokens": 196885,
+              "seconds": 1068.95,
+              "tok_per_sec": 184.18
+            },
+            "axisB": {
+              "gens": 960,
+              "tokens": 794107,
+              "seconds": 4651.92,
+              "tok_per_sec": 170.71
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "load_sec": 57.54,
+          "gen_sec": 5747.43,
+          "completed": 1260,
+          "planned": 1260,
+          "aborted": false,
+          "total_new_tokens": 981467,
+          "tok_per_sec": 170.77,
+          "garble": 0,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 300,
+              "tokens": 192210,
+              "seconds": 1021.21,
+              "tok_per_sec": 188.22
+            },
+            "axisB": {
+              "gens": 960,
+              "tokens": 789257,
+              "seconds": 4726.22,
+              "tok_per_sec": 167.0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

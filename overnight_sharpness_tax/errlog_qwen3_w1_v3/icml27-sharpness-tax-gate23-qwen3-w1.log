@@ -1,0 +1,396 @@
+[{"stream_name":"stderr","time":6.830863068,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.830932331,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.830942004,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.830944703,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.404833333,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.404866493,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.404871836,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.404875785,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.599346727,"data":"[unpack] 13 files unpacked to /tmp/gate23_repo\n"}
+,{"stream_name":"stdout","time":8.641775913,"data":"[GPU] 0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":8.641802245000001,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":62.804292393,"data":"[install_vllm] OK in 54.2s\n"}
+,{"stream_name":"stdout","time":71.340071829,"data":"test_cauchy_schwarz_ceq_strictly_beats_hadamard_on_anisotropic_fisher (__main__.TestCEQCorePureMath.test_cauchy_schwarz_ceq_strictly_beats_hadamard_on_anisotropic_fisher)\n"}
+,{"stream_name":"stdout","time":71.340107783,"data":"Prove numerically that g_j* = (F_j / M_j)^0.25 strictly beats standard Hadamard (g_j=1). ... ok\n"}
+,{"stream_name":"stdout","time":71.340114495,"data":"test_e2m1_codebook_and_midpoints (__main__.TestCEQCorePureMath.test_e2m1_codebook_and_midpoints) ... ok\n"}
+,{"stream_name":"stdout","time":71.340119165,"data":"test_symmetric_js_fisher_maximizes_at_conflict_boundary (__main__.TestCEQCorePureMath.test_symmetric_js_fisher_maximizes_at_conflict_boundary)\n"}
+,{"stream_name":"stdout","time":71.340124033,"data":"Verify midpoint q_bar = 0.5*(P^c + P^a) stays ~0.25 variance at conflict boundary where single-branch KL vanishes 500x! ... ok\n"}
+,{"stream_name":"stdout","time":71.340128775,"data":"test_theorem1_hadamard_smudging_and_ceq_dominates_both (__main__.TestCEQCorePureMath.test_theorem1_hadamard_smudging_and_ceq_dominates_both)\n"}
+,{"stream_name":"stdout","time":71.340133942,"data":"Theorem 1: when Cov(M, F) \u003c 0, Hadamard is strictly worse than unrotated, while CEQ strictly beats BOTH! ... ok\n"}
+,{"stream_name":"stdout","time":71.34013945,"data":"test_ceq_gptq_phi_metric_prevents_cholesky_cancellation (__main__.TestCEQCoreTorch.test_ceq_gptq_phi_metric_prevents_cholesky_cancellation)\n"}
+,{"stream_name":"stdout","time":71.340144278,"data":"Verify Phi*H_tilde*Phi fixes G^-1(G H^-1 G)G^-1 = H^-1 cancellation and beats QuaRot-GPTQ on MXFP4! ... ok\n"}
+,{"stream_name":"stdout","time":71.340148925,"data":"test_gqa_lossless_scale_absorption (__main__.TestCEQCoreTorch.test_gqa_lossless_scale_absorption) ... ok\n"}
+,{"stream_name":"stdout","time":71.340153486,"data":"test_mxfp4_idempotency_and_gptq_beats_rtn (__main__.TestCEQCoreTorch.test_mxfp4_idempotency_and_gptq_beats_rtn) ... ok\n"}
+,{"stream_name":"stdout","time":71.340158936,"data":"test_theorem1_stage_audit_torch (__main__.TestCEQCoreTorch.test_theorem1_stage_audit_torch) ... ok\n"}
+,{"stream_name":"stdout","time":71.340163946,"data":"\n"}
+,{"stream_name":"stdout","time":71.340168396,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":71.340201703,"data":"Ran 8 tests in 6.799s\n"}
+,{"stream_name":"stdout","time":71.340204644,"data":"\n"}
+,{"stream_name":"stdout","time":71.340206802,"data":"OK\n"}
+,{"stream_name":"stdout","time":71.340208965,"data":"\n"}
+,{"stream_name":"stdout","time":115.497871697,"data":"[snapshot] /tmp/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c\n"}
+,{"stream_name":"stderr","time":143.908883752,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":143.908916807,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1503, in load_library\n"}
+,{"stream_name":"stderr","time":143.908922699,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":143.908927211,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1503, in load_library\n"}
+,{"stream_name":"stderr","time":143.908933818,"data":"    ctypes.CDLL(path)\n"}
+,{"stream_name":"stderr","time":143.908942434,"data":"    ctypes.CDLL(path)\n"}
+,{"stream_name":"stderr","time":143.908946157,"data":"  File \"/usr/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n"}
+,{"stream_name":"stderr","time":143.908949391,"data":"  File \"/usr/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n"}
+,{"stream_name":"stderr","time":143.9116404,"data":"    self._handle = _dlopen(self._name, mode)\n"}
+,{"stream_name":"stderr","time":143.911666262,"data":"    self._handle = _dlopen(self._name, mode)\n"}
+,{"stream_name":"stderr","time":143.911672185,"data":"                                    ^ ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":143.911677119,"data":"\n"}
+,{"stream_name":"stderr","time":143.911681903,"data":"OSErrorOSError: : libnvrtc.so.13: cannot open shared object file: No such file or directorylibnvrtc.so.13: cannot open shared object file: No such file or directory\n"}
+,{"stream_name":"stderr","time":143.911687327,"data":"\n"}
+,{"stream_name":"stderr","time":143.911691971,"data":"\n"}
+,{"stream_name":"stderr","time":143.91169663,"data":"\n"}
+,{"stream_name":"stderr","time":143.911702067,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":143.911707361,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":143.911712334,"data":"\n"}
+,{"stream_name":"stderr","time":143.911716803,"data":"\n"}
+,{"stream_name":"stderr","time":143.911721085,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":143.911726496,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":143.911730937,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 514, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911735841,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 514, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911740876,"data":"    main()\n"}
+,{"stream_name":"stderr","time":143.911745133,"data":"    main()\n"}
+,{"stream_name":"stderr","time":143.911749721,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 320, in main\n"}
+,{"stream_name":"stderr","time":143.911755069,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 320, in main\n"}
+,{"stream_name":"stderr","time":143.911760321,"data":"        from vllm import SamplingParams\n"}
+,{"stream_name":"stderr","time":143.911765129,"data":"from vllm import SamplingParams\n"}
+,{"stream_name":"stderr","time":143.911769881,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1412, in _handle_fromlist\n"}
+,{"stream_name":"stderr","time":143.911784197,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1412, in _handle_fromlist\n"}
+,{"stream_name":"stderr","time":143.911788189,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/__init__.py\", line 70, in __getattr__\n"}
+,{"stream_name":"stderr","time":143.911791827,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/__init__.py\", line 70, in __getattr__\n"}
+,{"stream_name":"stderr","time":143.911795829,"data":"        module = import_module(module_name, __package__)\n"}
+,{"stream_name":"stderr","time":143.911799608,"data":"module = import_module(module_name, __package__)\n"}
+,{"stream_name":"stderr","time":143.911812982,"data":"                         ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":143.911817992,"data":"^^^^^  File \"/usr/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n"}
+,{"stream_name":"stderr","time":143.911822201,"data":"\n"}
+,{"stream_name":"stderr","time":143.911826197,"data":"  File \"/usr/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n"}
+,{"stream_name":"stderr","time":143.911830701,"data":"        return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":143.911835239,"data":"return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":143.911839117,"data":"                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":143.911843231,"data":"^\n"}
+,{"stream_name":"stderr","time":143.911847112,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/sampling_params.py\", line 23, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911852894,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/sampling_params.py\", line 23, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911857408,"data":"        from vllm.v1.serial_utils import PydanticMsgspecMixin\n"}
+,{"stream_name":"stderr","time":143.911860939,"data":"from vllm.v1.serial_utils import PydanticMsgspecMixin\n"}
+,{"stream_name":"stderr","time":143.911864613,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/v1/serial_utils.py\", line 25, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911868888,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/v1/serial_utils.py\", line 25, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911872905,"data":"        from vllm.multimodal.inputs import (from vllm.multimodal.inputs import (\n"}
+,{"stream_name":"stderr","time":143.911876704,"data":"\n"}
+,{"stream_name":"stderr","time":143.911880491,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/__init__.py\", line 3, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911885205,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/__init__.py\", line 3, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911889313,"data":"        from .hasher import MultiModalHasher\n"}
+,{"stream_name":"stderr","time":143.911893069,"data":"from .hasher import MultiModalHasher\n"}
+,{"stream_name":"stderr","time":143.911896541,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/hasher.py\", line 17, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911900818,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/hasher.py\", line 17, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911905187,"data":"        from .media import MediaWithBytes\n"}
+,{"stream_name":"stderr","time":143.911909137,"data":"from .media import MediaWithBytes\n"}
+,{"stream_name":"stderr","time":143.911919109,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/__init__.py\", line 5, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911924227,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/__init__.py\", line 5, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911928451,"data":"        from .connector import MEDIA_CONNECTOR_REGISTRY, MediaConnector\n"}
+,{"stream_name":"stderr","time":143.911932385,"data":"from .connector import MEDIA_CONNECTOR_REGISTRY, MediaConnector\n"}
+,{"stream_name":"stderr","time":143.911936379,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/connector.py\", line 28, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911940198,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/connector.py\", line 28, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911944701,"data":"        from vllm.multimodal.video import get_video_loader_backend_for_processor\n"}
+,{"stream_name":"stderr","time":143.911948437,"data":"from vllm.multimodal.video import get_video_loader_backend_for_processor\n"}
+,{"stream_name":"stderr","time":143.911952267,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/video.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911956312,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/video.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911960648,"data":"        from torchcodec.decoders import VideoDecoderfrom torchcodec.decoders import VideoDecoder\n"}
+,{"stream_name":"stderr","time":143.911965002,"data":"\n"}
+,{"stream_name":"stderr","time":143.911968925,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/__init__.py\", line 13, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911974722,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/__init__.py\", line 13, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911978978,"data":"        from . import decoders, encoders, samplers, transforms  # noqa\n"}
+,{"stream_name":"stderr","time":143.911982957,"data":"from . import decoders, encoders, samplers, transforms  # noqa\n"}
+,{"stream_name":"stderr","time":143.911986458,"data":"       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":143.911990389,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/decoders/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.911994987,"data":"    from .._core import AudioStreamMetadata, VideoStreamMetadata\n"}
+,{"stream_name":"stderr","time":143.911999489,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.912003984,"data":"    from ._metadata import (\n"}
+,{"stream_name":"stderr","time":143.912008201,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/_metadata.py\", line 16, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.912053945,"data":"    from torchcodec._core.ops import (\n"}
+,{"stream_name":"stderr","time":143.912066026,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/ops.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.91267085,"data":"     load_image_library()^\n"}
+,{"stream_name":"stderr","time":143.912835546,"data":"^^^^^^^^^^^^^^^^^^  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_internally_replaced_utils.py\", line 50, in load_image_library\n"}
+,{"stream_name":"stderr","time":143.912914202,"data":"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":143.912920304,"data":"    torch.ops.load_library(image_library_path)\n"}
+,{"stream_name":"stderr","time":143.912924307,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/decoders/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.912928659,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1505, in load_library\n"}
+,{"stream_name":"stderr","time":143.912932704,"data":"    from .._core import AudioStreamMetadata, VideoStreamMetadata\n"}
+,{"stream_name":"stderr","time":143.912936742,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.912940882,"data":"    from ._metadata import (\n"}
+,{"stream_name":"stderr","time":143.912944651,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/_metadata.py\", line 16, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.912948764,"data":"    from torchcodec._core.ops import (\n"}
+,{"stream_name":"stderr","time":143.912952407,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/ops.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":143.912956531,"data":"    load_image_library()\n"}
+,{"stream_name":"stderr","time":143.9129601,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_internally_replaced_utils.py\", line 50, in load_image_library\n"}
+,{"stream_name":"stderr","time":143.912968181,"data":"    torch.ops.load_library(image_library_path)\n"}
+,{"stream_name":"stderr","time":143.912973259,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1505, in load_library\n"}
+,{"stream_name":"stderr","time":143.912977952,"data":"    raise OSError(f\"Could not load this library: {path}\") from e\n"}
+,{"stream_name":"stderr","time":143.9129827,"data":"OSError: Could not load this library: /usr/local/lib/python3.12/dist-packages/torchcodec/libtorchcodec_image.so\n"}
+,{"stream_name":"stderr","time":143.913282474,"data":"    raise OSError(f\"Could not load this library: {path}\") from e\n"}
+,{"stream_name":"stderr","time":143.913290736,"data":"OSError: Could not load this library: /usr/local/lib/python3.12/dist-packages/torchcodec/libtorchcodec_image.so\n"}
+,{"stream_name":"stderr","time":144.11228176,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":144.11234214,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1503, in load_library\n"}
+,{"stream_name":"stderr","time":144.112348535,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":144.112352405,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1503, in load_library\n"}
+,{"stream_name":"stderr","time":144.112356291,"data":"    ctypes.CDLL(path)\n"}
+,{"stream_name":"stderr","time":144.112359876,"data":"    ctypes.CDLL(path)\n"}
+,{"stream_name":"stderr","time":144.112364253,"data":"  File \"/usr/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n"}
+,{"stream_name":"stderr","time":144.112368033,"data":"  File \"/usr/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n"}
+,{"stream_name":"stderr","time":144.11237192,"data":"    self._handle = _dlopen(self._name, mode)\n"}
+,{"stream_name":"stderr","time":144.112375796,"data":"    self._handle = _dlopen(self._name, mode)\n"}
+,{"stream_name":"stderr","time":144.112379632,"data":"                                    ^ ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.112383704,"data":"\n"}
+,{"stream_name":"stderr","time":144.112399653,"data":"OSErrorOSError: : libnvrtc.so.13: cannot open shared object file: No such file or directorylibnvrtc.so.13: cannot open shared object file: No such file or directory\n"}
+,{"stream_name":"stderr","time":144.112404051,"data":"\n"}
+,{"stream_name":"stderr","time":144.112407635,"data":"\n"}
+,{"stream_name":"stderr","time":144.112411199,"data":"\n"}
+,{"stream_name":"stderr","time":144.112414608,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":144.112418831,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":144.112422743,"data":"\n"}
+,{"stream_name":"stderr","time":144.112426767,"data":"\n"}
+,{"stream_name":"stderr","time":144.11243047,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":144.112434138,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":144.112437701,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 514, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112442367,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 514, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112446962,"data":"    main()\n"}
+,{"stream_name":"stderr","time":144.112450828,"data":"    main()\n"}
+,{"stream_name":"stderr","time":144.112454506,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 320, in main\n"}
+,{"stream_name":"stderr","time":144.112458483,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 320, in main\n"}
+,{"stream_name":"stderr","time":144.112462448,"data":"        from vllm import SamplingParams\n"}
+,{"stream_name":"stderr","time":144.112466193,"data":"from vllm import SamplingParams\n"}
+,{"stream_name":"stderr","time":144.11246981,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1412, in _handle_fromlist\n"}
+,{"stream_name":"stderr","time":144.112474253,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1412, in _handle_fromlist\n"}
+,{"stream_name":"stderr","time":144.112478258,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/__init__.py\", line 70, in __getattr__\n"}
+,{"stream_name":"stderr","time":144.11248237,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/__init__.py\", line 70, in __getattr__\n"}
+,{"stream_name":"stderr","time":144.112486741,"data":"        module = import_module(module_name, __package__)\n"}
+,{"stream_name":"stderr","time":144.112490556,"data":"module = import_module(module_name, __package__)\n"}
+,{"stream_name":"stderr","time":144.112494292,"data":"                         ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.112498368,"data":"^^^^^  File \"/usr/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n"}
+,{"stream_name":"stderr","time":144.112502469,"data":"\n"}
+,{"stream_name":"stderr","time":144.112508282,"data":"  File \"/usr/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n"}
+,{"stream_name":"stderr","time":144.112512613,"data":"        return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":144.112516596,"data":"return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":144.112520463,"data":"                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.112524877,"data":"^\n"}
+,{"stream_name":"stderr","time":144.11254987,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/sampling_params.py\", line 23, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112558977,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/sampling_params.py\", line 23, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112563219,"data":"        from vllm.v1.serial_utils import PydanticMsgspecMixin\n"}
+,{"stream_name":"stderr","time":144.112567181,"data":"from vllm.v1.serial_utils import PydanticMsgspecMixin\n"}
+,{"stream_name":"stderr","time":144.112570924,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/v1/serial_utils.py\", line 25, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112575162,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/v1/serial_utils.py\", line 25, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112579422,"data":"        from vllm.multimodal.inputs import (from vllm.multimodal.inputs import (\n"}
+,{"stream_name":"stderr","time":144.112583199,"data":"\n"}
+,{"stream_name":"stderr","time":144.112586993,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/__init__.py\", line 3, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112591056,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/__init__.py\", line 3, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112595079,"data":"        from .hasher import MultiModalHasher\n"}
+,{"stream_name":"stderr","time":144.11259862,"data":"from .hasher import MultiModalHasher\n"}
+,{"stream_name":"stderr","time":144.11260234,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/hasher.py\", line 17, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112606493,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/hasher.py\", line 17, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112610348,"data":"        from .media import MediaWithBytes\n"}
+,{"stream_name":"stderr","time":144.112614233,"data":"from .media import MediaWithBytes\n"}
+,{"stream_name":"stderr","time":144.112618086,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/__init__.py\", line 5, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112622099,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/__init__.py\", line 5, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112626079,"data":"        from .connector import MEDIA_CONNECTOR_REGISTRY, MediaConnector\n"}
+,{"stream_name":"stderr","time":144.112629997,"data":"from .connector import MEDIA_CONNECTOR_REGISTRY, MediaConnector\n"}
+,{"stream_name":"stderr","time":144.11263399,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/connector.py\", line 28, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112638182,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/connector.py\", line 28, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112642457,"data":"        from vllm.multimodal.video import get_video_loader_backend_for_processor\n"}
+,{"stream_name":"stderr","time":144.112647744,"data":"from vllm.multimodal.video import get_video_loader_backend_for_processor\n"}
+,{"stream_name":"stderr","time":144.112651602,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/video.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112655527,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/video.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112659716,"data":"        from torchcodec.decoders import VideoDecoderfrom torchcodec.decoders import VideoDecoder\n"}
+,{"stream_name":"stderr","time":144.112667473,"data":"\n"}
+,{"stream_name":"stderr","time":144.112671384,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/__init__.py\", line 13, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112675488,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/__init__.py\", line 13, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112679694,"data":"        from . import decoders, encoders, samplers, transforms  # noqa\n"}
+,{"stream_name":"stderr","time":144.112683576,"data":"from . import decoders, encoders, samplers, transforms  # noqa\n"}
+,{"stream_name":"stderr","time":144.112687262,"data":"       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.112694313,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/decoders/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112698467,"data":"    from .._core import AudioStreamMetadata, VideoStreamMetadata\n"}
+,{"stream_name":"stderr","time":144.112702136,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112706615,"data":"    from ._metadata import (\n"}
+,{"stream_name":"stderr","time":144.112710499,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/_metadata.py\", line 16, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112714526,"data":"    from torchcodec._core.ops import (\n"}
+,{"stream_name":"stderr","time":144.112718393,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/ops.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112722616,"data":"     load_image_library()^\n"}
+,{"stream_name":"stderr","time":144.112726393,"data":"^^^^^^^^^^^^^^^^^^  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_internally_replaced_utils.py\", line 50, in load_image_library\n"}
+,{"stream_name":"stderr","time":144.112730685,"data":"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.112734366,"data":"    torch.ops.load_library(image_library_path)\n"}
+,{"stream_name":"stderr","time":144.112738065,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/decoders/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112742376,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1505, in load_library\n"}
+,{"stream_name":"stderr","time":144.112746502,"data":"    from .._core import AudioStreamMetadata, VideoStreamMetadata\n"}
+,{"stream_name":"stderr","time":144.112750582,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112754453,"data":"    from ._metadata import (\n"}
+,{"stream_name":"stderr","time":144.11275806,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/_metadata.py\", line 16, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112762048,"data":"    from torchcodec._core.ops import (\n"}
+,{"stream_name":"stderr","time":144.112766899,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/ops.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112771056,"data":"    load_image_library()\n"}
+,{"stream_name":"stderr","time":144.112774633,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_internally_replaced_utils.py\", line 50, in load_image_library\n"}
+,{"stream_name":"stderr","time":144.112778506,"data":"    torch.ops.load_library(image_library_path)\n"}
+,{"stream_name":"stderr","time":144.112785612,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1505, in load_library\n"}
+,{"stream_name":"stderr","time":144.112789839,"data":"    raise OSError(f\"Could not load this library: {path}\") from e\n"}
+,{"stream_name":"stderr","time":144.112793856,"data":"OSError: Could not load this library: /usr/local/lib/python3.12/dist-packages/torchcodec/libtorchcodec_image.so\n"}
+,{"stream_name":"stderr","time":144.112812619,"data":"    raise OSError(f\"Could not load this library: {path}\") from e\n"}
+,{"stream_name":"stderr","time":144.112816594,"data":"OSError: Could not load this library: /usr/local/lib/python3.12/dist-packages/torchcodec/libtorchcodec_image.so\n"}
+,{"stream_name":"stderr","time":144.112820707,"data":"\n"}
+,{"stream_name":"stderr","time":144.112824308,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":144.112828083,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1503, in load_library\n"}
+,{"stream_name":"stderr","time":144.11283217,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":144.11283575,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1503, in load_library\n"}
+,{"stream_name":"stderr","time":144.112840178,"data":"    ctypes.CDLL(path)\n"}
+,{"stream_name":"stderr","time":144.112844184,"data":"    ctypes.CDLL(path)\n"}
+,{"stream_name":"stderr","time":144.11284779,"data":"  File \"/usr/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n"}
+,{"stream_name":"stderr","time":144.112851771,"data":"  File \"/usr/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n"}
+,{"stream_name":"stderr","time":144.112855336,"data":"    self._handle = _dlopen(self._name, mode)\n"}
+,{"stream_name":"stderr","time":144.112859114,"data":"    self._handle = _dlopen(self._name, mode)\n"}
+,{"stream_name":"stderr","time":144.112862975,"data":"                                    ^ ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.112866759,"data":"\n"}
+,{"stream_name":"stderr","time":144.112870865,"data":"OSErrorOSError: : libnvrtc.so.13: cannot open shared object file: No such file or directorylibnvrtc.so.13: cannot open shared object file: No such file or directory\n"}
+,{"stream_name":"stderr","time":144.112875103,"data":"\n"}
+,{"stream_name":"stderr","time":144.112878462,"data":"\n"}
+,{"stream_name":"stderr","time":144.112882322,"data":"\n"}
+,{"stream_name":"stderr","time":144.112885916,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":144.112889533,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":144.112893191,"data":"\n"}
+,{"stream_name":"stderr","time":144.11289675,"data":"\n"}
+,{"stream_name":"stderr","time":144.112900302,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":144.112903952,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":144.112907879,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 514, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112912119,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 514, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.112916302,"data":"    main()\n"}
+,{"stream_name":"stderr","time":144.112920004,"data":"    main()\n"}
+,{"stream_name":"stderr","time":144.112923733,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 320, in main\n"}
+,{"stream_name":"stderr","time":144.112927565,"data":"  File \"/tmp/gate23_repo/pilot_vllm_worker.py\", line 320, in main\n"}
+,{"stream_name":"stderr","time":144.112935456,"data":"        from vllm import SamplingParams\n"}
+,{"stream_name":"stderr","time":144.112939973,"data":"from vllm import SamplingParams\n"}
+,{"stream_name":"stderr","time":144.112943853,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1412, in _handle_fromlist\n"}
+,{"stream_name":"stderr","time":144.112947964,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1412, in _handle_fromlist\n"}
+,{"stream_name":"stderr","time":144.112952045,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/__init__.py\", line 70, in __getattr__\n"}
+,{"stream_name":"stderr","time":144.11295629,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/__init__.py\", line 70, in __getattr__\n"}
+,{"stream_name":"stderr","time":144.11296015,"data":"        module = import_module(module_name, __package__)\n"}
+,{"stream_name":"stderr","time":144.112963845,"data":"module = import_module(module_name, __package__)\n"}
+,{"stream_name":"stderr","time":144.112967576,"data":"                         ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.112971522,"data":"^^^^^  File \"/usr/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n"}
+,{"stream_name":"stderr","time":144.112975687,"data":"\n"}
+,{"stream_name":"stderr","time":144.112979448,"data":"  File \"/usr/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n"}
+,{"stream_name":"stderr","time":144.11298333,"data":"        return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":144.112987413,"data":"return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":144.112991634,"data":"                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.112995728,"data":"^\n"}
+,{"stream_name":"stderr","time":144.112999608,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/sampling_params.py\", line 23, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113003544,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/sampling_params.py\", line 23, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.11300765,"data":"        from vllm.v1.serial_utils import PydanticMsgspecMixin\n"}
+,{"stream_name":"stderr","time":144.113011396,"data":"from vllm.v1.serial_utils import PydanticMsgspecMixin\n"}
+,{"stream_name":"stderr","time":144.113015522,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/v1/serial_utils.py\", line 25, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113019718,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/v1/serial_utils.py\", line 25, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113023842,"data":"        from vllm.multimodal.inputs import (from vllm.multimodal.inputs import (\n"}
+,{"stream_name":"stderr","time":144.113027879,"data":"\n"}
+,{"stream_name":"stderr","time":144.113031682,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/__init__.py\", line 3, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113035793,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/__init__.py\", line 3, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113040197,"data":"        from .hasher import MultiModalHasher\n"}
+,{"stream_name":"stderr","time":144.113043853,"data":"from .hasher import MultiModalHasher\n"}
+,{"stream_name":"stderr","time":144.113047856,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/hasher.py\", line 17, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113055678,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/hasher.py\", line 17, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.1130605,"data":"        from .media import MediaWithBytes\n"}
+,{"stream_name":"stderr","time":144.11306424,"data":"from .media import MediaWithBytes\n"}
+,{"stream_name":"stderr","time":144.11306805,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/__init__.py\", line 5, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113072012,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/__init__.py\", line 5, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113076166,"data":"        from .connector import MEDIA_CONNECTOR_REGISTRY, MediaConnector\n"}
+,{"stream_name":"stderr","time":144.113080023,"data":"from .connector import MEDIA_CONNECTOR_REGISTRY, MediaConnector\n"}
+,{"stream_name":"stderr","time":144.113083906,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/connector.py\", line 28, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113088357,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/media/connector.py\", line 28, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113092734,"data":"        from vllm.multimodal.video import get_video_loader_backend_for_processor\n"}
+,{"stream_name":"stderr","time":144.113096588,"data":"from vllm.multimodal.video import get_video_loader_backend_for_processor\n"}
+,{"stream_name":"stderr","time":144.113100729,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/video.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113104797,"data":"  File \"/usr/local/lib/python3.12/dist-packages/vllm/multimodal/video.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113109217,"data":"        from torchcodec.decoders import VideoDecoderfrom torchcodec.decoders import VideoDecoder\n"}
+,{"stream_name":"stderr","time":144.11311334,"data":"\n"}
+,{"stream_name":"stderr","time":144.113117094,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/__init__.py\", line 13, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113121162,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/__init__.py\", line 13, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113125326,"data":"        from . import decoders, encoders, samplers, transforms  # noqa\n"}
+,{"stream_name":"stderr","time":144.113129586,"data":"from . import decoders, encoders, samplers, transforms  # noqa\n"}
+,{"stream_name":"stderr","time":144.113133399,"data":"       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.11313742,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/decoders/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113141283,"data":"    from .._core import AudioStreamMetadata, VideoStreamMetadata\n"}
+,{"stream_name":"stderr","time":144.113144932,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113148889,"data":"    from ._metadata import (\n"}
+,{"stream_name":"stderr","time":144.113152393,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/_metadata.py\", line 16, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113156226,"data":"    from torchcodec._core.ops import (\n"}
+,{"stream_name":"stderr","time":144.113159982,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/ops.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113166911,"data":"     load_image_library()^\n"}
+,{"stream_name":"stderr","time":144.113171918,"data":"^^^^^^^^^^^^^^^^^^  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_internally_replaced_utils.py\", line 50, in load_image_library\n"}
+,{"stream_name":"stderr","time":144.113175857,"data":"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":144.113179349,"data":"    torch.ops.load_library(image_library_path)\n"}
+,{"stream_name":"stderr","time":144.113183003,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/decoders/__init__.py\", line 7, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113187033,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1505, in load_library\n"}
+,{"stream_name":"stderr","time":144.113191464,"data":"    from .._core import AudioStreamMetadata, VideoStreamMetadata\n"}
+,{"stream_name":"stderr","time":144.11319542,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.11319954,"data":"    from ._metadata import (\n"}
+,{"stream_name":"stderr","time":144.11320331,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/_metadata.py\", line 16, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113207411,"data":"    from torchcodec._core.ops import (\n"}
+,{"stream_name":"stderr","time":144.113211728,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_core/ops.py\", line 35, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":144.113215755,"data":"    load_image_library()\n"}
+,{"stream_name":"stderr","time":144.113219628,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/_internally_replaced_utils.py\", line 50, in load_image_library\n"}
+,{"stream_name":"stderr","time":144.113223676,"data":"    torch.ops.load_library(image_library_path)\n"}
+,{"stream_name":"stderr","time":144.113227569,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 1505, in load_library\n"}
+,{"stream_name":"stderr","time":144.113231317,"data":"    raise OSError(f\"Could not load this library: {path}\") from e\n"}
+,{"stream_name":"stderr","time":144.113235406,"data":"OSError: Could not load this library: /usr/local/lib/python3.12/dist-packages/torchcodec/libtorchcodec_image.so\n"}
+,{"stream_name":"stderr","time":144.113239453,"data":"    raise OSError(f\"Could not load this library: {path}\") from e\n"}
+,{"stream_name":"stderr","time":144.113243404,"data":"OSError: Could not load this library: /usr/local/lib/python3.12/dist-packages/torchcodec/libtorchcodec_image.so\n"}
+,{"stream_name":"stderr","time":146.981243885,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":146.981277086,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 576, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":146.981495054,"data":"    main()\n"}
+,{"stream_name":"stderr","time":146.981510419,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 385, in main\n"}
+,{"stream_name":"stderr","time":146.981736842,"data":"    run_dp_vllm(repo, args.snap_dir, cal_jobs, raw_cal_out, \"cal_fp16\", deadline)\n"}
+,{"stream_name":"stderr","time":146.981781504,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 67, in run_dp_vllm\n"}
+,{"stream_name":"stderr","time":146.981925742,"data":"    raise RuntimeError(f\"vLLM DP worker failed on {tag}: rc0={rc0}, rc1={rc1}\")\n"}
+,{"stream_name":"stderr","time":146.981936429,"data":"RuntimeError: vLLM DP worker failed on cal_fp16: rc0=1, rc1=1\n"}
+,{"stream_name":"stderr","time":147.015401022,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":147.015425711,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 576, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":147.015432009,"data":"    main()\n"}
+,{"stream_name":"stderr","time":147.015436213,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 385, in main\n"}
+,{"stream_name":"stderr","time":147.015440144,"data":"    run_dp_vllm(repo, args.snap_dir, cal_jobs, raw_cal_out, \"cal_fp16\", deadline)\n"}
+,{"stream_name":"stderr","time":147.015443768,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 67, in run_dp_vllm\n"}
+,{"stream_name":"stderr","time":147.0154474,"data":"    raise RuntimeError(f\"vLLM DP worker failed on {tag}: rc0={rc0}, rc1={rc1}\")\n"}
+,{"stream_name":"stderr","time":147.015453097,"data":"RuntimeError: vLLM DP worker failed on cal_fp16: rc0=1, rc1=1\n"}
+,{"stream_name":"stderr","time":147.015460666,"data":"\n"}
+,{"stream_name":"stderr","time":147.015462931,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":147.015465322,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 576, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":147.015467843,"data":"    main()\n"}
+,{"stream_name":"stderr","time":147.015470074,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 385, in main\n"}
+,{"stream_name":"stderr","time":147.015472462,"data":"    run_dp_vllm(repo, args.snap_dir, cal_jobs, raw_cal_out, \"cal_fp16\", deadline)\n"}
+,{"stream_name":"stderr","time":147.015475111,"data":"  File \"/tmp/gate23_repo/gate23_orchestrator.py\", line 67, in run_dp_vllm\n"}
+,{"stream_name":"stderr","time":147.015477494,"data":"    raise RuntimeError(f\"vLLM DP worker failed on {tag}: rc0={rc0}, rc1={rc1}\")\n"}
+,{"stream_name":"stderr","time":147.01548006,"data":"RuntimeError: vLLM DP worker failed on cal_fp16: rc0=1, rc1=1\n"}
+,{"stream_name":"stderr","time":147.250604455,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":147.250632531,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":147.250638345,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":147.251548674,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":147.251575548,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":147.251819058,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":147.251864139,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":147.251869759,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":147.251873742,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":147.251878385,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":147.251883011,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":147.251887313,"data":"/tmp/ipykernel_23/1065839562.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":147.251891401,"data":"     20     ]\n"}
+,{"stream_name":"stderr","time":147.25189476,"data":"     21 ).returncode\n"}
+,{"stream_name":"stderr","time":147.251898233,"data":"---\u003e 22 assert rc == 0, f\"gate23_orchestrator exited with rc={rc}\"\n"}
+,{"stream_name":"stderr","time":147.251911737,"data":"\n"}
+,{"stream_name":"stderr","time":147.251915279,"data":"AssertionError: gate23_orchestrator exited with rc=1\n"}
+,{"stream_name":"stderr","time":147.251918793,"data":"\n"}
+,{"stream_name":"stderr","time":149.747161105,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":149.747192914,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":149.907462746,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":149.907492308,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":150.656790317,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":150.999284854,"data":"[NbConvertApp] Writing 294585 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":153.810942004,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":154.655968081,"data":"[NbConvertApp] Writing 579838 bytes to __results__.html\n"}
+]

@@ -1,0 +1,65 @@
+[{"stream_name":"stderr","time":8.434695384,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.434766637,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.43477288,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.434776695,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.086423616,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.086458688,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.08646442,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.086468968,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.438070568,"data":"[unpack] 13 files unpacked to /tmp/gate23_repo\n"}
+,{"stream_name":"stdout","time":10.480656585,"data":"[GPU] 0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":10.480686614,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":77.737591463,"data":"[install_vllm] OK in 67.3s\n"}
+,{"stream_name":"stdout","time":87.834992753,"data":"test_cauchy_schwarz_ceq_strictly_beats_hadamard_on_anisotropic_fisher (__main__.TestCEQCorePureMath.test_cauchy_schwarz_ceq_strictly_beats_hadamard_on_anisotropic_fisher)\n"}
+,{"stream_name":"stdout","time":87.835031203,"data":"Prove numerically that g_j* = (F_j / M_j)^0.25 strictly beats standard Hadamard (g_j=1). ... ok\n"}
+,{"stream_name":"stdout","time":87.835037103,"data":"test_e2m1_codebook_and_midpoints (__main__.TestCEQCorePureMath.test_e2m1_codebook_and_midpoints) ... ok\n"}
+,{"stream_name":"stdout","time":87.835042154,"data":"test_symmetric_js_fisher_maximizes_at_conflict_boundary (__main__.TestCEQCorePureMath.test_symmetric_js_fisher_maximizes_at_conflict_boundary)\n"}
+,{"stream_name":"stdout","time":87.835047195,"data":"Verify midpoint q_bar = 0.5*(P^c + P^a) stays ~0.25 variance at conflict boundary where single-branch KL vanishes 500x! ... ok\n"}
+,{"stream_name":"stdout","time":87.835052233,"data":"test_theorem1_hadamard_smudging_and_ceq_dominates_both (__main__.TestCEQCorePureMath.test_theorem1_hadamard_smudging_and_ceq_dominates_both)\n"}
+,{"stream_name":"stdout","time":87.835059225,"data":"Theorem 1: when Cov(M, F) \u003c 0, Hadamard is strictly worse than unrotated, while CEQ strictly beats BOTH! ... ok\n"}
+,{"stream_name":"stdout","time":87.83506827,"data":"test_ceq_gptq_phi_metric_prevents_cholesky_cancellation (__main__.TestCEQCoreTorch.test_ceq_gptq_phi_metric_prevents_cholesky_cancellation)\n"}
+,{"stream_name":"stdout","time":87.835071652,"data":"Verify Phi*H_tilde*Phi fixes G^-1(G H^-1 G)G^-1 = H^-1 cancellation and beats QuaRot-GPTQ on MXFP4! ... ok\n"}
+,{"stream_name":"stdout","time":87.83507496,"data":"test_gqa_lossless_scale_absorption (__main__.TestCEQCoreTorch.test_gqa_lossless_scale_absorption) ... ok\n"}
+,{"stream_name":"stdout","time":87.835078255,"data":"test_mxfp4_idempotency_and_gptq_beats_rtn (__main__.TestCEQCoreTorch.test_mxfp4_idempotency_and_gptq_beats_rtn) ... ok\n"}
+,{"stream_name":"stdout","time":87.835081938,"data":"test_theorem1_stage_audit_torch (__main__.TestCEQCoreTorch.test_theorem1_stage_audit_torch) ... FAIL\n"}
+,{"stream_name":"stdout","time":87.835085624,"data":"\n"}
+,{"stream_name":"stdout","time":87.83508881,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":87.835113694,"data":"FAIL: test_theorem1_stage_audit_torch (__main__.TestCEQCoreTorch.test_theorem1_stage_audit_torch)\n"}
+,{"stream_name":"stdout","time":87.835116793,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":87.835119434,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":87.83512216,"data":"  File \"/tmp/gate23_repo/test_ceq_core.py\", line 200, in test_theorem1_stage_audit_torch\n"}
+,{"stream_name":"stdout","time":87.835124943,"data":"    self.assertGreater(aud[\"unrot_over_ceq_used\"], 1.10)\n"}
+,{"stream_name":"stdout","time":87.835127611,"data":"AssertionError: 0.5218382882936418 not greater than 1.1\n"}
+,{"stream_name":"stdout","time":87.835130243,"data":"\n"}
+,{"stream_name":"stdout","time":87.835132773,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":87.835135387,"data":"Ran 8 tests in 7.465s\n"}
+,{"stream_name":"stdout","time":87.835137893,"data":"\n"}
+,{"stream_name":"stdout","time":87.835141134,"data":"FAILED (failures=1)\n"}
+,{"stream_name":"stdout","time":87.835143673,"data":"\n"}
+,{"stream_name":"stderr","time":88.178322771,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":88.178349119,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":88.178355094,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":88.178371983,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":88.178532184,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":88.178710798,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":88.178886631,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":88.178894533,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":88.178898724,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":88.178902651,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":88.178906491,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":88.178910414,"data":"/tmp/ipykernel_23/2927509510.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":88.178914406,"data":"     50 ut = subprocess.run([sys.executable, \"-u\", str(REPO / \"test_ceq_core.py\")], capture_output=True, text=True)\n"}
+,{"stream_name":"stderr","time":88.178918581,"data":"     51 print(ut.stdout + ut.stderr, flush=True)\n"}
+,{"stream_name":"stderr","time":88.178922248,"data":"---\u003e 52 assert ut.returncode == 0 and \"skipped=\" not in (ut.stdout + ut.stderr), \"GPU TestCEQCore failed or skipped!\"\n"}
+,{"stream_name":"stderr","time":88.178926377,"data":"\n"}
+,{"stream_name":"stderr","time":88.178929907,"data":"AssertionError: GPU TestCEQCore failed or skipped!\n"}
+,{"stream_name":"stderr","time":88.178937373,"data":"\n"}
+,{"stream_name":"stderr","time":91.076438939,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":91.076464946,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":91.263058414,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":91.263127728,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":92.885699328,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":93.22193572,"data":"[NbConvertApp] Writing 287322 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":96.084136213,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":96.923926781,"data":"[NbConvertApp] Writing 573457 bytes to __results__.html\n"}
+]

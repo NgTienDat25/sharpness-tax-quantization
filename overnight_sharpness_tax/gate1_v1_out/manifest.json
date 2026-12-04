@@ -1,0 +1,22 @@
+{
+  "gate1_v1_qwen3_traces.jsonl": {
+    "bytes": 904351,
+    "sha256": "58b8cdc57f3bbe44537d38dd77110a3db90e9e958eaa5ff700c921ca8432598f"
+  },
+  "gate1_v1_qwen3_worker_meta.json": {
+    "bytes": 256,
+    "sha256": "30bd5d1811749a4e7c3831c8a62b20f9b6e0cd2edeb1e9d962257edfd4807154"
+  },
+  "gate1_v1_smollm3_traces.jsonl": {
+    "bytes": 794920,
+    "sha256": "05cd19511fd5ce4dc316f69fbac87895ef77a0016d459d0049db20742ffdc9f2"
+  },
+  "gate1_v1_smollm3_worker_meta.json": {
+    "bytes": 256,
+    "sha256": "f0a7f6f48cf4ee1e2d7838cd2b0570a9f72081b2730945c171931b2d0bcbd96b"
+  },
+  "gate1_v1_summary.json": {
+    "bytes": 174195,
+    "sha256": "519ef6eca77a764061f6bfc1f44489d78f28bf4848d313a67f45629a2942f992"
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "snapshot_dir": "/tmp/hf_cache/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+  "gptq3_dir": "/tmp/ckpt_gptq3",
+  "gpus": [
+    {
+      "id": 0,
+      "name": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "total_gb": 15.636,
+      "fp16_probe": 128.0
+    },
+    {
+      "id": 1,
+      "name": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "total_gb": 15.636,
+      "fp16_probe": 128.0
+    }
+  ],
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "huggingface_hub": "1.33.0",
+    "pyarrow": "23.0.1",
+    "vllm": null,
+    "bitsandbytes": null,
+    "gptqmodel": null,
+    "llmcompressor": null,
+    "datasets": "4.8.5"
+  },
+  "disk_initial": {
+    "tmp_free_gb": 2699.97,
+    "working_free_gb": 20.94
+  },
+  "disk_after_gptq3": {
+    "tmp_free_gb": 2683.8,
+    "working_free_gb": 20.94
+  },
+  "quant_results": {
+    "FP16": {
+      "wiki": {
+        "ppl": 17.1032,
+        "kl_nats": 0.0,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 18.0059,
+        "kl_nats": 0.0,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RTN4_g128": {
+      "stats": {
+        "mean_rel_frob": 0.103151,
+        "n_projs": 252
+      },
+      "wiki": {
+        "ppl": 20.3387,
+        "kl_nats": 0.170354,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 20.0616,
+        "kl_nats": 0.11941,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RTN3_g128": {
+      "stats": {
+        "mean_rel_frob": 0.220667,
+        "n_projs": 252
+      },
+      "wiki": {
+        "ppl": 30.7051,
+        "kl_nats": 0.871326,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 30.256,
+        "kl_nats": 0.731431,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "GPTQ4_g128": {
+      "stats": {
+        "seconds": 2373.04,
+        "n_projs": 252,
+        "pos_cross_frac": 1.0,
+        "total_quad_full": 9652.2923,
+        "total_quad_diag": 48434.3926,
+        "total_cross_term": 38782.1002,
+        "diag_to_full_ratio": 5.0179,
+        "mean_rel_frob": 0.129642,
+        "per_layer_sample": [
+          {
+            "quad_full": 0.022790689021348953,
+            "quad_diag": 0.1407630890607834,
+            "cross_term": 0.11797240003943443,
+            "rel_frob": 0.12993631488472607,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 0.006266517098993063,
+            "quad_diag": 0.039280980825424194,
+            "cross_term": 0.03301446372643113,
+            "rel_frob": 0.12896829695729786,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 0.005478571634739637,
+            "quad_diag": 0.031748879700899124,
+            "cross_term": 0.026270308066159487,
+            "rel_frob": 0.1291649040376867,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 0.013559062033891678,
+            "quad_diag": 0.1015825867652893,
+            "cross_term": 0.08802352473139763,
+            "rel_frob": 0.14047547718675546,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 1.4189307689666748,
+            "quad_diag": 6.11221170425415,
+            "cross_term": 4.693280935287476,
+            "rel_frob": 0.13142240479853248,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 1.2506866455078125,
+            "quad_diag": 5.154962539672852,
+            "cross_term": 3.904275894165039,
+            "rel_frob": 0.13046398766632963,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 0.17320968210697174,
+            "quad_diag": 0.5873168706893921,
+            "cross_term": 0.41410718858242035,
+            "rel_frob": 0.14773986632324823,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.down_proj"
+          },
+          {
+            "quad_full": 334.94610595703125,
+            "quad_diag": 1580.5546875,
+            "cross_term": 1245.6085815429688,
+            "rel_frob": 0.12118566280347229,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 83.89740753173828,
+            "quad_diag": 456.03631591796875,
+            "cross_term": 372.13890838623047,
+            "rel_frob": 0.12537678051760717,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 116.412353515625,
+            "quad_diag": 459.9964599609375,
+            "cross_term": 343.5841064453125,
+            "rel_frob": 0.12221173257988341,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 53.17311477661133,
+            "quad_diag": 241.66619873046875,
+            "cross_term": 188.49308395385742,
+            "rel_frob": 0.12668341168198757,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 198.97894287109375,
+            "quad_diag": 1111.817626953125,
+            "cross_term": 912.8386840820312,
+            "rel_frob": 0.11952338607821902,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 206.30136108398438,
+            "quad_diag": 1003.7125854492188,
+            "cross_term": 797.4112243652344,
+            "rel_frob": 0.11754445589958025,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 184.2137908935547,
+            "quad_diag": 1608.736572265625,
+            "cross_term": 1424.5227813720703,
+            "rel_frob": 0.1401593254234247,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.down_proj"
+          }
+        ]
+      },
+      "wiki": {
+        "ppl": 17.9271,
+        "kl_nats": 0.071072,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 18.5843,
+        "kl_nats": 0.067238,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "GPTQ3_g128": {
+      "stats": {
+        "seconds": 2366.68,
+        "n_projs": 252,
+        "pos_cross_frac": 1.0,
+        "total_quad_full": 45187.2609,
+        "total_quad_diag": 209666.3538,
+        "total_cross_term": 164479.0929,
+        "diag_to_full_ratio": 4.6399,
+        "mean_rel_frob": 0.276463,
+        "per_layer_sample": [
+          {
+            "quad_full": 0.10679010301828384,
+            "quad_diag": 0.6496021747589111,
+            "cross_term": 0.5428120717406273,
+            "rel_frob": 0.28064251679657476,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 0.02937275916337967,
+            "quad_diag": 0.17650294303894043,
+            "cross_term": 0.14713018387556076,
+            "rel_frob": 0.27848310206445104,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 0.025638554245233536,
+            "quad_diag": 0.14487892389297485,
+            "cross_term": 0.11924036964774132,
+            "rel_frob": 0.2788446788455773,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 0.06551554799079895,
+            "quad_diag": 0.46586018800735474,
+            "cross_term": 0.4003446400165558,
+            "rel_frob": 0.30339159434919705,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 6.784395217895508,
+            "quad_diag": 28.77402114868164,
+            "cross_term": 21.989625930786133,
+            "rel_frob": 0.28423355963952773,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 5.972528457641602,
+            "quad_diag": 24.279911041259766,
+            "cross_term": 18.307382583618164,
+            "rel_frob": 0.28222375516649545,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 0.8320257663726807,
+            "quad_diag": 2.7555596828460693,
+            "cross_term": 1.9235339164733887,
+            "rel_frob": 0.31940537649692713,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.down_proj"
+          },
+          {
+            "quad_full": 1562.9521484375,
+            "quad_diag": 7166.134765625,
+            "cross_term": 5603.1826171875,
+            "rel_frob": 0.2599807723937448,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 390.02130126953125,
+            "quad_diag": 2056.438720703125,
+            "cross_term": 1666.4174194335938,
+            "rel_frob": 0.26830751391022595,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 532.970458984375,
+            "quad_diag": 1827.9437255859375,
+            "cross_term": 1294.9732666015625,
+            "rel_frob": 0.2598522387868355,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 255.24612426757812,
+            "quad_diag": 1139.8603515625,
+            "cross_term": 884.6142272949219,
+            "rel_frob": 0.27319818822402236,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 919.3615112304688,
+            "quad_diag": 5026.2880859375,
+            "cross_term": 4106.926574707031,
+            "rel_frob": 0.2563927904775825,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 939.90625,
+            "quad_diag": 4245.419921875,
+            "cross_term": 3305.513671875,
+            "rel_frob": 0.25130576368818336,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 885.2855224609375,
+            "quad_diag": 7048.6103515625,
+            "cross_term": 6163.3248291015625,
+            "rel_frob": 0.30027658808836705,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.down_proj"
+          }
+        ]
+      },
+      "wiki": {
+        "ppl": 19.35,
+        "kl_nats": 0.284877,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 21.315,
+        "kl_nats": 0.27379,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RadFlip3_seed0": {
+      "seed": 20261123,
+      "wiki": {
+        "ppl": 29.4698,
+        "kl_nats": 1.008681,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 29.7945,
+        "kl_nats": 0.789388,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    }
+  },
+  "ppl_order_gate": {
+    "fp16_lt_gptq4_lt_rtn4": true,
+    "gptq3_lt_rtn3": true,
+    "gptq3_lt_radflip3_c4_kl": true
+  },
+  "phase0_2_seconds": 5597.72
+}

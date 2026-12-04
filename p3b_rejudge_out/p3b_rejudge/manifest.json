@@ -1,0 +1,33 @@
+{
+  "protocol": "ACL2027-P3B-UNIFORM-REJUDGE-V1",
+  "judge_model": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "max_trace_chars": 6000,
+  "max_tokens": 192,
+  "total_scored": 408,
+  "total_tasks": 498,
+  "json_parse_rate": 0.99,
+  "h0_neg_n": 60,
+  "h0_neg_fp": 0,
+  "h0_neg_fp_rate": 0.0,
+  "h0_neg_fp_pass": true,
+  "invariance_n": 30,
+  "invariance_agree": 28,
+  "invariance_rate": 0.9333,
+  "invariance_pass": true,
+  "total_seconds": 1126.41,
+  "outputs": {
+    "judge_phi35_map.json": {
+      "sha256": "d1e2e62569ec483f328cb19309da3ad6254396f9122465f00dab15eb7986e5fb",
+      "bytes": 88492
+    },
+    "judge_phi35_summary.json": {
+      "sha256": "4dc554e9888301220b262f9ab972e3028ffa52bec8b6b4ea5bc53d7730621f0a",
+      "bytes": 4592
+    }
+  },
+  "files": {
+    "judge_phi35_map.json": "d1e2e62569ec483f328cb19309da3ad6254396f9122465f00dab15eb7986e5fb",
+    "judge_phi35_summary.json": "4dc554e9888301220b262f9ab972e3028ffa52bec8b6b4ea5bc53d7730621f0a"
+  }
+}

@@ -1,0 +1,63 @@
+[{"stream_name":"stdout","time":0.865272091,"data":"=== SMOLLM3 + CUDAGRAPH PROBE: INSTALLING vllm==0.26.0 (cu130) ===\n"}
+,{"stream_name":"stdout","time":19.903072605,"data":"[install] rc=0 used_uv=True elapsed=19.04s\n"}
+,{"stream_name":"stderr","time":20.994126362,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":20.994558587,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_http.py\", line 836, in hf_raise_for_status\n"}
+,{"stream_name":"stderr","time":20.9945723,"data":"    response.raise_for_status()\n"}
+,{"stream_name":"stderr","time":20.994577905,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":20.994583005,"data":"  File \"/usr/local/lib/python3.13/dist-packages/httpx/_models.py\", line 829, in raise_for_status\n"}
+,{"stream_name":"stderr","time":20.99458823,"data":"    raise HTTPStatusError(message, request=request, response=self)\n"}
+,{"stream_name":"stderr","time":20.994593011,"data":"httpx.HTTPStatusError: Client error '404 Not Found' for url 'https://huggingface.co/api/models/HuggingFaceTB/SmolLM3-3B/revision/a07cc9a04f16550a88caea529712d1d335b0ac1'\n"}
+,{"stream_name":"stderr","time":20.994598397,"data":"For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"}
+,{"stream_name":"stderr","time":20.994608337,"data":"\n"}
+,{"stream_name":"stderr","time":20.99461353,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":20.994617992,"data":"\n"}
+,{"stream_name":"stderr","time":20.994622114,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":20.995872896,"data":"  File \"/kaggle/src/script.py\", line 311, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":20.995886147,"data":"    main()\n"}
+,{"stream_name":"stderr","time":20.995891021,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":20.995895218,"data":"  File \"/kaggle/src/script.py\", line 305, in main\n"}
+,{"stream_name":"stderr","time":20.995900295,"data":"    run_orchestrator()\n"}
+,{"stream_name":"stderr","time":20.995904824,"data":"    ~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":20.995908947,"data":"  File \"/kaggle/src/script.py\", line 234, in run_orchestrator\n"}
+,{"stream_name":"stderr","time":20.995914034,"data":"    snapshot_download(\n"}
+,{"stream_name":"stderr","time":20.995918563,"data":"    ~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":20.99592331,"data":"        MODEL_ID,\n"}
+,{"stream_name":"stderr","time":20.995927434,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20.995932354,"data":"        revision=REVISION,\n"}
+,{"stream_name":"stderr","time":20.995937372,"data":"        ^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20.995942437,"data":"        allow_patterns=[\"*.json\", \"*.safetensors\", \"*.txt\", \"merges.txt\", \"vocab.json\", \"*.jinja\", \"*.model\"],\n"}
+,{"stream_name":"stderr","time":20.995948374,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":20.995955802,"data":"    )\n"}
+,{"stream_name":"stderr","time":20.99595987,"data":"    ^\n"}
+,{"stream_name":"stderr","time":20.995964232,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
+,{"stream_name":"stderr","time":20.99596876,"data":"    return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20.99597676,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_http.py\", line 266, in _inner\n"}
+,{"stream_name":"stderr","time":20.995988991,"data":"    return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20.995991448,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/_snapshot_download.py\", line 277, in snapshot_download\n"}
+,{"stream_name":"stderr","time":20.99599392,"data":"    repo_info = api.repo_info(repo_id=repo_id, repo_type=repo_type, revision=revision)\n"}
+,{"stream_name":"stderr","time":20.995996316,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
+,{"stream_name":"stderr","time":20.995998692,"data":"    return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20.996000987,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/hf_api.py\", line 3643, in repo_info\n"}
+,{"stream_name":"stderr","time":20.996003362,"data":"    return method(\n"}
+,{"stream_name":"stderr","time":20.996005565,"data":"        repo_id,\n"}
+,{"stream_name":"stderr","time":20.996008204,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":20.99602225,"data":"        files_metadata=files_metadata,\n"}
+,{"stream_name":"stderr","time":20.996026201,"data":"    )\n"}
+,{"stream_name":"stderr","time":20.996029855,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py\", line 89, in _inner_fn\n"}
+,{"stream_name":"stderr","time":20.996033974,"data":"    return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":20.996038987,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/hf_api.py\", line 3323, in model_info\n"}
+,{"stream_name":"stderr","time":20.996043597,"data":"    hf_raise_for_status(r)\n"}
+,{"stream_name":"stderr","time":20.996047427,"data":"    ~~~~~~~~~~~~~~~~~~~^^^\n"}
+,{"stream_name":"stderr","time":20.99605071,"data":"  File \"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_http.py\", line 852, in hf_raise_for_status\n"}
+,{"stream_name":"stderr","time":20.99605439,"data":"    raise _format(RevisionNotFoundError, message, response, repo_type=repo_type, repo_id=repo_id) from e\n"}
+,{"stream_name":"stderr","time":20.996060364,"data":"huggingface_hub.errors.RevisionNotFoundError: 404 Client Error. (Request ID: Root=1-6b04bed7-2a81a5140e94c71309a4f241;c67dca04-6f08-4844-992c-de97b38a0aeb)\n"}
+,{"stream_name":"stderr","time":20.996063965,"data":"\n"}
+,{"stream_name":"stderr","time":20.996067101,"data":"Revision Not Found for url: https://huggingface.co/api/models/HuggingFaceTB/SmolLM3-3B/revision/a07cc9a04f16550a88caea529712d1d335b0ac1.\n"}
+,{"stream_name":"stderr","time":20.99607061,"data":"Invalid rev id: a07cc9a04f16550a88caea529712d1d335b0ac1\n"}
+,{"stream_name":"stderr","time":26.061100238,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":26.061128546,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":26.366151695,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":26.366178493,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":27.446305112,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":30.393829447,"data":"[NbConvertApp] Writing 363933 bytes to __results__.html\n"}
+]

@@ -1,0 +1,252 @@
+{
+  "protocol": "ACL2027-M6-WAVE2-NP-B10",
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "model_family": "smollm3",
+  "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+  "code_hash": "7c53531466cb07d0c2e0c77361e47518de15571c11c2f40b42f9eb87554c30e8",
+  "subset_meta": {
+    "n_items": 60,
+    "seed": 20261123,
+    "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    },
+    "selected_item_ids": [
+      "mmlupro_3754",
+      "mmlupro_3689",
+      "mmlupro_3604",
+      "mmlupro_3565",
+      "mmlupro_3802",
+      "mmlupro_3601",
+      "mmlupro_3678",
+      "mmlupro_3699",
+      "mmlupro_3609",
+      "mmlupro_3773",
+      "mmlupro_3652",
+      "mmlupro_3620",
+      "mmlupro_11406",
+      "mmlupro_11506",
+      "mmlupro_11511",
+      "mmlupro_11432",
+      "mmlupro_11481",
+      "mmlupro_11354",
+      "mmlupro_11475",
+      "mmlupro_11423",
+      "mmlupro_11394",
+      "mmlupro_11489",
+      "mmlupro_11377",
+      "mmlupro_11555",
+      "mmlupro_986",
+      "mmlupro_1133",
+      "mmlupro_866",
+      "mmlupro_1035",
+      "mmlupro_1111",
+      "mmlupro_1150",
+      "mmlupro_939",
+      "mmlupro_919",
+      "mmlupro_1108",
+      "mmlupro_1141",
+      "mmlupro_1154",
+      "mmlupro_920",
+      "mmlupro_10999",
+      "mmlupro_10842",
+      "mmlupro_11062",
+      "mmlupro_10827",
+      "mmlupro_10832",
+      "mmlupro_11042",
+      "mmlupro_11069",
+      "mmlupro_11075",
+      "mmlupro_10921",
+      "mmlupro_10849",
+      "mmlupro_10779",
+      "mmlupro_11066",
+      "mmlupro_9165",
+      "mmlupro_9217",
+      "mmlupro_9108",
+      "mmlupro_9114",
+      "mmlupro_9286",
+      "mmlupro_9051",
+      "mmlupro_9172",
+      "mmlupro_9211",
+      "mmlupro_9285",
+      "mmlupro_9148",
+      "mmlupro_9310",
+      "mmlupro_9157"
+    ],
+    "subset_hash": "04638f82eafcd3123cc18450bf996a47cde3a513600397af2f0c21a4e257e976"
+  },
+  "install_info": {
+    "seconds": 20.08,
+    "used_uv": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "uv",
+        "rc": 0,
+        "seconds": 20.08
+      }
+    ],
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "download_sec": 39.17,
+  "calgen_info": {
+    "n_traces": 297,
+    "cal_jsonl_sha256": "fe2fa5087e0b37728b09d29df1ba9eab68284e7885eccff2cafa91795e9d494a",
+    "excluded_ids": [
+      "mmlupro_893",
+      "mmlupro_894",
+      "mmlupro_907",
+      "mmlupro_992"
+    ],
+    "leakage_audit": {
+      "passed": true,
+      "n_sources_checked": 1,
+      "n_items_checked": 297,
+      "n_texts_checked": 891,
+      "forbidden_hits": 0
+    },
+    "seconds": 528.44
+  },
+  "calgen_sec": 528.44,
+  "ptq_sec": 1191.63,
+  "eval_sec": 3788.35,
+  "total_seconds": 5568.1,
+  "eval_summaries": [
+    {
+      "variant": "AttrSurgical_Signed_NP_B10",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "de65b82809f80349bbea35fd34b1a0397f8379ccc133dcab931c08d5b61965fc",
+      "file": "generations_AttrSurgical_Signed_NP_B10.jsonl"
+    }
+  ],
+  "variant_eval_info": {
+    "AttrSurgical_Signed_NP_B10": {
+      "file": "generations_AttrSurgical_Signed_NP_B10.jsonl",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "de65b82809f80349bbea35fd34b1a0397f8379ccc133dcab931c08d5b61965fc",
+      "wall_sec": 3788.28,
+      "combined_tps": 446.12,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 78.08,
+          "gen_sec": 3486.85,
+          "completed": 900,
+          "planned": 900,
+          "aborted": false,
+          "total_new_tokens": 793251,
+          "tok_per_sec": 227.5,
+          "garble": 1,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 420,
+              "tokens": 309317,
+              "seconds": 1350.02,
+              "tok_per_sec": 229.12
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 483934,
+              "seconds": 2136.82,
+              "tok_per_sec": 226.47
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 77.95,
+          "gen_sec": 3677.95,
+          "completed": 900,
+          "planned": 900,
+          "aborted": false,
+          "total_new_tokens": 804071,
+          "tok_per_sec": 218.62,
+          "garble": 1,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 420,
+              "tokens": 313137,
+              "seconds": 1378.95,
+              "tok_per_sec": 227.08
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 490934,
+              "seconds": 2298.99,
+              "tok_per_sec": 213.54
+            }
+          }
+        }
+      ]
+    }
+  },
+  "quant_audit_summaries": {
+    "AttrSurgical_Signed_NP_B10": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 16,
+        "loc_ablation_mode": "neutral_prefix",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 30.048645,
+      "sum_l_b": 3773.386291,
+      "bos_parity": true,
+      "bos_applied": false,
+      "c4": {
+        "ppl": 17.2444,
+        "kl_nats": 0.260149,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.2225,
+        "kl_nats": 0.127652,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 222,
+        "mlp.gate_proj": 45,
+        "mlp.up_proj": 60,
+        "self_attn.k_proj": 22,
+        "self_attn.o_proj": 97,
+        "self_attn.q_proj": 8,
+        "self_attn.v_proj": 82
+      },
+      "quant_seconds": 1056.68,
+      "stage1_seconds": 846.58,
+      "leakage_passed": true
+    }
+  },
+  "tmp_clean": true
+}

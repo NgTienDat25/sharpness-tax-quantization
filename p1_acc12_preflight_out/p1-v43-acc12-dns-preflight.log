@@ -1,0 +1,87 @@
+[{"stream_name":"stdout","time":193.440329313,"data":"=== ACC12 CPU PREFLIGHT SUMMARY ===\n"}
+,{"stream_name":"stdout","time":193.440407835,"data":"{\n"}
+,{"stream_name":"stdout","time":193.440414556,"data":"  \"kernel_id\": \"khnhphng12/p1-v43-acc12-dns-preflight\",\n"}
+,{"stream_name":"stdout","time":193.440419832,"data":"  \"overall_ok\": false,\n"}
+,{"stream_name":"stdout","time":193.440424618,"data":"  \"all_dns_ok\": false,\n"}
+,{"stream_name":"stdout","time":193.440429272,"data":"  \"all_http_ok\": false,\n"}
+,{"stream_name":"stdout","time":193.440433887,"data":"  \"total_elapsed_sec\": 192.2061,\n"}
+,{"stream_name":"stdout","time":193.44043842,"data":"  \"env_info\": {\n"}
+,{"stream_name":"stdout","time":193.44044327,"data":"    \"utc_start\": \"2026-11-26T08:42:59Z\",\n"}
+,{"stream_name":"stdout","time":193.440448365,"data":"    \"python_version\": \"3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\",\n"}
+,{"stream_name":"stdout","time":193.440453482,"data":"    \"python_executable\": \"/usr/bin/python3\",\n"}
+,{"stream_name":"stdout","time":193.440458462,"data":"    \"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\",\n"}
+,{"stream_name":"stdout","time":193.440463686,"data":"    \"machine\": \"x86_64\",\n"}
+,{"stream_name":"stdout","time":193.440468506,"data":"    \"processor\": \"x86_64\",\n"}
+,{"stream_name":"stdout","time":193.440473347,"data":"    \"cpu_count\": 4,\n"}
+,{"stream_name":"stdout","time":193.44047807,"data":"    \"cwd\": \"/kaggle/working\",\n"}
+,{"stream_name":"stdout","time":193.440482967,"data":"    \"cuda_visible_devices\": null\n"}
+,{"stream_name":"stdout","time":193.440487787,"data":"  },\n"}
+,{"stream_name":"stdout","time":193.44049237,"data":"  \"dns_results\": {\n"}
+,{"stream_name":"stdout","time":193.440497972,"data":"    \"huggingface.co\": {\n"}
+,{"stream_name":"stdout","time":193.440502801,"data":"      \"host\": \"huggingface.co\",\n"}
+,{"stream_name":"stdout","time":193.440507712,"data":"      \"ok\": false,\n"}
+,{"stream_name":"stdout","time":193.44051231,"data":"      \"ips\": [],\n"}
+,{"stream_name":"stdout","time":193.440516923,"data":"      \"ip_count\": 0,\n"}
+,{"stream_name":"stdout","time":193.440521485,"data":"      \"elapsed_sec\": 32.0542,\n"}
+,{"stream_name":"stdout","time":193.440526112,"data":"      \"error\": \"gaierror: [Errno -3] Temporary failure in name resolution\"\n"}
+,{"stream_name":"stdout","time":193.440531273,"data":"    },\n"}
+,{"stream_name":"stdout","time":193.440535572,"data":"    \"pypi.org\": {\n"}
+,{"stream_name":"stdout","time":193.440540099,"data":"      \"host\": \"pypi.org\",\n"}
+,{"stream_name":"stdout","time":193.440544747,"data":"      \"ok\": false,\n"}
+,{"stream_name":"stdout","time":193.440549193,"data":"      \"ips\": [],\n"}
+,{"stream_name":"stdout","time":193.440553999,"data":"      \"ip_count\": 0,\n"}
+,{"stream_name":"stdout","time":193.440558683,"data":"      \"elapsed_sec\": 32.011,\n"}
+,{"stream_name":"stdout","time":193.440563542,"data":"      \"error\": \"gaierror: [Errno -3] Temporary failure in name resolution\"\n"}
+,{"stream_name":"stdout","time":193.44056863,"data":"    }\n"}
+,{"stream_name":"stdout","time":193.440573117,"data":"  },\n"}
+,{"stream_name":"stdout","time":193.440577639,"data":"  \"http_results\": {\n"}
+,{"stream_name":"stdout","time":193.440582321,"data":"    \"huggingface_head\": {\n"}
+,{"stream_name":"stdout","time":193.44058703,"data":"      \"url\": \"https://huggingface.co\",\n"}
+,{"stream_name":"stdout","time":193.44059197,"data":"      \"method\": \"HEAD\",\n"}
+,{"stream_name":"stdout","time":193.440596837,"data":"      \"ok\": false,\n"}
+,{"stream_name":"stdout","time":193.440609749,"data":"      \"status_code\": null,\n"}
+,{"stream_name":"stdout","time":193.440615065,"data":"      \"final_url\": \"https://huggingface.co\",\n"}
+,{"stream_name":"stdout","time":193.440619488,"data":"      \"bytes_read\": 0,\n"}
+,{"stream_name":"stdout","time":193.44062408,"data":"      \"elapsed_sec\": 32.0939,\n"}
+,{"stream_name":"stdout","time":193.440628902,"data":"      \"error\": \"URLError: \u003curlopen error [Errno -3] Temporary failure in name resolution\u003e\"\n"}
+,{"stream_name":"stdout","time":193.440634312,"data":"    },\n"}
+,{"stream_name":"stdout","time":193.440638568,"data":"    \"huggingface_get\": {\n"}
+,{"stream_name":"stdout","time":193.44064322,"data":"      \"url\": \"https://huggingface.co\",\n"}
+,{"stream_name":"stdout","time":193.440647753,"data":"      \"method\": \"GET\",\n"}
+,{"stream_name":"stdout","time":193.440652543,"data":"      \"ok\": false,\n"}
+,{"stream_name":"stdout","time":193.440657158,"data":"      \"status_code\": null,\n"}
+,{"stream_name":"stdout","time":193.440661863,"data":"      \"final_url\": \"https://huggingface.co\",\n"}
+,{"stream_name":"stdout","time":193.440666545,"data":"      \"bytes_read\": 0,\n"}
+,{"stream_name":"stdout","time":193.440671139,"data":"      \"elapsed_sec\": 32.0099,\n"}
+,{"stream_name":"stdout","time":193.440675885,"data":"      \"error\": \"URLError: \u003curlopen error [Errno -3] Temporary failure in name resolution\u003e\"\n"}
+,{"stream_name":"stdout","time":193.44068104,"data":"    },\n"}
+,{"stream_name":"stdout","time":193.440685435,"data":"    \"pypi_head\": {\n"}
+,{"stream_name":"stdout","time":193.440690089,"data":"      \"url\": \"https://pypi.org/simple/\",\n"}
+,{"stream_name":"stdout","time":193.440694913,"data":"      \"method\": \"HEAD\",\n"}
+,{"stream_name":"stdout","time":193.440699567,"data":"      \"ok\": false,\n"}
+,{"stream_name":"stdout","time":193.440704155,"data":"      \"status_code\": null,\n"}
+,{"stream_name":"stdout","time":193.440708582,"data":"      \"final_url\": \"https://pypi.org/simple/\",\n"}
+,{"stream_name":"stdout","time":193.44071381,"data":"      \"bytes_read\": 0,\n"}
+,{"stream_name":"stdout","time":193.440718109,"data":"      \"elapsed_sec\": 32.0095,\n"}
+,{"stream_name":"stdout","time":193.440722657,"data":"      \"error\": \"URLError: \u003curlopen error [Errno -3] Temporary failure in name resolution\u003e\"\n"}
+,{"stream_name":"stdout","time":193.440727921,"data":"    },\n"}
+,{"stream_name":"stdout","time":193.440733963,"data":"    \"pypi_get\": {\n"}
+,{"stream_name":"stdout","time":193.440738685,"data":"      \"url\": \"https://pypi.org/simple/\",\n"}
+,{"stream_name":"stdout","time":193.440743193,"data":"      \"method\": \"GET\",\n"}
+,{"stream_name":"stdout","time":193.440747688,"data":"      \"ok\": false,\n"}
+,{"stream_name":"stdout","time":193.440752018,"data":"      \"status_code\": null,\n"}
+,{"stream_name":"stdout","time":193.440757149,"data":"      \"final_url\": \"https://pypi.org/simple/\",\n"}
+,{"stream_name":"stdout","time":193.440761913,"data":"      \"bytes_read\": 0,\n"}
+,{"stream_name":"stdout","time":193.440766485,"data":"      \"elapsed_sec\": 32.0114,\n"}
+,{"stream_name":"stdout","time":193.44077114,"data":"      \"error\": \"URLError: \u003curlopen error [Errno -3] Temporary failure in name resolution\u003e\"\n"}
+,{"stream_name":"stdout","time":193.440776207,"data":"    }\n"}
+,{"stream_name":"stdout","time":193.440780653,"data":"  }\n"}
+,{"stream_name":"stdout","time":193.440785081,"data":"}\n"}
+,{"stream_name":"stdout","time":193.440789532,"data":"PREFLIGHT_RESULT: FAIL in 192.2061s\n"}
+,{"stream_name":"stderr","time":196.97751088,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":196.977563218,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":197.587993901,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":197.588026201,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":199.967413821,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":201.55416487,"data":"[NbConvertApp] Writing 296180 bytes to __results__.html\n"}
+]

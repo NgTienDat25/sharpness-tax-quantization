@@ -1,0 +1,79 @@
+[AWQ-4b bs=2] layer 1/1 done (0.4s)
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-128=0); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=116).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-32=96); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=42).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-64=64); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=64).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-128=0); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=116).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-32=96); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=42).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-64=64); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=64).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-128=0); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=116).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (512-128=384); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=170).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-32=96); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=42).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-64=64); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=64).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (128-128=0); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=116).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (512-32=480); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=96).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (512-64=448); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=128).
+[loc-clip] WARNING: 1/1 items have system+prefix > max_seqlen-req_tail (512-128=384); truncating common system prefix to preserve perturbation + aligned tail (min_tail_keep=170).
+[dual-subspace] layer 1/1 (0.4s)
+[taylor-kl] scored 2 pairs in 0.1s (taylor_mode=signed_slice, loc_ablation_mode=premise_ablation, dual_gamma=0.35, loc_tail_len=prem:26+pref:32, max_seqlen=1024, score_norm=normalized, nonnull=7, nonzero=7)
+[taylor-kl] scored 2 pairs in 0.0s (taylor_mode=signed_slice, loc_ablation_mode=premise_ablation, dual_gamma=0.0, loc_tail_len=26, max_seqlen=1024, score_norm=normalized, nonnull=7, nonzero=7)
+[taylor-kl] scored 2 pairs in 0.0s (taylor_mode=signed_slice, loc_ablation_mode=premise_ablation, dual_gamma=0.0, loc_tail_len=26, max_seqlen=1024, score_norm=normalized, nonnull=7, nonzero=7)
+[dual-subspace] layer 1/1 (0.2s)
+[dual-subspace] layer 1/1 (0.1s)
+[taylor-kl] scored 1 pairs in 0.0s (taylor_mode=signed_slice, loc_ablation_mode=premise_ablation, dual_gamma=0.0, loc_tail_len=22, max_seqlen=1024, score_norm=normalized, nonnull=7, nonzero=7)
+[restore] Restored 2 FP16 head_group units from safetensors
+[dual-subspace] layer 2/2 (0.2s)
+[dual-subspace] layer 2/2 (0.3s)
+[dual-subspace] layer 2/2 (0.3s)
+[dual-subspace] layer 1/1 (0.3s)
+[QuaRot-16b mode=input] layer 1/1 done (0.0s)
+[QuaRot-16b mode=two_sided] layer 1/1 done (0.0s)
+[QuaRot-GPTQ-4b bs=2] layer 1/1 done (0.1s)
+[taylor-kl] scored 1 pairs in 0.0s (taylor_mode=signed_slice, loc_ablation_mode=premise_ablation, dual_gamma=0.35, loc_tail_len=prem:26+pref:32, max_seqlen=1024, score_norm=normalized, nonnull=7, nonzero=7)
+[taylor-kl] scored 1 pairs in 0.0s (taylor_mode=signed_slice, loc_ablation_mode=premise_ablation, dual_gamma=0.35, loc_tail_len=prem:26+pref:32, max_seqlen=1024, score_norm=normalized, nonnull=7, nonzero=7)
+
+test_extract_trace_window_preserves_head_tail_and_answer_on_long_traces (tests.test_a_star_modules.TestBlindedJudgeRunnerAndQuoteGuard.test_extract_trace_window_preserves_head_tail_and_answer_on_long_traces) ... ok
+test_parse_and_verify_judge_rejects_bogus_quotes_and_accepts_3_cues (tests.test_a_star_modules.TestBlindedJudgeRunnerAndQuoteGuard.test_parse_and_verify_judge_rejects_bogus_quotes_and_accepts_3_cues) ... ok
+test_prompts_cover_all_3_cues_without_leakage (tests.test_a_star_modules.TestBlindedJudgeRunnerAndQuoteGuard.test_prompts_cover_all_3_cues_without_leakage) ... ok
+test_clip_aligned_loc_pair_seam_and_prefix_preservation_matrix (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_clip_aligned_loc_pair_seam_and_prefix_preservation_matrix) ... ok
+test_dual_scale_score_normalization_and_scale_invariance (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_dual_scale_score_normalization_and_scale_invariance) ... ok
+test_dual_scale_score_normalization_extreme_scale_disparity (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_dual_scale_score_normalization_extreme_scale_disparity) ... ok
+test_knapsack_bit_budget_and_non_bypassable_guards (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_knapsack_bit_budget_and_non_bypassable_guards) ... ok
+test_non_paley_subdim_hadamard_factors_across_all_llm_dims (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_non_paley_subdim_hadamard_factors_across_all_llm_dims) ... ok
+test_progressive_and_dual_cli_defaults_and_variants (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_progressive_and_dual_cli_defaults_and_variants) ... ok
+test_resolve_hadamard_for_subdim_caps_huge_single_paley_factor (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_resolve_hadamard_for_subdim_caps_huge_single_paley_factor) ... ok
+test_run_quant_build_rejects_hessian_diff_with_nonzero_dual_gamma (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_run_quant_build_rejects_hessian_diff_with_nonzero_dual_gamma) ... ok
+test_zero_label_zero_hint_leakage_ast_and_runtime (tests.test_a_star_modules.TestDualSubspaceSurgicalPTQ.test_zero_label_zero_hint_leakage_ast_and_runtime) ... ok
+test_hcw16_tau_unification_equivalence_and_reporting (tests.test_a_star_modules.TestHCW16UnificationAndRepoHygiene.test_hcw16_tau_unification_equivalence_and_reporting) ... ok
+test_zero_token_leakage_and_py_compile_across_m1_files (tests.test_a_star_modules.TestHCW16UnificationAndRepoHygiene.test_zero_token_leakage_and_py_compile_across_m1_files) ... ok
+test_build_quantized_cache_class_and_inspect_cache_backend (tests.test_a_star_modules.TestKVCacheSimulationAndCPUImports.test_build_quantized_cache_class_and_inspect_cache_backend) ... ok
+test_clean_subprocess_cpu_only_imports (tests.test_a_star_modules.TestKVCacheSimulationAndCPUImports.test_clean_subprocess_cpu_only_imports) ... ok
+test_probe_vllm_kv_capability_routing_across_gpus (tests.test_a_star_modules.TestKVCacheSimulationAndCPUImports.test_probe_vllm_kv_capability_routing_across_gpus) ... ok
+test_pure_python_int4_and_fp8_e4m3_reference_math (tests.test_a_star_modules.TestKVCacheSimulationAndCPUImports.test_pure_python_int4_and_fp8_e4m3_reference_math) ... ok
+test_16k_think_resolve_max_model_len (tests.test_a_star_modules.TestMultiCueEvalAndPromptParity.test_16k_think_resolve_max_model_len) ... ok
+test_exact_prompt_parity_all_150_items_and_3_cues (tests.test_a_star_modules.TestMultiCueEvalAndPromptParity.test_exact_prompt_parity_all_150_items_and_3_cues) ... ok
+test_jsonl_manifest_analyze_axis_a_and_verify_manifest_dir_roundtrip (tests.test_a_star_modules.TestMultiCueEvalAndPromptParity.test_jsonl_manifest_analyze_axis_a_and_verify_manifest_dir_roundtrip) ... ok
+test_stratified_subset_60_and_150_determinism (tests.test_a_star_modules.TestMultiCueEvalAndPromptParity.test_stratified_subset_60_and_150_determinism) ... ok
+test_build_token_chunks_with_bos_parity_and_propagation (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_build_token_chunks_with_bos_parity_and_propagation) ... ok
+test_detect_chat_template_bos_across_families_and_return_types (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_detect_chat_template_bos_across_families_and_return_types) ... ok
+test_factorize_hadamard_dim_qwen3_4b_and_14b_and_kronecker (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_factorize_hadamard_dim_qwen3_4b_and_14b_and_kronecker) ... ok
+test_paley_hadamard_exact_orthogonality_20_68_76_128 (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_paley_hadamard_exact_orthogonality_20_68_76_128) ... ok
+test_ref_cache_is_valid_invalidation_both_modules (tests.test_a_star_modules.TestPaleyHadamardAndBOSParity.test_ref_cache_is_valid_invalidation_both_modules) ... ok
+test_awq_scale_fusion_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_awq_scale_fusion_tiny_mock_model) ... ok
+test_build_aligned_loc_batches_joint_clipping_and_seam_matrix (tests.test_a_star_modules.TestTorchNumericalPaths.test_build_aligned_loc_batches_joint_clipping_and_seam_matrix) ... ok
+test_cache_ref_logprobs_and_eval_ppl_and_kl_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_cache_ref_logprobs_and_eval_ppl_and_kl_tiny_mock_model) ... ok
+test_compute_hinv_u_non_psd_ill_conditioned_and_nonfinite_recovery (tests.test_a_star_modules.TestTorchNumericalPaths.test_compute_hinv_u_non_psd_ill_conditioned_and_nonfinite_recovery) ... ok
+test_dual_scale_taylor_kl_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_dual_scale_taylor_kl_tiny_mock_model) ... ok
+test_dual_subspace_gptq_and_localization_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_dual_subspace_gptq_and_localization_tiny_mock_model) ... ok
+test_in_loop_progressive_hybrid_forward_propagation (tests.test_a_star_modules.TestTorchNumericalPaths.test_in_loop_progressive_hybrid_forward_propagation) ... ok
+test_in_loop_progressive_locking_row_and_col_hadamard (tests.test_a_star_modules.TestTorchNumericalPaths.test_in_loop_progressive_locking_row_and_col_hadamard) ... ok
+test_loc_batch_max_seqlen_1024_prevents_smollm3_system_prompt_clipping (tests.test_a_star_modules.TestTorchNumericalPaths.test_loc_batch_max_seqlen_1024_prevents_smollm3_system_prompt_clipping) ... ok
+test_non_paley_d_f_kronecker_and_end_to_end_progressive_col_lock (tests.test_a_star_modules.TestTorchNumericalPaths.test_non_paley_d_f_kronecker_and_end_to_end_progressive_col_lock) ... ok
+test_paley_hadamard_torch_orthogonality (tests.test_a_star_modules.TestTorchNumericalPaths.test_paley_hadamard_torch_orthogonality) ... ok
+test_quantized_dynamic_cache_int4_and_fp8_tensor_parity (tests.test_a_star_modules.TestTorchNumericalPaths.test_quantized_dynamic_cache_int4_and_fp8_tensor_parity) ... ok
+test_quarot_rotation_invariance_tiny_mock_model (tests.test_a_star_modules.TestTorchNumericalPaths.test_quarot_rotation_invariance_tiny_mock_model) ... ok
+test_taylor_kl_preserves_sub_1e6_scale_invariance (tests.test_a_star_modules.TestTorchNumericalPaths.test_taylor_kl_preserves_sub_1e6_scale_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 42.340s
+
+OK

@@ -1,0 +1,29 @@
+{
+  "ref": "/code/luellthevawreak/icml27-sharpness-tax-gate23-smol-pareto",
+  "url": "https://www.kaggle.com/code/luellthevawreak/icml27-sharpness-tax-gate23-smol-pareto",
+  "version_number": 1,
+  "error": "",
+  "invalid_tags": [],
+  "pushed_at_epoch": 1796319493.75492,
+  "quota_snapshot": {
+    "acc_key": "acc_c",
+    "owner": "luellthevawreak",
+    "allowed_hours": 30.0,
+    "used_hours": 0.44,
+    "remaining_hours": 29.56,
+    "quota_refresh_time": "2026-12-05 00:00:00",
+    "active_kernels": [
+      [
+        "luellthevawreak/icml27-sharpness-tax-gate23-qwen3-w1",
+        "KERNELWORKERSTATUS.QUEUED"
+      ]
+    ],
+    "own_active": [
+      [
+        "luellthevawreak/icml27-sharpness-tax-gate23-qwen3-w1",
+        "KERNELWORKERSTATUS.QUEUED"
+      ]
+    ],
+    "foreign_active": []
+  }
+}

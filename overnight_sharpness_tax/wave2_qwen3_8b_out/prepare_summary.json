@@ -1,0 +1,43 @@
+{
+  "prepare_seconds": 689.66,
+  "fisher_meta": {
+    "eta_tunnel": 0.10051,
+    "streaming_grad_hooks": true,
+    "sum_traj_tunnel_pairs": 47.99999999999999,
+    "sum_js_prefix_pairs": 32.0,
+    "sum_js_premise_pairs": 32.0,
+    "peak_vram": {
+      "gpu0_peak_gib": 9.04,
+      "gpu1_peak_gib": 9.05
+    }
+  },
+  "fp16_metrics": {
+    "wiki2": {
+      "ppl": 9.634,
+      "nll": 2.265295,
+      "kl_nats": 0.0,
+      "tokens": 49128,
+      "nan_batches": 0
+    },
+    "c4": {
+      "ppl": 12.7145,
+      "nll": 2.542739,
+      "kl_nats": 0.0,
+      "tokens": 16352,
+      "nan_batches": 0
+    },
+    "think_canary": {
+      "ppl": 2.1601,
+      "nll": 0.770132,
+      "kl_nats": 0.0,
+      "tokens": 16352,
+      "nan_batches": 0
+    }
+  },
+  "bos_parity": false,
+  "hmix_shape": [
+    96,
+    2048
+  ],
+  "use_ref_hiddens_kl": true
+}

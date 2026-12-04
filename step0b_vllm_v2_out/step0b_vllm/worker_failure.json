@@ -1,0 +1,63 @@
+{
+  "codes": [
+    -15,
+    0
+  ],
+  "timed_out": [
+    true,
+    false
+  ],
+  "salvaged_recs": 135,
+  "worker_stats": [
+    {
+      "gpu": "0",
+      "gpu_name": "Tesla T4",
+      "engine": "vllm",
+      "backend_used": "auto",
+      "resolved_attention_backend": "auto",
+      "load_seconds": 93.77,
+      "gen_seconds": 2948.81,
+      "completed": 70,
+      "planned": 156,
+      "aborted_on_deadline": true,
+      "total_new_tokens": 206210,
+      "tok_per_sec": 69.93,
+      "nan_or_garble": 0,
+      "multi_sample_distinct_rate": 1.0,
+      "batch_metrics": {
+        "axisA_mmlu": {
+          "generations": 70,
+          "tokens": 206210,
+          "seconds": 2948.81,
+          "tok_per_sec": 69.93
+        }
+      },
+      "init_errors": []
+    },
+    {
+      "gpu": "1",
+      "gpu_name": "Tesla T4",
+      "engine": "vllm",
+      "backend_used": "auto",
+      "resolved_attention_backend": "auto",
+      "load_seconds": 93.79,
+      "gen_seconds": 2850.18,
+      "completed": 65,
+      "planned": 156,
+      "aborted_on_deadline": true,
+      "total_new_tokens": 188319,
+      "tok_per_sec": 66.07,
+      "nan_or_garble": 0,
+      "multi_sample_distinct_rate": 1.0,
+      "batch_metrics": {
+        "axisA_mmlu": {
+          "generations": 65,
+          "tokens": 188319,
+          "seconds": 2850.18,
+          "tok_per_sec": 66.07
+        }
+      },
+      "init_errors": []
+    }
+  ]
+}

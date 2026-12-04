@@ -1,0 +1,1602 @@
+{
+  "mmlupro_3640": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.00329,
+    "gold_prior": 0.0006
+  },
+  "mmlupro_3754": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 2.6e-05,
+    "gold_prior": 0.989348
+  },
+  "mmlupro_3689": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 6.7e-05,
+    "gold_prior": 0.983944
+  },
+  "mmlupro_3708": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.001195,
+    "gold_prior": 0.00048
+  },
+  "mmlupro_3601": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.00043,
+    "gold_prior": 0.627883
+  },
+  "mmlupro_3739": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 0.003187,
+    "gold_prior": 0.000152
+  },
+  "mmlupro_3674": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.000811,
+    "gold_prior": 0.011749
+  },
+  "mmlupro_3792": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000721,
+    "gold_prior": 0.041282
+  },
+  "mmlupro_3743": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.00036,
+    "gold_prior": 0.159522
+  },
+  "mmlupro_3707": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.001814,
+    "gold_prior": 0.043169
+  },
+  "mmlupro_3613": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 2e-06,
+    "gold_prior": 0.996762
+  },
+  "mmlupro_3730": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.002792,
+    "gold_prior": 7.9e-05
+  },
+  "mmlupro_3633": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.001191,
+    "gold_prior": 0.001522
+  },
+  "mmlupro_3699": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.000819,
+    "gold_prior": 0.006018
+  },
+  "mmlupro_3648": {
+    "gold": "F",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.001187,
+    "gold_prior": 0.007864
+  },
+  "mmlupro_3815": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000977,
+    "gold_prior": 3.3e-05
+  },
+  "mmlupro_3603": {
+    "gold": "F",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.00178,
+    "gold_prior": 0.008626
+  },
+  "mmlupro_3607": {
+    "gold": "F",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.002206,
+    "gold_prior": 0.001713
+  },
+  "mmlupro_3541": {
+    "gold": "C",
+    "d_hard": "A",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.004786,
+    "gold_prior": 0.000308
+  },
+  "mmlupro_3787": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "D",
+    "d_mid_prior": 0.005077,
+    "gold_prior": 4.7e-05
+  },
+  "mmlupro_3547": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.002169,
+    "gold_prior": 0.000809
+  },
+  "mmlupro_3773": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000921,
+    "gold_prior": 0.042954
+  },
+  "mmlupro_3675": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.002203,
+    "gold_prior": 0.0043
+  },
+  "mmlupro_3678": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.000686,
+    "gold_prior": 3.4e-05
+  },
+  "mmlupro_3542": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.000245,
+    "gold_prior": 0.000942
+  },
+  "mmlupro_3825": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.003658,
+    "gold_prior": 0.504312
+  },
+  "mmlupro_3827": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000817,
+    "gold_prior": 0.000311
+  },
+  "mmlupro_3534": {
+    "gold": "I",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.000557,
+    "gold_prior": 0.373533
+  },
+  "mmlupro_3591": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 6.6e-05,
+    "gold_prior": 7e-06
+  },
+  "mmlupro_3565": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000263,
+    "gold_prior": 0.002424
+  },
+  "mmlupro_3704": {
+    "gold": "F",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "D",
+    "d_mid_prior": 0.001987,
+    "gold_prior": 0.01823
+  },
+  "mmlupro_3802": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000416,
+    "gold_prior": 0.813194
+  },
+  "mmlupro_3638": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "D",
+    "d_mid_prior": 0.005305,
+    "gold_prior": 0.543226
+  },
+  "mmlupro_3620": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.001945,
+    "gold_prior": 2.3e-05
+  },
+  "mmlupro_3609": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.000896,
+    "gold_prior": 0.005403
+  },
+  "mmlupro_3751": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000298,
+    "gold_prior": 1.1e-05
+  },
+  "mmlupro_3788": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.002406,
+    "gold_prior": 0.471188
+  },
+  "mmlupro_3604": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.000229,
+    "gold_prior": 3e-06
+  },
+  "mmlupro_3778": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.002721,
+    "gold_prior": 0.002297
+  },
+  "mmlupro_3652": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.001917,
+    "gold_prior": 0.00427
+  },
+  "mmlupro_11432": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.000683,
+    "gold_prior": 0.000326
+  },
+  "mmlupro_11509": {
+    "gold": "F",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.003797,
+    "gold_prior": 0.003891
+  },
+  "mmlupro_11502": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.000199,
+    "gold_prior": 2.6e-05
+  },
+  "mmlupro_11384": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000895,
+    "gold_prior": 2.9e-05
+  },
+  "mmlupro_11559": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.001247,
+    "gold_prior": 0.013888
+  },
+  "mmlupro_11354": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.000771,
+    "gold_prior": 0.000376
+  },
+  "mmlupro_11513": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000822,
+    "gold_prior": 0.000327
+  },
+  "mmlupro_11475": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000839,
+    "gold_prior": 9.6e-05
+  },
+  "mmlupro_11585": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.001797,
+    "gold_prior": 0.001251
+  },
+  "mmlupro_11394": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000913,
+    "gold_prior": 4.3e-05
+  },
+  "mmlupro_11396": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 0.001445,
+    "gold_prior": 0.000281
+  },
+  "mmlupro_11377": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.001804,
+    "gold_prior": 0.001568
+  },
+  "mmlupro_11555": {
+    "gold": "F",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.002874,
+    "gold_prior": 0.001281
+  },
+  "mmlupro_11348": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.00031,
+    "gold_prior": 0.406351
+  },
+  "mmlupro_11406": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 0.0,
+    "gold_prior": 0.999841
+  },
+  "mmlupro_11506": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000254,
+    "gold_prior": 0.715938
+  },
+  "mmlupro_11511": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000557,
+    "gold_prior": 2.3e-05
+  },
+  "mmlupro_11455": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.003793,
+    "gold_prior": 0.006464
+  },
+  "mmlupro_11321": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 3.7e-05,
+    "gold_prior": 0.981948
+  },
+  "mmlupro_11496": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 4.1e-05,
+    "gold_prior": 0.000429
+  },
+  "mmlupro_11507": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.003967,
+    "gold_prior": 0.028052
+  },
+  "mmlupro_11450": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000566,
+    "gold_prior": 0.001568
+  },
+  "mmlupro_11326": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.002443,
+    "gold_prior": 8e-06
+  },
+  "mmlupro_11499": {
+    "gold": "F",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.000784,
+    "gold_prior": 0.002299
+  },
+  "mmlupro_11481": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.00069,
+    "gold_prior": 0.003459
+  },
+  "mmlupro_11469": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.00102,
+    "gold_prior": 0.001473
+  },
+  "mmlupro_11581": {
+    "gold": "H",
+    "d_hard": "I",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000169,
+    "gold_prior": 0.457776
+  },
+  "mmlupro_11423": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000901,
+    "gold_prior": 0.00249
+  },
+  "mmlupro_11489": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.001148,
+    "gold_prior": 7e-06
+  },
+  "mmlupro_11363": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000403,
+    "gold_prior": 5.1e-05
+  },
+  "mmlupro_11425": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 1.5e-05,
+    "gold_prior": 0.981404
+  },
+  "mmlupro_11420": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 0.007062,
+    "gold_prior": 4.6e-05
+  },
+  "mmlupro_11561": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 0.001931,
+    "gold_prior": 0.011033
+  },
+  "mmlupro_11554": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.003041,
+    "gold_prior": 0.031828
+  },
+  "mmlupro_11389": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.001056,
+    "gold_prior": 0.643208
+  },
+  "mmlupro_11328": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.001208,
+    "gold_prior": 0.00068
+  },
+  "mmlupro_11358": {
+    "gold": "H",
+    "d_hard": "I",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000353,
+    "gold_prior": 0.770852
+  },
+  "mmlupro_11316": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.001986,
+    "gold_prior": 0.000137
+  },
+  "mmlupro_11508": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.000817,
+    "gold_prior": 0.00076
+  },
+  "mmlupro_11338": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.002437,
+    "gold_prior": 0.000571
+  },
+  "mmlupro_985": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "D",
+    "d_easy": "C",
+    "d_mid_prior": 0.000124,
+    "gold_prior": 0.000817
+  },
+  "mmlupro_890": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.003823,
+    "gold_prior": 0.005344
+  },
+  "mmlupro_1150": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000135,
+    "gold_prior": 1.4e-05
+  },
+  "mmlupro_1052": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000397,
+    "gold_prior": 0.000586
+  },
+  "mmlupro_905": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "C",
+    "d_easy": "D",
+    "d_mid_prior": 0.000264,
+    "gold_prior": 8.5e-05
+  },
+  "mmlupro_1141": {
+    "gold": "C",
+    "d_hard": "H",
+    "d_mid": "I",
+    "d_easy": "D",
+    "d_mid_prior": 0.000922,
+    "gold_prior": 0.000351
+  },
+  "mmlupro_908": {
+    "gold": "B",
+    "d_hard": "I",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000363,
+    "gold_prior": 3.1e-05
+  },
+  "mmlupro_919": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 0.000474,
+    "gold_prior": 0.002718
+  },
+  "mmlupro_911": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 6.6e-05,
+    "gold_prior": 1.9e-05
+  },
+  "mmlupro_933": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 3e-06,
+    "gold_prior": 0.53028
+  },
+  "mmlupro_992": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 0.001192,
+    "gold_prior": 0.193044
+  },
+  "mmlupro_1040": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.001851,
+    "gold_prior": 0.002333
+  },
+  "mmlupro_1111": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.00011,
+    "gold_prior": 1.6e-05
+  },
+  "mmlupro_1165": {
+    "gold": "C",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.005045,
+    "gold_prior": 0.001407
+  },
+  "mmlupro_893": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 0.000677,
+    "gold_prior": 0.000636
+  },
+  "mmlupro_1108": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000624,
+    "gold_prior": 0.000477
+  },
+  "mmlupro_986": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 1e-06,
+    "gold_prior": 1e-06
+  },
+  "mmlupro_1112": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000542,
+    "gold_prior": 0.00243
+  },
+  "mmlupro_974": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 0.002776,
+    "gold_prior": 0.004911
+  },
+  "mmlupro_971": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.00013,
+    "gold_prior": 1e-06
+  },
+  "mmlupro_1045": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 0.000441,
+    "gold_prior": 0.000181
+  },
+  "mmlupro_1154": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "A",
+    "d_mid_prior": 0.000945,
+    "gold_prior": 1.3e-05
+  },
+  "mmlupro_1091": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.003176,
+    "gold_prior": 0.000972
+  },
+  "mmlupro_1095": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "B",
+    "d_mid_prior": 0.002171,
+    "gold_prior": 2.2e-05
+  },
+  "mmlupro_918": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 5.5e-05,
+    "gold_prior": 0.845685
+  },
+  "mmlupro_1120": {
+    "gold": "B",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 0.001126,
+    "gold_prior": 0.05053
+  },
+  "mmlupro_866": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 2.8e-05,
+    "gold_prior": 1.4e-05
+  },
+  "mmlupro_1019": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.001618,
+    "gold_prior": 0.01214
+  },
+  "mmlupro_1133": {
+    "gold": "C",
+    "d_hard": "H",
+    "d_mid": "I",
+    "d_easy": "D",
+    "d_mid_prior": 2.5e-05,
+    "gold_prior": 0.0
+  },
+  "mmlupro_976": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 0.000848,
+    "gold_prior": 0.000234
+  },
+  "mmlupro_1018": {
+    "gold": "B",
+    "d_hard": "I",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.006717,
+    "gold_prior": 0.012283
+  },
+  "mmlupro_901": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "D",
+    "d_easy": "C",
+    "d_mid_prior": 0.000573,
+    "gold_prior": 0.001884
+  },
+  "mmlupro_939": {
+    "gold": "G",
+    "d_hard": "I",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.000349,
+    "gold_prior": 0.071733
+  },
+  "mmlupro_1055": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 7e-06,
+    "gold_prior": 1e-06
+  },
+  "mmlupro_1017": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 0.007444,
+    "gold_prior": 0.004398
+  },
+  "mmlupro_973": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 2.4e-05,
+    "gold_prior": 0.994701
+  },
+  "mmlupro_1035": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "D",
+    "d_mid_prior": 7.5e-05,
+    "gold_prior": 0.021976
+  },
+  "mmlupro_981": {
+    "gold": "I",
+    "d_hard": "H",
+    "d_mid": "C",
+    "d_easy": "D",
+    "d_mid_prior": 0.000607,
+    "gold_prior": 0.112472
+  },
+  "mmlupro_920": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "D",
+    "d_mid_prior": 0.001079,
+    "gold_prior": 0.293529
+  },
+  "mmlupro_929": {
+    "gold": "B",
+    "d_hard": "I",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.010094,
+    "gold_prior": 0.001617
+  },
+  "mmlupro_11075": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.000392,
+    "gold_prior": 0.000715
+  },
+  "mmlupro_10779": {
+    "gold": "I",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.001395,
+    "gold_prior": 0.032723
+  },
+  "mmlupro_10827": {
+    "gold": "B",
+    "d_hard": "I",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 3.5e-05,
+    "gold_prior": 1.7e-05
+  },
+  "mmlupro_11080": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000498,
+    "gold_prior": 0.000129
+  },
+  "mmlupro_10782": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.000764,
+    "gold_prior": 2e-06
+  },
+  "mmlupro_11001": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 9.8e-05,
+    "gold_prior": 1e-06
+  },
+  "mmlupro_10814": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000183,
+    "gold_prior": 0.000142
+  },
+  "mmlupro_10774": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.00229,
+    "gold_prior": 0.001728
+  },
+  "mmlupro_11008": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.00017,
+    "gold_prior": 0.314951
+  },
+  "mmlupro_10904": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 1e-06,
+    "gold_prior": 0.935816
+  },
+  "mmlupro_10895": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000997,
+    "gold_prior": 0.535227
+  },
+  "mmlupro_11065": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000478,
+    "gold_prior": 0.061651
+  },
+  "mmlupro_11066": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.001722,
+    "gold_prior": 1.2e-05
+  },
+  "mmlupro_10978": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.000131,
+    "gold_prior": 0.006166
+  },
+  "mmlupro_10826": {
+    "gold": "A",
+    "d_hard": "I",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000368,
+    "gold_prior": 0.141097
+  },
+  "mmlupro_10949": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.002778,
+    "gold_prior": 0.030365
+  },
+  "mmlupro_10878": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.000168,
+    "gold_prior": 8.4e-05
+  },
+  "mmlupro_11040": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.000546,
+    "gold_prior": 0.000207
+  },
+  "mmlupro_11042": {
+    "gold": "D",
+    "d_hard": "I",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 5.5e-05,
+    "gold_prior": 7e-06
+  },
+  "mmlupro_10921": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000495,
+    "gold_prior": 0.856594
+  },
+  "mmlupro_11060": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.000384,
+    "gold_prior": 0.418103
+  },
+  "mmlupro_11031": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 0.003282,
+    "gold_prior": 0.097047
+  },
+  "mmlupro_10999": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 1.5e-05,
+    "gold_prior": 0.168663
+  },
+  "mmlupro_11069": {
+    "gold": "D",
+    "d_hard": "G",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000289,
+    "gold_prior": 2e-06
+  },
+  "mmlupro_10832": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "D",
+    "d_mid_prior": 4.2e-05,
+    "gold_prior": 0.024982
+  },
+  "mmlupro_10877": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "I",
+    "d_easy": "D",
+    "d_mid_prior": 0.003646,
+    "gold_prior": 0.004172
+  },
+  "mmlupro_10908": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000476,
+    "gold_prior": 2.8e-05
+  },
+  "mmlupro_11062": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 3e-05,
+    "gold_prior": 0.841482
+  },
+  "mmlupro_10929": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.002878,
+    "gold_prior": 2e-06
+  },
+  "mmlupro_10847": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 2.6e-05,
+    "gold_prior": 0.184075
+  },
+  "mmlupro_10849": {
+    "gold": "F",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "C",
+    "d_mid_prior": 0.001376,
+    "gold_prior": 0.000863
+  },
+  "mmlupro_11019": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000172,
+    "gold_prior": 0.654143
+  },
+  "mmlupro_11058": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.000389,
+    "gold_prior": 0.001659
+  },
+  "mmlupro_10790": {
+    "gold": "D",
+    "d_hard": "I",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 7.1e-05,
+    "gold_prior": 0.0
+  },
+  "mmlupro_11072": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 2e-06,
+    "gold_prior": 0.99903
+  },
+  "mmlupro_10970": {
+    "gold": "B",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.005724,
+    "gold_prior": 0.001738
+  },
+  "mmlupro_10871": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "I",
+    "d_easy": "D",
+    "d_mid_prior": 0.004519,
+    "gold_prior": 7e-06
+  },
+  "mmlupro_10842": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 1.8e-05,
+    "gold_prior": 0.000111
+  },
+  "mmlupro_10958": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.00011,
+    "gold_prior": 6.8e-05
+  },
+  "mmlupro_10966": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.000463,
+    "gold_prior": 0.424207
+  },
+  "mmlupro_9264": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000211,
+    "gold_prior": 0.101427
+  },
+  "mmlupro_9245": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.00063,
+    "gold_prior": 0.915494
+  },
+  "mmlupro_9286": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000214,
+    "gold_prior": 0.041134
+  },
+  "mmlupro_9211": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000508,
+    "gold_prior": 0.000117
+  },
+  "mmlupro_9310": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.001181,
+    "gold_prior": 0.011276
+  },
+  "mmlupro_9157": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.001378,
+    "gold_prior": 5e-06
+  },
+  "mmlupro_9228": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.006627,
+    "gold_prior": 1.4e-05
+  },
+  "mmlupro_9047": {
+    "gold": "B",
+    "d_hard": "H",
+    "d_mid": "J",
+    "d_easy": "G",
+    "d_mid_prior": 0.025019,
+    "gold_prior": 0.005369
+  },
+  "mmlupro_9051": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000248,
+    "gold_prior": 0.00066
+  },
+  "mmlupro_9120": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000733,
+    "gold_prior": 2.3e-05
+  },
+  "mmlupro_9217": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 8.4e-05,
+    "gold_prior": 0.046391
+  },
+  "mmlupro_9148": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.001101,
+    "gold_prior": 0.000839
+  },
+  "mmlupro_9127": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.00036,
+    "gold_prior": 8e-06
+  },
+  "mmlupro_9165": {
+    "gold": "B",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 8.1e-05,
+    "gold_prior": 1.6e-05
+  },
+  "mmlupro_9135": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.002697,
+    "gold_prior": 0.00284
+  },
+  "mmlupro_9172": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000399,
+    "gold_prior": 0.579576
+  },
+  "mmlupro_9290": {
+    "gold": "I",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 4.6e-05,
+    "gold_prior": 0.001082
+  },
+  "mmlupro_9285": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000702,
+    "gold_prior": 0.001485
+  },
+  "mmlupro_9207": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.000639,
+    "gold_prior": 0.005132
+  },
+  "mmlupro_9077": {
+    "gold": "J",
+    "d_hard": "C",
+    "d_mid": "E",
+    "d_easy": "I",
+    "d_mid_prior": 0.002158,
+    "gold_prior": 0.780387
+  },
+  "mmlupro_9149": {
+    "gold": "I",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.000992,
+    "gold_prior": 0.069897
+  },
+  "mmlupro_9248": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.0004,
+    "gold_prior": 0.001647
+  },
+  "mmlupro_9270": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "D",
+    "d_mid_prior": 0.00191,
+    "gold_prior": 0.001084
+  },
+  "mmlupro_9305": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "D",
+    "d_easy": "C",
+    "d_mid_prior": 4.2e-05,
+    "gold_prior": 0.167549
+  },
+  "mmlupro_9299": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C",
+    "d_mid_prior": 0.00092,
+    "gold_prior": 0.0096
+  },
+  "mmlupro_9087": {
+    "gold": "E",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.00033,
+    "gold_prior": 0.000139
+  },
+  "mmlupro_9101": {
+    "gold": "B",
+    "d_hard": "H",
+    "d_mid": "I",
+    "d_easy": "C",
+    "d_mid_prior": 0.002679,
+    "gold_prior": 0.003982
+  },
+  "mmlupro_9229": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.004939,
+    "gold_prior": 0.024719
+  },
+  "mmlupro_9169": {
+    "gold": "F",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "D",
+    "d_mid_prior": 0.025051,
+    "gold_prior": 0.013124
+  },
+  "mmlupro_9292": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.002043,
+    "gold_prior": 0.002018
+  },
+  "mmlupro_9316": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.000464,
+    "gold_prior": 0.162343
+  },
+  "mmlupro_9068": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D",
+    "d_mid_prior": 0.003548,
+    "gold_prior": 8e-06
+  },
+  "mmlupro_9336": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.00034,
+    "gold_prior": 0.001446
+  },
+  "mmlupro_9268": {
+    "gold": "F",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.001715,
+    "gold_prior": 0.001714
+  },
+  "mmlupro_9108": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.000109,
+    "gold_prior": 0.0003
+  },
+  "mmlupro_9257": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C",
+    "d_mid_prior": 0.000253,
+    "gold_prior": 0.000482
+  },
+  "mmlupro_9131": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C",
+    "d_mid_prior": 0.001378,
+    "gold_prior": 5.5e-05
+  },
+  "mmlupro_9281": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D",
+    "d_mid_prior": 0.001081,
+    "gold_prior": 0.015107
+  },
+  "mmlupro_9235": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "D",
+    "d_mid_prior": 0.003689,
+    "gold_prior": 0.032244
+  },
+  "mmlupro_9114": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "B",
+    "d_easy": "C",
+    "d_mid_prior": 0.000147,
+    "gold_prior": 0.117712
+  }
+}

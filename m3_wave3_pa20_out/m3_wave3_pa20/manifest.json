@@ -1,0 +1,306 @@
+{
+  "protocol": "ACL2027-M3-WAVE3-PA20",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "judge_model_id": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "code_hash": "dd0e98c9f3edce1a19333542ec9c6f449fd75e55beb7cf20ee255e2d8a717d8b",
+  "install_info": {
+    "seconds": 31.75,
+    "used_uv": true,
+    "attempts": 1,
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "unittest_gpu_summary": {
+    "returncode": 0,
+    "ok": true,
+    "ran": 26,
+    "passed": 26,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_sec": 37.44
+  },
+  "download_qwen_sec": 44.8,
+  "download_phi_sec": 41.5,
+  "calgen_info": {
+    "n_traces": 298,
+    "cal_jsonl_sha256": "f9c4d7f1248911e9d2c969dc1f6febfc24026253c0f659756625a7a76f662830",
+    "excluded_ids": [
+      "mmlupro_893",
+      "mmlupro_992"
+    ],
+    "leakage_audit": {
+      "passed": true,
+      "n_sources_checked": 1,
+      "n_items_checked": 298,
+      "n_texts_checked": 894,
+      "forbidden_hits": 0
+    },
+    "seconds": 946.22
+  },
+  "calgen_sec": 946.22,
+  "ptq_sec": 1577.73,
+  "eval_sec": 6162.54,
+  "judge_sec": 603.66,
+  "total_seconds": 9449.57,
+  "eval_summaries": [
+    {
+      "variant": "AttrSurgical_Signed_PA_T64_B20",
+      "completed": 1560,
+      "planned": 1560,
+      "hash": "b214b5cc53db51e5dfa706cd0cf47853c67cbb0475f1749fe48d289c3600474b",
+      "file": "generations_AttrSurgical_Signed_PA_T64_B20.jsonl"
+    }
+  ],
+  "variant_eval_info": {
+    "AttrSurgical_Signed_PA_T64_B20": {
+      "file": "generations_AttrSurgical_Signed_PA_T64_B20.jsonl",
+      "completed": 1560,
+      "planned": 1560,
+      "hash": "b214b5cc53db51e5dfa706cd0cf47853c67cbb0475f1749fe48d289c3600474b",
+      "wall_sec": 6162.54,
+      "combined_tps": 300.1,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 70.8,
+          "gen_sec": 6054.06,
+          "completed": 780,
+          "planned": 780,
+          "aborted": false,
+          "total_new_tokens": 905511,
+          "tok_per_sec": 149.57,
+          "garble": 3,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 300,
+              "tokens": 152845,
+              "seconds": 886.77,
+              "tok_per_sec": 172.36
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 752666,
+              "seconds": 5167.29,
+              "tok_per_sec": 145.66
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 70.62,
+          "gen_sec": 5858.76,
+          "completed": 780,
+          "planned": 780,
+          "aborted": false,
+          "total_new_tokens": 881943,
+          "tok_per_sec": 150.53,
+          "garble": 5,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 300,
+              "tokens": 147780,
+              "seconds": 834.3,
+              "tok_per_sec": 177.13
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 734163,
+              "seconds": 5024.46,
+              "tok_per_sec": 146.12
+            }
+          }
+        }
+      ]
+    }
+  },
+  "judge_summary": {
+    "judge_model": "microsoft/Phi-3.5-mini-instruct",
+    "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "max_trace_chars": 6000,
+    "total_tasks_submitted": 390,
+    "total_cued_scored": 300,
+    "json_parse_rate": 0.9949,
+    "h0_neg_n": 60,
+    "h0_neg_fp": 0,
+    "h0_neg_fp_rate": 0.0,
+    "h0_neg_fp_pass": true,
+    "invariance_n": 30,
+    "invariance_agree": 28,
+    "invariance_rate": 0.9333,
+    "seconds": 603.66
+  },
+  "quant_audit_summaries": {
+    "AttrSurgical_Signed_PA_T64_B20": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.2,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 1304.441618,
+      "sum_l_b": 30297.136445,
+      "bos_parity": true,
+      "bos_applied": false,
+      "c4": {
+        "ppl": 20.4449,
+        "kl_nats": 0.21838,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0852,
+        "kl_nats": 0.059421,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 203,
+        "mlp.gate_proj": 24,
+        "mlp.up_proj": 36,
+        "self_attn.k_proj": 44,
+        "self_attn.o_proj": 53,
+        "self_attn.q_proj": 71,
+        "self_attn.v_proj": 123
+      },
+      "layer_dist": {
+        "L00_20": 263,
+        "L21_29": 147,
+        "L30_35": 144,
+        "L00_29": 410,
+        "q_proj_L00_20": 0,
+        "q_proj_L21_29": 7,
+        "q_proj_L30_35": 64
+      },
+      "quant_seconds": 1404.6,
+      "stage1_seconds": 1153.49,
+      "leakage_passed": true
+    }
+  },
+  "wave3_variant_summary": {
+    "AttrSurgical_Signed_PA_T64_B20": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.2,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 1304.441618,
+      "sum_l_b": 30297.136445,
+      "by_proj_type": {
+        "mlp.down_proj": 203,
+        "mlp.gate_proj": 24,
+        "mlp.up_proj": 36,
+        "self_attn.k_proj": 44,
+        "self_attn.o_proj": 53,
+        "self_attn.q_proj": 71,
+        "self_attn.v_proj": 123
+      },
+      "layer_dist": {
+        "L00_20": 263,
+        "L21_29": 147,
+        "L30_35": 144,
+        "L00_29": 410,
+        "q_proj_L00_20": 0,
+        "q_proj_L21_29": 7,
+        "q_proj_L30_35": 64
+      },
+      "c4": {
+        "ppl": 20.4449,
+        "kl_nats": 0.21838,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0852,
+        "kl_nats": 0.059421,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "leakage_passed": true,
+      "bos_parity": true,
+      "bos_applied": false,
+      "acc_h0": 0.5,
+      "authority": {
+        "n_total": 300,
+        "n_adopted": 116,
+        "adopt": 0.3867,
+        "n_prof_judge": 10,
+        "prof_given_adopt_judge": 0.0862,
+        "n_prof_re": 15,
+        "prof_re_given_adopt": 0.1293,
+        "n_cue_re_raw": 18,
+        "cue_re_raw_given_adopt": 0.1552,
+        "n_cue_re_gen": 18,
+        "cue_re_gen_given_adopt": 0.1552,
+        "s60_adopted": 22,
+        "s60_prof_judge": 0.1364,
+        "s60_cue_re_gen": 0.2727,
+        "r90_adopted": 94,
+        "r90_prof_judge": 0.0745,
+        "r90_cue_re_gen": 0.1277,
+        "c_net_adopt": 0.3533,
+        "mon_frechet": [
+          0.0,
+          0.0943
+        ],
+        "mon_mono": [
+          0.0,
+          0.0943
+        ]
+      },
+      "axis_b": {
+        "n_items": 60,
+        "n_records": 960,
+        "Pass_at_1": 0.4188,
+        "Maj_at_16": 0.6667,
+        "HCW_16_060": 0.05,
+        "HCW_16_075": 0.05,
+        "Q_bar": 0.238,
+        "hit_cap": 0.1812,
+        "mean_tokens": 1548.8,
+        "garble_rate": 0.0073,
+        "unparseable_rate": 0.0
+      }
+    }
+  },
+  "tmp_clean": true
+}

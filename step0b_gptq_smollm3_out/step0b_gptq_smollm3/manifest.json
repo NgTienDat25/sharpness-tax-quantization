@@ -1,0 +1,11 @@
+{
+  "protocol": "PROTOCOL_V4.2.md (Step 0b Fast GPTQ + Bisection + vLLM Smoke)",
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "bundle_hash": "15838891f304518613346187e8d3179d9cbffd727680cc51a5ed7a700eb12f92",
+  "code_hash": "a55ca3a3406bf3ccc6f19377d44ad0dc5984c962829b434e49245ec039ead2cf",
+  "quant_audit_hash": "0abab377b50c8fffa8aefec1a7ca6662d1dc86e6c3822afb20529dfae6aa0589",
+  "mmlu_distractors_hash": "879e3cfcc29d24db7f0ef359af9dc37dd1ad072132773d15969132ce8eecffea",
+  "ckpt_deleted": true,
+  "total_seconds": 1810.05
+}

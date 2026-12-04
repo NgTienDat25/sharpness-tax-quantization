@@ -1,0 +1,25 @@
+{
+  "protocol": "V4.2-MITIGATION",
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "mit_mode": "screen_all_axisA",
+  "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+  "total_seconds": 23804.22,
+  "eval_summaries": [
+    {
+      "variant": "Wiki_GPTQ3_WikiLoss5",
+      "completed": 2520,
+      "hash": "7285525a850a78b3e7f1566bc647fa28b5ca0c946f862f026dd2de05578178e5"
+    },
+    {
+      "variant": "ThinkCal_Mix_3b",
+      "completed": 2520,
+      "hash": "d55599a0ebf92b203c01f066ba3ac770e5ebda6d1a43e2d7406304b93bc2cf9a"
+    },
+    {
+      "variant": "ThinkCal_Mix_HDiff5",
+      "completed": 2520,
+      "hash": "d36a5be31a37faf3b9571c865b158ad57c78734201d9b2c9e0ace22e125a0545"
+    }
+  ]
+}

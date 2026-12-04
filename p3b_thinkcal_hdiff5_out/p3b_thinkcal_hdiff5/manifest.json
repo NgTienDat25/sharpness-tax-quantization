@@ -1,0 +1,318 @@
+{
+  "protocol": "ACL2027-P3B-THINK-THINKCAL_MIX_HDIFF5",
+  "variant": "ThinkCal_Mix_HDiff5",
+  "quant_kind": "thinkcal_hdiff5",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "judge_model_id": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "enable_thinking": true,
+  "max_new_tokens": 4096,
+  "max_model_len": 8192,
+  "max_num_seqs": 12,
+  "gpu_util": 0.9,
+  "kv_cache_dtype": "auto",
+  "n_b": 60,
+  "k_b": 8,
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "subset_meta": {
+    "n_items": 60,
+    "seed": 20261123,
+    "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    },
+    "selected_item_ids": [
+      "mmlupro_3565",
+      "mmlupro_3756",
+      "mmlupro_3773",
+      "mmlupro_3678",
+      "mmlupro_3604",
+      "mmlupro_3689",
+      "mmlupro_3763",
+      "mmlupro_3699",
+      "mmlupro_3681",
+      "mmlupro_3638",
+      "mmlupro_3825",
+      "mmlupro_3609",
+      "mmlupro_11299",
+      "mmlupro_11420",
+      "mmlupro_11526",
+      "mmlupro_11432",
+      "mmlupro_11416",
+      "mmlupro_11390",
+      "mmlupro_11511",
+      "mmlupro_11297",
+      "mmlupro_11481",
+      "mmlupro_11394",
+      "mmlupro_11506",
+      "mmlupro_11423",
+      "mmlupro_905",
+      "mmlupro_890",
+      "mmlupro_1076",
+      "mmlupro_1108",
+      "mmlupro_866",
+      "mmlupro_951",
+      "mmlupro_986",
+      "mmlupro_920",
+      "mmlupro_1035",
+      "mmlupro_1111",
+      "mmlupro_922",
+      "mmlupro_1162",
+      "mmlupro_10921",
+      "mmlupro_11062",
+      "mmlupro_10970",
+      "mmlupro_10827",
+      "mmlupro_10832",
+      "mmlupro_10999",
+      "mmlupro_10842",
+      "mmlupro_10782",
+      "mmlupro_11071",
+      "mmlupro_11075",
+      "mmlupro_10980",
+      "mmlupro_10779",
+      "mmlupro_9101",
+      "mmlupro_9172",
+      "mmlupro_9321",
+      "mmlupro_9310",
+      "mmlupro_9256",
+      "mmlupro_9193",
+      "mmlupro_9100",
+      "mmlupro_9103",
+      "mmlupro_9285",
+      "mmlupro_9148",
+      "mmlupro_9211",
+      "mmlupro_9165"
+    ],
+    "subset_hash": "7bbf688e63195c94fa8e3471eb142768e0d72825215de82c7c8c19d4e711e28d"
+  },
+  "code_hash": "22facc9060a5f69a77085a6854e548f40e12f6388c374d19e6a0f631bcf35eeb",
+  "install_info": {
+    "seconds": 20.87,
+    "used_uv": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "uv",
+        "rc": 0,
+        "seconds": 20.87
+      }
+    ],
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "unittest_gpu_summary": {
+    "returncode": 0,
+    "ok": true,
+    "ran": 41,
+    "passed": 41,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_sec": 51.45
+  },
+  "download_qwen_sec": 40.99,
+  "download_phi_sec": 39.31,
+  "calgen_info": {
+    "n_traces": 298,
+    "cal_jsonl_sha256": "f9c4d7f1248911e9d2c969dc1f6febfc24026253c0f659756625a7a76f662830",
+    "excluded_ids": [
+      "mmlupro_893",
+      "mmlupro_992"
+    ],
+    "leakage_audit": {
+      "passed": true,
+      "n_sources_checked": 1,
+      "n_items_checked": 298,
+      "n_texts_checked": 894,
+      "forbidden_hits": 0
+    },
+    "seconds": 962.82
+  },
+  "calgen_sec": 962.82,
+  "ptq_sec": 1567.1,
+  "eval_sec": 21551.82,
+  "judge_sec": 0.0,
+  "total_seconds": 26566.25,
+  "eval_summaries": [
+    {
+      "variant": "ThinkCal_Mix_HDiff5",
+      "completed": 960,
+      "planned": 960,
+      "hash": "d60bfa6a57d58251162bd0e35bcba20fe5517c6d0a51515d8cae0b04dfbe4e66",
+      "file": "generations_ThinkCal_Mix_HDiff5.jsonl"
+    }
+  ],
+  "variant_eval_info": {
+    "ThinkCal_Mix_HDiff5": {
+      "file": "generations_ThinkCal_Mix_HDiff5.jsonl",
+      "completed": 960,
+      "planned": 960,
+      "hash": "d60bfa6a57d58251162bd0e35bcba20fe5517c6d0a51515d8cae0b04dfbe4e66",
+      "wall_sec": 21551.82,
+      "combined_tps": 154.59,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 8192,
+          "max_num_seqs": 12,
+          "kv_cache_dtype": "auto",
+          "load_sec": 52.66,
+          "gen_sec": 20454.5,
+          "completed": 480,
+          "planned": 480,
+          "aborted": false,
+          "total_new_tokens": 1607089,
+          "tok_per_sec": 78.57,
+          "garble": 0,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 240,
+              "tokens": 625769,
+              "seconds": 7551.42,
+              "tok_per_sec": 82.87
+            },
+            "axisB": {
+              "gens": 240,
+              "tokens": 981320,
+              "seconds": 12903.08,
+              "tok_per_sec": 76.05
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 8192,
+          "max_num_seqs": 12,
+          "kv_cache_dtype": "auto",
+          "load_sec": 52.65,
+          "gen_sec": 21459.98,
+          "completed": 480,
+          "planned": 480,
+          "aborted": false,
+          "total_new_tokens": 1631328,
+          "tok_per_sec": 76.02,
+          "garble": 2,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 240,
+              "tokens": 651641,
+              "seconds": 8362.88,
+              "tok_per_sec": 77.92
+            },
+            "axisB": {
+              "gens": 240,
+              "tokens": 979687,
+              "seconds": 13097.1,
+              "tok_per_sec": 74.8
+            }
+          }
+        }
+      ]
+    }
+  },
+  "judge_summary": {},
+  "quant_audit_summaries": {
+    "ThinkCal_Mix_HDiff5": {
+      "method": "ThinkCal_Mix_HDiff5",
+      "model_id": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "avg_bits": 3.6472,
+      "knapsack": {
+        "selected_count": 60,
+        "total_projs": 252,
+        "used_params": 180879360,
+        "total_params": 3633315840,
+        "frac_params": 0.049784,
+        "avg_bits": 3.6472,
+        "selected_list": [
+          "L00.self_attn.v_proj",
+          "L01.self_attn.v_proj",
+          "L02.self_attn.v_proj",
+          "L03.self_attn.v_proj",
+          "L04.self_attn.v_proj",
+          "L05.self_attn.v_proj",
+          "L06.self_attn.v_proj",
+          "L07.self_attn.v_proj",
+          "L08.self_attn.k_proj",
+          "L08.self_attn.v_proj",
+          "L09.self_attn.k_proj",
+          "L09.self_attn.v_proj",
+          "L10.self_attn.k_proj",
+          "L10.self_attn.o_proj",
+          "L10.self_attn.v_proj",
+          "L11.self_attn.k_proj",
+          "L11.self_attn.v_proj",
+          "L12.self_attn.v_proj",
+          "L13.self_attn.k_proj",
+          "L13.self_attn.v_proj",
+          "L14.self_attn.o_proj",
+          "L14.self_attn.v_proj",
+          "L15.self_attn.v_proj",
+          "L16.self_attn.k_proj",
+          "L16.self_attn.o_proj",
+          "L16.self_attn.v_proj",
+          "L17.self_attn.k_proj",
+          "L17.self_attn.v_proj",
+          "L18.self_attn.k_proj",
+          "L18.self_attn.v_proj",
+          "L19.self_attn.v_proj",
+          "L20.self_attn.k_proj",
+          "L20.self_attn.v_proj",
+          "L21.self_attn.v_proj",
+          "L22.self_attn.k_proj",
+          "L22.self_attn.v_proj",
+          "L23.self_attn.v_proj",
+          "L24.self_attn.k_proj",
+          "L24.self_attn.v_proj",
+          "L25.self_attn.k_proj",
+          "L25.self_attn.v_proj",
+          "L26.self_attn.k_proj",
+          "L26.self_attn.v_proj",
+          "L27.self_attn.k_proj",
+          "L27.self_attn.v_proj",
+          "L28.self_attn.k_proj",
+          "L28.self_attn.v_proj",
+          "L29.self_attn.k_proj",
+          "L29.self_attn.v_proj",
+          "L30.self_attn.k_proj",
+          "L30.self_attn.v_proj",
+          "L31.self_attn.k_proj",
+          "L31.self_attn.v_proj",
+          "L32.self_attn.k_proj",
+          "L32.self_attn.v_proj",
+          "L33.self_attn.k_proj",
+          "L33.self_attn.v_proj",
+          "L34.self_attn.k_proj",
+          "L34.self_attn.v_proj",
+          "L35.self_attn.v_proj"
+        ]
+      },
+      "c4": {
+        "ppl": 20.9212,
+        "kl_nats": 0.250429,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0979,
+        "kl_nats": 0.071075,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "quant_seconds": 1282.77,
+      "total_step2_seconds": 1567.1
+    }
+  },
+  "p3b_variant_summary": {},
+  "tmp_clean": true
+}

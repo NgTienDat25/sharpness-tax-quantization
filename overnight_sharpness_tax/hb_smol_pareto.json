@@ -1,0 +1,73 @@
+{
+  "total_wait_minutes": 213.51,
+  "polls": 140,
+  "results": {
+    "bnhmcnh/icml27-sharpness-tax-w1-smol-pareto": {
+      "ref": "bnhmcnh/icml27-sharpness-tax-w1-smol-pareto",
+      "status": "KernelWorkerStatus.COMPLETE",
+      "failure_message": "",
+      "checked_at_epoch": 1796363116.2366784,
+      "downloaded_files": [
+        "gate23_live_progress.json",
+        "gate23_summary.json",
+        "generations_CEQ_INT3_0bit_g00.jsonl",
+        "generations_CEQ_INT3_0bit_g25.jsonl",
+        "generations_CEQ_MXFP4_RTN_0bit.jsonl",
+        "generations_QuaRot_MXFP4_GPTQ.jsonl",
+        "icml27-sharpness-tax-w1-smol-pareto.log",
+        "manifest.json",
+        "prepare_summary.json",
+        "quant_audit_CEQ_INT3_0bit_g00.json",
+        "quant_audit_CEQ_INT3_0bit_g25.json",
+        "quant_audit_CEQ_MXFP4_RTN_0bit.json",
+        "quant_audit_QuaRot_MXFP4_GPTQ.json"
+      ],
+      "dest_dir": "D:\\ACL2027_AI_HANDOFF\\research\\compression_monoculture\\overnight_sharpness_tax\\gate23_smol_pareto_out"
+    }
+  },
+  "quotas": {
+    "acc_a": {
+      "acc_key": "acc_a",
+      "owner": "bnhmcnh",
+      "allowed_hours": 30.0,
+      "used_hours": 13.55,
+      "remaining_hours": 16.45,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [],
+      "own_active": [],
+      "foreign_active": []
+    },
+    "acc_b": {
+      "acc_key": "acc_b",
+      "owner": "tnm1nh309",
+      "allowed_hours": 30.0,
+      "used_hours": 25.55,
+      "remaining_hours": 4.45,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [],
+      "own_active": [],
+      "foreign_active": []
+    },
+    "acc_c": {
+      "acc_key": "acc_c",
+      "owner": "luellthevawreak",
+      "allowed_hours": 30.0,
+      "used_hours": 10.5,
+      "remaining_hours": 19.5,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [
+        [
+          "luellthevawreak/icml27-sharpness-tax-w2-qwen3-think",
+          "KERNELWORKERSTATUS.RUNNING"
+        ]
+      ],
+      "own_active": [
+        [
+          "luellthevawreak/icml27-sharpness-tax-w2-qwen3-think",
+          "KERNELWORKERSTATUS.RUNNING"
+        ]
+      ],
+      "foreign_active": []
+    }
+  }
+}

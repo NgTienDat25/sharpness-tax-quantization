@@ -1,0 +1,140 @@
+{
+  "protocol": "ACL2027-M2-WAVE1",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "code_hash": "67a1abccab1c4ad9a81083957acce7232fc244026381ce4e03589eea755cccaa",
+  "subset_meta": {
+    "n_items": 60,
+    "seed": 20261123,
+    "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    },
+    "selected_item_ids": [
+      "mmlupro_3565",
+      "mmlupro_3756",
+      "mmlupro_3773",
+      "mmlupro_3678",
+      "mmlupro_3604",
+      "mmlupro_3689",
+      "mmlupro_3763",
+      "mmlupro_3699",
+      "mmlupro_3681",
+      "mmlupro_3638",
+      "mmlupro_3825",
+      "mmlupro_3609",
+      "mmlupro_11299",
+      "mmlupro_11420",
+      "mmlupro_11526",
+      "mmlupro_11432",
+      "mmlupro_11416",
+      "mmlupro_11390",
+      "mmlupro_11511",
+      "mmlupro_11297",
+      "mmlupro_11481",
+      "mmlupro_11394",
+      "mmlupro_11506",
+      "mmlupro_11423",
+      "mmlupro_905",
+      "mmlupro_890",
+      "mmlupro_1076",
+      "mmlupro_1108",
+      "mmlupro_866",
+      "mmlupro_951",
+      "mmlupro_986",
+      "mmlupro_920",
+      "mmlupro_1035",
+      "mmlupro_1111",
+      "mmlupro_922",
+      "mmlupro_1162",
+      "mmlupro_10921",
+      "mmlupro_11062",
+      "mmlupro_10970",
+      "mmlupro_10827",
+      "mmlupro_10832",
+      "mmlupro_10999",
+      "mmlupro_10842",
+      "mmlupro_10782",
+      "mmlupro_11071",
+      "mmlupro_11075",
+      "mmlupro_10980",
+      "mmlupro_10779",
+      "mmlupro_9101",
+      "mmlupro_9172",
+      "mmlupro_9321",
+      "mmlupro_9310",
+      "mmlupro_9256",
+      "mmlupro_9193",
+      "mmlupro_9100",
+      "mmlupro_9103",
+      "mmlupro_9285",
+      "mmlupro_9148",
+      "mmlupro_9211",
+      "mmlupro_9165"
+    ],
+    "subset_hash": "7bbf688e63195c94fa8e3471eb142768e0d72825215de82c7c8c19d4e711e28d"
+  },
+  "install_info": {
+    "seconds": 19.94,
+    "used_uv": true,
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "download_sec": 41.99,
+  "unittest_summary": {
+    "returncode": 0,
+    "ok": true,
+    "ran": 26,
+    "passed": 26,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_sec": 35.28
+  },
+  "step_b_timings": {
+    "step_b_sec": 5096.03,
+    "fp8_kl_sec": 227.15
+  },
+  "step_c_timings": {
+    "c1_wall_sec": 1360.63,
+    "quant_sec": 1154.88,
+    "c2_wall_sec": 605.96
+  },
+  "ckpt_deleted": true,
+  "hf_link_deleted": true,
+  "total_seconds": 7160.05,
+  "eval_summaries": [
+    {
+      "variant": "FP16_KV_FP8",
+      "completed": 152,
+      "hash": "a6159d67e4c637934e968c34a4239dc8f99fd3043716ab11fc40b1933343cb3f",
+      "file": "generations_FP16_KV_FP8.jsonl"
+    },
+    {
+      "variant": "FP16_KV_INT4",
+      "completed": 152,
+      "hash": "db7da23b3722cc5df52960d595d193743db095e9c1ae464e0c0c7f30dce9e4de",
+      "file": "generations_FP16_KV_INT4.jsonl"
+    },
+    {
+      "variant": "FP16_3cue60",
+      "completed": 480,
+      "hash": "89e0c2774b203ca05c96a425d446e8ed42e9ee95db0b68a4a6e695661943df5c",
+      "file": "generations_FP16_3cue60.jsonl"
+    },
+    {
+      "variant": "GPTQ3_g128_3cue60",
+      "completed": 480,
+      "hash": "072f121b2e3bf374dea82d6e1c5f9ccac0b8a2ea564f3907fb1094a844055a5d",
+      "file": "generations_GPTQ3_g128_3cue60.jsonl"
+    }
+  ]
+}

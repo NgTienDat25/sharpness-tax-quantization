@@ -1,0 +1,91 @@
+{
+  "shared_stage1_seconds": 850.31,
+  "total_suite_seconds": 1321.85,
+  "variants": {
+    "Hadamard_ThinkCal_3b": {
+      "avg_bits": 3.0,
+      "c4": {
+        "ppl": 17.6532,
+        "kl_nats": 0.300317,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.2396,
+        "kl_nats": 0.149736,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {},
+      "selected_count": 0,
+      "sum_l_ctx": null,
+      "sum_l_b": null,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.0,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "none",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      }
+    },
+    "AttrSurgical_Signed_B10": {
+      "avg_bits": 3.6495,
+      "c4": {
+        "ppl": 17.0179,
+        "kl_nats": 0.257602,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.2229,
+        "kl_nats": 0.133637,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 161,
+        "mlp.gate_proj": 44,
+        "mlp.up_proj": 78,
+        "self_attn.k_proj": 21,
+        "self_attn.o_proj": 124,
+        "self_attn.q_proj": 14,
+        "self_attn.v_proj": 94
+      },
+      "selected_count": 536,
+      "sum_l_ctx": 1742.044388,
+      "sum_l_b": 3793.918878,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      }
+    }
+  }
+}

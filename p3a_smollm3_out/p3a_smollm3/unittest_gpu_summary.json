@@ -1,0 +1,11 @@
+{
+  "suite": "TestDualSubspaceSurgicalPTQ+TestTorchNumericalPaths",
+  "returncode": 0,
+  "ok": true,
+  "ran": 23,
+  "passed": 23,
+  "skipped": 0,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_sec": 53.62
+}

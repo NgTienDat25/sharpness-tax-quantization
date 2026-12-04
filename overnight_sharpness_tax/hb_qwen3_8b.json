@@ -1,0 +1,64 @@
+{
+  "total_wait_minutes": 4.17,
+  "polls": 3,
+  "results": {
+    "bnhmcnh/icml27-sharpness-tax-w2-qwen3-8b": {
+      "ref": "bnhmcnh/icml27-sharpness-tax-w2-qwen3-8b",
+      "status": "KernelWorkerStatus.COMPLETE",
+      "failure_message": "",
+      "checked_at_epoch": 1796379070.6770878,
+      "downloaded_files": [
+        "generations_CEQ_MXFP4_0bit.jsonl",
+        "generations_FP16.jsonl",
+        "generations_Hadamard_MXFP4.jsonl",
+        "generations_QuaRot_MXFP4_GPTQ.jsonl",
+        "icml27-sharpness-tax-w2-qwen3-8b.log",
+        "manifest.json",
+        "prepare_summary.json",
+        "quant_audit_CEQ_MXFP4_0bit.json",
+        "quant_audit_FP16.json",
+        "quant_audit_Hadamard_MXFP4.json",
+        "quant_audit_QuaRot_MXFP4_GPTQ.json",
+        "stratified_60_meta.json",
+        "wave2_live_progress.json",
+        "wave2_summary.json"
+      ],
+      "dest_dir": "D:\\ACL2027_AI_HANDOFF\\research\\compression_monoculture\\overnight_sharpness_tax\\wave2_qwen3_8b_out"
+    }
+  },
+  "quotas": {
+    "acc_a": {
+      "acc_key": "acc_a",
+      "owner": "bnhmcnh",
+      "allowed_hours": 30.0,
+      "used_hours": 17.73,
+      "remaining_hours": 12.27,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [],
+      "own_active": [],
+      "foreign_active": []
+    },
+    "acc_b": {
+      "acc_key": "acc_b",
+      "owner": "tnm1nh309",
+      "allowed_hours": 30.0,
+      "used_hours": 25.55,
+      "remaining_hours": 4.45,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [],
+      "own_active": [],
+      "foreign_active": []
+    },
+    "acc_c": {
+      "acc_key": "acc_c",
+      "owner": "luellthevawreak",
+      "allowed_hours": 30.0,
+      "used_hours": 14.1,
+      "remaining_hours": 15.9,
+      "quota_refresh_time": "2026-12-05 00:00:00",
+      "active_kernels": [],
+      "own_active": [],
+      "foreign_active": []
+    }
+  }
+}

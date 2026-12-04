@@ -1,0 +1,30 @@
+{
+  "model_id": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+  "gate_tag": "mit",
+  "total_seconds": 11753.95,
+  "eval_summaries": [
+    {
+      "variant": "ThinkCal_Mix_3b",
+      "hash": "8d27162e5b40a56c8b644e735f164c2ac624f3668917d3e6a5252f2d8a36cafb",
+      "load_sec": 137.73,
+      "gen_sec": 3696.05,
+      "completed": 560,
+      "planned": 560,
+      "total_new_tokens": 329350,
+      "tok_per_sec": 89.11,
+      "garble": 6
+    },
+    {
+      "variant": "ThinkCal_Mix_HDiff5",
+      "hash": "32f7744f88c40096f80d3391ce39d8bc11a5ed25187beecc25dfb74208538c87",
+      "load_sec": 111.68,
+      "gen_sec": 3908.96,
+      "completed": 560,
+      "planned": 560,
+      "total_new_tokens": 379250,
+      "tok_per_sec": 97.02,
+      "garble": 5
+    }
+  ]
+}

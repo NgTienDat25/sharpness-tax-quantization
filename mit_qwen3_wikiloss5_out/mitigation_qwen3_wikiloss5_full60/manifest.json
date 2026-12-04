@@ -1,0 +1,15 @@
+{
+  "protocol": "V4.2-MITIGATION",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "mit_mode": "full60_wikiloss5",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "total_seconds": 19857.4,
+  "eval_summaries": [
+    {
+      "variant": "Wiki_GPTQ3_WikiLoss5",
+      "completed": 2520,
+      "hash": "0de0732db553729f79dc15b78a34705048c35cab98e286755a97081e5480913a"
+    }
+  ]
+}

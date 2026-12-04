@@ -1,0 +1,12 @@
+{
+  "family": "smollm3",
+  "gpu_name": "Tesla T4",
+  "vram_gb": 14.56,
+  "peak_vram_gb": 6.58,
+  "selftest": {
+    "antithetic_cubic_cancel_err": 1.734723475976807e-17,
+    "quad_val": 0.02807908
+  },
+  "elapsed_minutes": 87.82,
+  "n_traces_written": 674
+}

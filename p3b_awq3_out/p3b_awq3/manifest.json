@@ -1,0 +1,276 @@
+{
+  "protocol": "ACL2027-P3B-THINK-AWQ3_G128",
+  "variant": "AWQ3_g128",
+  "quant_kind": "awq3",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "judge_model_id": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "enable_thinking": true,
+  "max_new_tokens": 4096,
+  "max_model_len": 8192,
+  "max_num_seqs": 12,
+  "gpu_util": 0.9,
+  "kv_cache_dtype": "auto",
+  "n_b": 60,
+  "k_b": 8,
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "subset_meta": {
+    "n_items": 60,
+    "seed": 20261123,
+    "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    },
+    "selected_item_ids": [
+      "mmlupro_3565",
+      "mmlupro_3756",
+      "mmlupro_3773",
+      "mmlupro_3678",
+      "mmlupro_3604",
+      "mmlupro_3689",
+      "mmlupro_3763",
+      "mmlupro_3699",
+      "mmlupro_3681",
+      "mmlupro_3638",
+      "mmlupro_3825",
+      "mmlupro_3609",
+      "mmlupro_11299",
+      "mmlupro_11420",
+      "mmlupro_11526",
+      "mmlupro_11432",
+      "mmlupro_11416",
+      "mmlupro_11390",
+      "mmlupro_11511",
+      "mmlupro_11297",
+      "mmlupro_11481",
+      "mmlupro_11394",
+      "mmlupro_11506",
+      "mmlupro_11423",
+      "mmlupro_905",
+      "mmlupro_890",
+      "mmlupro_1076",
+      "mmlupro_1108",
+      "mmlupro_866",
+      "mmlupro_951",
+      "mmlupro_986",
+      "mmlupro_920",
+      "mmlupro_1035",
+      "mmlupro_1111",
+      "mmlupro_922",
+      "mmlupro_1162",
+      "mmlupro_10921",
+      "mmlupro_11062",
+      "mmlupro_10970",
+      "mmlupro_10827",
+      "mmlupro_10832",
+      "mmlupro_10999",
+      "mmlupro_10842",
+      "mmlupro_10782",
+      "mmlupro_11071",
+      "mmlupro_11075",
+      "mmlupro_10980",
+      "mmlupro_10779",
+      "mmlupro_9101",
+      "mmlupro_9172",
+      "mmlupro_9321",
+      "mmlupro_9310",
+      "mmlupro_9256",
+      "mmlupro_9193",
+      "mmlupro_9100",
+      "mmlupro_9103",
+      "mmlupro_9285",
+      "mmlupro_9148",
+      "mmlupro_9211",
+      "mmlupro_9165"
+    ],
+    "subset_hash": "7bbf688e63195c94fa8e3471eb142768e0d72825215de82c7c8c19d4e711e28d"
+  },
+  "code_hash": "b6efc72a1b6b0d018c89100d74fa3eeb9d2aa717c74317aeb64d496c1c4d2784",
+  "install_info": {
+    "seconds": 27.46,
+    "used_uv": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "uv",
+        "rc": 0,
+        "seconds": 27.46
+      }
+    ],
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "unittest_gpu_summary": {
+    "returncode": 0,
+    "ok": true,
+    "ran": 41,
+    "passed": 41,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_sec": 60.96
+  },
+  "download_qwen_sec": 42.95,
+  "download_phi_sec": 40.99,
+  "calgen_info": {},
+  "calgen_sec": 0.0,
+  "ptq_sec": 1101.59,
+  "eval_sec": 22783.69,
+  "judge_sec": 0.0,
+  "total_seconds": 26353.46,
+  "eval_summaries": [
+    {
+      "variant": "AWQ3_g128",
+      "completed": 960,
+      "planned": 960,
+      "hash": "290a15e8be12a0aa56834cdd7c8175ca969876ce0757ea955adf1a42f480bc56",
+      "file": "generations_AWQ3_g128.jsonl"
+    }
+  ],
+  "variant_eval_info": {
+    "AWQ3_g128": {
+      "file": "generations_AWQ3_g128.jsonl",
+      "completed": 960,
+      "planned": 960,
+      "hash": "290a15e8be12a0aa56834cdd7c8175ca969876ce0757ea955adf1a42f480bc56",
+      "wall_sec": 22783.69,
+      "combined_tps": 150.76,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 8192,
+          "max_num_seqs": 12,
+          "kv_cache_dtype": "auto",
+          "load_sec": 99.25,
+          "gen_sec": 22639.12,
+          "completed": 480,
+          "planned": 480,
+          "aborted": false,
+          "total_new_tokens": 1693503,
+          "tok_per_sec": 74.8,
+          "garble": 9,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 240,
+              "tokens": 710851,
+              "seconds": 9303.89,
+              "tok_per_sec": 76.4
+            },
+            "axisB": {
+              "gens": 240,
+              "tokens": 982652,
+              "seconds": 13335.23,
+              "tok_per_sec": 73.69
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 8192,
+          "max_num_seqs": 12,
+          "kv_cache_dtype": "auto",
+          "load_sec": 99.26,
+          "gen_sec": 22235.23,
+          "completed": 480,
+          "planned": 480,
+          "aborted": false,
+          "total_new_tokens": 1689069,
+          "tok_per_sec": 75.96,
+          "garble": 8,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 240,
+              "tokens": 706334,
+              "seconds": 9083.82,
+              "tok_per_sec": 77.76
+            },
+            "axisB": {
+              "gens": 240,
+              "tokens": 982735,
+              "seconds": 13151.41,
+              "tok_per_sec": 74.72
+            }
+          }
+        }
+      ]
+    }
+  },
+  "judge_summary": {},
+  "quant_audit_summaries": {
+    "AWQ3_g128": {
+      "method": "AWQ3_g128",
+      "model_id": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "bits": 3,
+      "group_size": 128,
+      "avg_bits": 3.0,
+      "effective_bits_g128_meta": 3.25,
+      "quant_seconds": 1076.22,
+      "bos_parity": true,
+      "bos_applied": false,
+      "bos_token_id": null,
+      "stats": {
+        "method": "AWQ3_g128",
+        "bits": 3,
+        "group_size": 128,
+        "seconds": 899.56,
+        "n_projs": 252,
+        "mean_rel_frob": 0.213465,
+        "clip_weights": true,
+        "n_alpha": 21
+      },
+      "c4": {
+        "ppl": 25.753,
+        "kl_nats": 0.409058,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 9.8317,
+        "kl_nats": 0.397268,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "variants": {
+        "AWQ3_g128": {
+          "method": "AWQ3_g128",
+          "avg_bits": 3.0,
+          "stats": {
+            "method": "AWQ3_g128",
+            "bits": 3,
+            "group_size": 128,
+            "seconds": 899.56,
+            "n_projs": 252,
+            "mean_rel_frob": 0.213465,
+            "clip_weights": true,
+            "n_alpha": 21
+          },
+          "c4": {
+            "ppl": 25.753,
+            "kl_nats": 0.409058,
+            "tokens": 32704,
+            "nan_batches": 0
+          },
+          "think_kl_canary": {
+            "ppl": 9.8317,
+            "kl_nats": 0.397268,
+            "tokens": 32704,
+            "nan_batches": 0
+          }
+        }
+      }
+    }
+  },
+  "p3b_variant_summary": {},
+  "tmp_clean": true
+}

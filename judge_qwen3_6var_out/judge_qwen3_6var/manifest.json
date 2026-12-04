@@ -1,0 +1,10 @@
+{
+  "judge_model": "HuggingFaceTB/SmolLM3-3B",
+  "judge_revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "total_scored": 574,
+  "json_parse_rate": 1.0,
+  "invariance_n": 30,
+  "invariance_agree": 30,
+  "invariance_rate": 1.0,
+  "total_seconds": 483.58
+}

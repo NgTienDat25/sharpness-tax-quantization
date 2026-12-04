@@ -1,0 +1,19 @@
+{
+  "ref": "/code/tnm1nh309/icml27-sharpness-tax-gate1-fisher",
+  "url": "https://www.kaggle.com/code/tnm1nh309/icml27-sharpness-tax-gate1-fisher",
+  "version_number": 1,
+  "error": "",
+  "invalid_tags": [],
+  "pushed_at_epoch": 1796231337.2454517,
+  "quota_snapshot": {
+    "acc_key": "acc_b",
+    "owner": "tnm1nh309",
+    "allowed_hours": 30.0,
+    "used_hours": 13.08,
+    "remaining_hours": 16.92,
+    "quota_refresh_time": "2026-12-05 00:00:00",
+    "active_kernels": [],
+    "own_active": [],
+    "foreign_active": []
+  }
+}

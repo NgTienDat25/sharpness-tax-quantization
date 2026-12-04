@@ -1,0 +1,66 @@
+[{"stream_name":"stderr","time":6.696229606,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.696268307,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.696274249,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.696278651,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.26221943,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.262262879,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.262270204,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.262275041,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.441238649,"data":"[unpack] 13 files unpacked to /tmp/gate23_repo\n"}
+,{"stream_name":"stdout","time":8.483048888999999,"data":"[GPU] 0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":8.483078361,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":25.127331357,"data":"[install_vllm] OK in 16.6s\n"}
+,{"stream_name":"stdout","time":38.663533339,"data":"test_cauchy_schwarz_ceq_strictly_beats_hadamard_on_anisotropic_fisher (__main__.TestCEQCorePureMath.test_cauchy_schwarz_ceq_strictly_beats_hadamard_on_anisotropic_fisher)\n"}
+,{"stream_name":"stdout","time":38.663571439,"data":"Prove numerically that g_j* = (F_j / M_j)^0.25 strictly beats standard Hadamard (g_j=1). ... ok\n"}
+,{"stream_name":"stdout","time":38.663575748,"data":"test_e2m1_codebook_and_midpoints (__main__.TestCEQCorePureMath.test_e2m1_codebook_and_midpoints) ... ok\n"}
+,{"stream_name":"stdout","time":38.663579006,"data":"test_symmetric_js_fisher_maximizes_at_conflict_boundary (__main__.TestCEQCorePureMath.test_symmetric_js_fisher_maximizes_at_conflict_boundary)\n"}
+,{"stream_name":"stdout","time":38.663582248,"data":"Verify midpoint q_bar = 0.5*(P^c + P^a) stays ~0.25 variance at conflict boundary where single-branch KL vanishes 500x! ... ok\n"}
+,{"stream_name":"stdout","time":38.663585284,"data":"test_ceq_gptq_phi_metric_prevents_cholesky_cancellation (__main__.TestCEQCoreTorch.test_ceq_gptq_phi_metric_prevents_cholesky_cancellation)\n"}
+,{"stream_name":"stdout","time":38.663588288,"data":"Verify Phi*H_tilde*Phi fixes G^-1(G H^-1 G)G^-1 = H^-1 cancellation and beats QuaRot-GPTQ on MXFP4! ... ok\n"}
+,{"stream_name":"stdout","time":38.663591253,"data":"test_gqa_lossless_scale_absorption (__main__.TestCEQCoreTorch.test_gqa_lossless_scale_absorption) ... ok\n"}
+,{"stream_name":"stdout","time":38.663594113,"data":"test_mxfp4_idempotency_and_gptq_beats_rtn (__main__.TestCEQCoreTorch.test_mxfp4_idempotency_and_gptq_beats_rtn) ... FAIL\n"}
+,{"stream_name":"stdout","time":38.663597048,"data":"\n"}
+,{"stream_name":"stdout","time":38.663599836,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":38.663602687,"data":"FAIL: test_mxfp4_idempotency_and_gptq_beats_rtn (__main__.TestCEQCoreTorch.test_mxfp4_idempotency_and_gptq_beats_rtn)\n"}
+,{"stream_name":"stdout","time":38.663605589,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":38.663608434,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":38.663611297,"data":"  File \"/tmp/gate23_repo/test_ceq_core.py\", line 97, in test_mxfp4_idempotency_and_gptq_beats_rtn\n"}
+,{"stream_name":"stdout","time":38.663622727,"data":"    self.assertLess(err_gptq, err_rtn * 0.85)\n"}
+,{"stream_name":"stdout","time":38.663625205,"data":"    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":38.663627522,"data":"AssertionError: 1.9113214015960693 not less than 1.8860402464866637\n"}
+,{"stream_name":"stdout","time":38.663629792,"data":"\n"}
+,{"stream_name":"stdout","time":38.663631911,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":38.663634313,"data":"Ran 6 tests in 11.384s\n"}
+,{"stream_name":"stdout","time":38.66363652,"data":"\n"}
+,{"stream_name":"stdout","time":38.663638644,"data":"FAILED (failures=1)\n"}
+,{"stream_name":"stdout","time":38.663640907,"data":"\n"}
+,{"stream_name":"stderr","time":38.898662478,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":38.899317988,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":38.899331453,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":38.899342613,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":38.899347138,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":38.899352213,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":38.899356038,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":38.899360004,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":38.899363863,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":38.899367136,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":38.899370475,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":38.899374034,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":38.899377576,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":38.899380818,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":38.899384221,"data":"/tmp/ipykernel_23/2169803514.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":38.899389355,"data":"     44 ut = subprocess.run([sys.executable, \"-u\", str(REPO / \"test_ceq_core.py\")], capture_output=True, text=True)\n"}
+,{"stream_name":"stderr","time":38.89939649,"data":"     45 print(ut.stdout + ut.stderr, flush=True)\n"}
+,{"stream_name":"stderr","time":38.899398877,"data":"---\u003e 46 assert ut.returncode == 0 and \"skipped=\" not in (ut.stdout + ut.stderr), \"GPU TestCEQCore failed or skipped!\"\n"}
+,{"stream_name":"stderr","time":38.899401586,"data":"\n"}
+,{"stream_name":"stderr","time":38.899403949,"data":"AssertionError: GPU TestCEQCore failed or skipped!\n"}
+,{"stream_name":"stderr","time":38.899406385,"data":"\n"}
+,{"stream_name":"stderr","time":41.366577357,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":41.366617718,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":41.530435247,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":41.530459391,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":42.41001932,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":42.485192937,"data":"[NbConvertApp] Writing 283989 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":45.328595107,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":45.906674547,"data":"[NbConvertApp] Writing 567520 bytes to __results__.html\n"}
+]

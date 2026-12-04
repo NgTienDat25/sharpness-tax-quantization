@@ -1,0 +1,362 @@
+{
+  "mmlupro_3743": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "C"
+  },
+  "mmlupro_3713": {
+    "gold": "E",
+    "d_hard": "F",
+    "d_mid": "A",
+    "d_easy": "D"
+  },
+  "mmlupro_3565": {
+    "gold": "B",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "C"
+  },
+  "mmlupro_3582": {
+    "gold": "B",
+    "d_hard": "E",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_3756": {
+    "gold": "A",
+    "d_hard": "E",
+    "d_mid": "F",
+    "d_easy": "C"
+  },
+  "mmlupro_3773": {
+    "gold": "B",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_3541": {
+    "gold": "C",
+    "d_hard": "G",
+    "d_mid": "I",
+    "d_easy": "F"
+  },
+  "mmlupro_3633": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_3678": {
+    "gold": "C",
+    "d_hard": "I",
+    "d_mid": "G",
+    "d_easy": "F"
+  },
+  "mmlupro_3724": {
+    "gold": "F",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "D"
+  },
+  "mmlupro_3604": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "D"
+  },
+  "mmlupro_3564": {
+    "gold": "G",
+    "d_hard": "E",
+    "d_mid": "D",
+    "d_easy": "C"
+  },
+  "mmlupro_11581": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_11289": {
+    "gold": "G",
+    "d_hard": "I",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_11299": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_11502": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "D"
+  },
+  "mmlupro_11562": {
+    "gold": "F",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_11469": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C"
+  },
+  "mmlupro_11420": {
+    "gold": "D",
+    "d_hard": "I",
+    "d_mid": "B",
+    "d_easy": "C"
+  },
+  "mmlupro_11321": {
+    "gold": "J",
+    "d_hard": "I",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_11441": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C"
+  },
+  "mmlupro_11526": {
+    "gold": "J",
+    "d_hard": "E",
+    "d_mid": "F",
+    "d_easy": "C"
+  },
+  "mmlupro_11432": {
+    "gold": "G",
+    "d_hard": "A",
+    "d_mid": "B",
+    "d_easy": "C"
+  },
+  "mmlupro_11326": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "E",
+    "d_easy": "C"
+  },
+  "mmlupro_973": {
+    "gold": "H",
+    "d_hard": "I",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_905": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "C"
+  },
+  "mmlupro_890": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "D"
+  },
+  "mmlupro_971": {
+    "gold": "C",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "A"
+  },
+  "mmlupro_1112": {
+    "gold": "I",
+    "d_hard": "H",
+    "d_mid": "F",
+    "d_easy": "C"
+  },
+  "mmlupro_1076": {
+    "gold": "D",
+    "d_hard": "I",
+    "d_mid": "H",
+    "d_easy": "C"
+  },
+  "mmlupro_1081": {
+    "gold": "B",
+    "d_hard": "I",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_974": {
+    "gold": "G",
+    "d_hard": "H",
+    "d_mid": "J",
+    "d_easy": "C"
+  },
+  "mmlupro_894": {
+    "gold": "H",
+    "d_hard": "I",
+    "d_mid": "B",
+    "d_easy": "C"
+  },
+  "mmlupro_1108": {
+    "gold": "G",
+    "d_hard": "F",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_866": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_951": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "C"
+  },
+  "mmlupro_10921": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_10797": {
+    "gold": "D",
+    "d_hard": "J",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_11062": {
+    "gold": "A",
+    "d_hard": "H",
+    "d_mid": "B",
+    "d_easy": "C"
+  },
+  "mmlupro_11041": {
+    "gold": "I",
+    "d_hard": "H",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_10847": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "C"
+  },
+  "mmlupro_10855": {
+    "gold": "A",
+    "d_hard": "E",
+    "d_mid": "H",
+    "d_easy": "C"
+  },
+  "mmlupro_10970": {
+    "gold": "B",
+    "d_hard": "I",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_10844": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_10807": {
+    "gold": "C",
+    "d_hard": "J",
+    "d_mid": "F",
+    "d_easy": "D"
+  },
+  "mmlupro_10827": {
+    "gold": "B",
+    "d_hard": "I",
+    "d_mid": "J",
+    "d_easy": "C"
+  },
+  "mmlupro_10801": {
+    "gold": "E",
+    "d_hard": "H",
+    "d_mid": "C",
+    "d_easy": "F"
+  },
+  "mmlupro_10832": {
+    "gold": "I",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_9217": {
+    "gold": "I",
+    "d_hard": "G",
+    "d_mid": "E",
+    "d_easy": "C"
+  },
+  "mmlupro_9120": {
+    "gold": "D",
+    "d_hard": "A",
+    "d_mid": "H",
+    "d_easy": "C"
+  },
+  "mmlupro_9305": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "D",
+    "d_easy": "C"
+  },
+  "mmlupro_9257": {
+    "gold": "D",
+    "d_hard": "H",
+    "d_mid": "J",
+    "d_easy": "E"
+  },
+  "mmlupro_9245": {
+    "gold": "J",
+    "d_hard": "I",
+    "d_mid": "E",
+    "d_easy": "C"
+  },
+  "mmlupro_9077": {
+    "gold": "J",
+    "d_hard": "H",
+    "d_mid": "D",
+    "d_easy": "C"
+  },
+  "mmlupro_9101": {
+    "gold": "B",
+    "d_hard": "I",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_9264": {
+    "gold": "H",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_9172": {
+    "gold": "J",
+    "d_hard": "I",
+    "d_mid": "G",
+    "d_easy": "C"
+  },
+  "mmlupro_9321": {
+    "gold": "I",
+    "d_hard": "H",
+    "d_mid": "J",
+    "d_easy": "C"
+  },
+  "mmlupro_9316": {
+    "gold": "G",
+    "d_hard": "J",
+    "d_mid": "A",
+    "d_easy": "C"
+  },
+  "mmlupro_9310": {
+    "gold": "A",
+    "d_hard": "J",
+    "d_mid": "E",
+    "d_easy": "C"
+  }
+}

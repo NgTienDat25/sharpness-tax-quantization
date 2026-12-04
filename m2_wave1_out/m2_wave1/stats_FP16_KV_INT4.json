@@ -1,0 +1,11 @@
+{
+  "engine": "torch_quantized_dynamic_cache",
+  "cache_backend": "v5_layers",
+  "kv_quant": "int4",
+  "completed": 152,
+  "planned": 152,
+  "aborted_on_deadline": false,
+  "total_new_tokens": 261640,
+  "tok_per_sec": 55.05,
+  "seconds": 4752.59
+}

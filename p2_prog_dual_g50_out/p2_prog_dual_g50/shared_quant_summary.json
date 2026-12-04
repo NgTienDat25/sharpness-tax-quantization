@@ -1,0 +1,88 @@
+{
+  "shared_stage1_seconds": 1395.03,
+  "total_suite_seconds": 3242.3,
+  "variants": {
+    "Prog_Dual_G50_B10": {
+      "avg_bits": 3.6495,
+      "progressive_gptq": true,
+      "max_locked_fp16_err": 0.0,
+      "dual_gamma": 0.5,
+      "loc_clipping": {
+        "premise_ablation": {
+          "n_items": 48,
+          "n_clipped": 0,
+          "n_prefix_overflow": 0,
+          "clipped_frac": 0.0,
+          "max_raw_len": 397,
+          "max_seqlen": 1024,
+          "eff_tail": 64,
+          "min_tail_keep": 1024
+        },
+        "neutral_prefix": {
+          "n_items": 48,
+          "n_clipped": 0,
+          "n_prefix_overflow": 0,
+          "clipped_frac": 0.0,
+          "max_raw_len": 411,
+          "max_seqlen": 1024,
+          "eff_tail": 32,
+          "min_tail_keep": 1024
+        },
+        "n_clipped": 0,
+        "max_raw_len": 411,
+        "max_seqlen": 1024
+      },
+      "c4": {
+        "ppl": 20.4967,
+        "kl_nats": 0.208621,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0814,
+        "kl_nats": 0.056915,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 223,
+        "mlp.gate_proj": 22,
+        "mlp.up_proj": 26,
+        "self_attn.k_proj": 36,
+        "self_attn.o_proj": 74,
+        "self_attn.q_proj": 28,
+        "self_attn.v_proj": 145
+      },
+      "selected_count": 554,
+      "sum_l_ctx": 717.250456968369,
+      "sum_l_ctx_premise": 1324.426946384752,
+      "sum_l_ctx_prefix": 110.073967551987,
+      "sum_l_b": 30149.188168,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "progressive_gptq": true,
+        "dual_gamma": 0.5,
+        "dual_prefix_tail_len": 32,
+        "loc_max_seqlen": 1024,
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      }
+    }
+  }
+}

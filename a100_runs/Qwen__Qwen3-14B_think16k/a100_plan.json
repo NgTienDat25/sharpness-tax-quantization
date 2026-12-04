@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen3-14B",
+  "revision": "main",
+  "tp": 1,
+  "enable_thinking": true,
+  "axis_a_n": 150,
+  "axis_b_n": 60,
+  "axis_b_max_tokens": 16384,
+  "kv_cache_dtype": "auto",
+  "bos_parity_guard": true,
+  "variants": [
+    "FP16",
+    "FP16_AA",
+    "GPTQ4_g128",
+    "RTN4_g128",
+    "GPTQ3_g128",
+    "RadFlip3_alpha_star",
+    "Wiki_GPTQ3_WikiLoss5",
+    "ThinkCal_Mix_3b",
+    "ThinkCal_Mix_HDiff5"
+  ],
+  "hdiff_frac": 0.05,
+  "anti_leakage_verified": true,
+  "out_root": "D:\\ACL2027_AI_HANDOFF\\research\\compression_monoculture\\a100_runs\\Qwen__Qwen3-14B_think16k"
+}

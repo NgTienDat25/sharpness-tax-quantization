@@ -1,0 +1,73 @@
+{
+  "protocol": "V4.2-LOCKED-PILOT",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "variant": "FP16",
+  "base_seed": 20261125,
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "code_hash": "445c70b66d06baf91c9e8114efb55dd233f0f2d0ecac2d90049b95bfce1b9a15",
+  "install_info": {
+    "seconds": 27.18,
+    "used_uv": true
+  },
+  "download_sec": 42.7,
+  "quant_sec": 0.0,
+  "combined_2xT4_tps": 250.3,
+  "worker_stats": [
+    {
+      "gpu": "0",
+      "load_sec": 99.01,
+      "gen_sec": 12061.06,
+      "completed": 1260,
+      "planned": 1260,
+      "aborted": false,
+      "total_new_tokens": 1510508,
+      "tok_per_sec": 125.24,
+      "garble": 12,
+      "batch_metrics": {
+        "axisA": {
+          "gens": 300,
+          "tokens": 138635,
+          "seconds": 940.43,
+          "tok_per_sec": 147.42
+        },
+        "axisB": {
+          "gens": 960,
+          "tokens": 1371873,
+          "seconds": 11120.63,
+          "tok_per_sec": 123.36
+        }
+      }
+    },
+    {
+      "gpu": "1",
+      "load_sec": 98.98,
+      "gen_sec": 12070.87,
+      "completed": 1260,
+      "planned": 1260,
+      "aborted": false,
+      "total_new_tokens": 1509532,
+      "tok_per_sec": 125.06,
+      "garble": 7,
+      "batch_metrics": {
+        "axisA": {
+          "gens": 300,
+          "tokens": 157071,
+          "seconds": 1148.15,
+          "tok_per_sec": 136.8
+        },
+        "axisB": {
+          "gens": 960,
+          "tokens": 1352461,
+          "seconds": 10922.72,
+          "tok_per_sec": 123.82
+        }
+      }
+    }
+  ],
+  "generations_planned": 2520,
+  "generations_completed": 2520,
+  "generations_hash": "a2c744652a9da1804b2d275e4589ec8924defebb0aa7969b1b0b557e787e898b",
+  "ckpt_deleted": true,
+  "total_seconds": 12291.03
+}

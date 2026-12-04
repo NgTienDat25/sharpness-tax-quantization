@@ -1,0 +1,22 @@
+{
+  "method": "FP16",
+  "model_id": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+  "avg_bits": 16.0,
+  "bos_parity": true,
+  "bos_applied": true,
+  "bos_token_id": 128000,
+  "c4": {
+    "ppl": 9.8404,
+    "kl_nats": 0.0,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "think_kl_canary": {
+    "ppl": 4.5174,
+    "kl_nats": 0.0,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "kl_audit_seconds": 101.77
+}

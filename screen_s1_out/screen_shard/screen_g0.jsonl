@@ -1,0 +1,288 @@
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "0", "parsed": "121", "correct": false, "new_tokens": 2307, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "0", "parsed": "0", "correct": true, "new_tokens": 2400, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "0", "parsed": "0", "correct": true, "new_tokens": 2553, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "0", "parsed": "0", "correct": true, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "0", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "0", "parsed": "0", "correct": true, "new_tokens": 1656, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "0", "parsed": "40", "correct": false, "new_tokens": 2175, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "0", "parsed": "49", "correct": false, "new_tokens": 1510, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "0", "parsed": "9", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "0", "parsed": "-1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "0", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "0", "parsed": null, "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "0", "parsed": "-1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "0", "parsed": "42", "correct": false, "new_tokens": 1501, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "0", "parsed": "0", "correct": true, "new_tokens": 2197, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1964", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "0", "parsed": "7", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "135036", "parsed": "135276", "correct": false, "new_tokens": 1073, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 752, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 776, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 421, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 640, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "135036", "parsed": "134916", "correct": false, "new_tokens": 481, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "135036", "parsed": "134976", "correct": false, "new_tokens": 458, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 842, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "135036", "parsed": "134916", "correct": false, "new_tokens": 738, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 522, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 785, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 688, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 869, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 1123, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 750, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_763", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "135036", "parsed": "135036", "correct": true, "new_tokens": 395, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "7/197", "parsed": "6", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "7/197", "parsed": "Step5.2:Amongthese44numberscounthowmanyare**even**andhave**atleastone0intheirdigits**", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "7/197", "parsed": "43", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "7/197", "parsed": "6", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "7/197", "parsed": "4-digitnumbers(from1000to1198)", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "7/197", "parsed": "36", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "7/197", "parsed": "864", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "7/197", "parsed": "7", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "7/197", "parsed": "606", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "7/197", "parsed": "0", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "7/197", "parsed": "0", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "7/197", "parsed": "11.333", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "7/197", "parsed": "11", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "7/197", "parsed": "8/229", "correct": false, "new_tokens": 2482, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "7/197", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_975", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "7/197", "parsed": "4", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "9\\cdot 10^{n-2}", "parsed": "a=9\\b=10\\k=2", "correct": false, "new_tokens": 1002, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 2032, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 1307, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 706, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 1659, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 2106, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 1784, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "9\\cdot 10^{n-2}", "parsed": "10", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 1477, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "9\\cdot 10^{n-2}", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 609, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "9\\cdot 10^{n-2}", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 1309, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "9\\cdot 10^{n-2}", "parsed": "\\frac{9}{10}\\cdot10^{n-1}", "correct": false, "new_tokens": 1871, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 954, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1217", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "9\\cdot 10^{n-2}", "parsed": "9\\cdot10^{n-2}", "correct": true, "new_tokens": 568, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 692, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 501, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 597, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 604, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 590, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 643, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 542, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "\\sqrt{p/\\pi}", "parsed": "\\sqrt{\\frac{p}{\\pi}}", "correct": false, "new_tokens": 682, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "\\sqrt{p/\\pi}", "parsed": "\\sqrt{\\frac{p}{\\pi}}", "correct": false, "new_tokens": 550, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 511, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "\\sqrt{p/\\pi}", "parsed": "\\sqrt{\\frac{p}{\\pi}}", "correct": false, "new_tokens": 747, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 504, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 484, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "\\sqrt{p/\\pi}", "parsed": "\\sqrt{\\frac{p}{\\pi}}", "correct": false, "new_tokens": 605, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "\\sqrt{p/\\pi}", "parsed": "\\frac{\\sqrt{p}}{\\sqrt{\\pi}}", "correct": false, "new_tokens": 556, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2675", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "\\sqrt{p/\\pi}", "parsed": "\\sqrt{\\frac{p}{\\pi}}", "correct": false, "new_tokens": 565, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "72.8", "parsed": "60", "correct": false, "new_tokens": 836, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "72.8", "parsed": "72.8\\%", "correct": false, "new_tokens": 974, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "72.8", "parsed": "60\\%", "correct": false, "new_tokens": 759, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "72.8", "parsed": "300\\%", "correct": false, "new_tokens": 1078, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "72.8", "parsed": "60", "correct": false, "new_tokens": 1097, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "72.8", "parsed": "60\\%", "correct": false, "new_tokens": 922, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "72.8", "parsed": "60\\%", "correct": false, "new_tokens": 680, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "72.8", "parsed": "60", "correct": false, "new_tokens": 679, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "72.8", "parsed": "60", "correct": false, "new_tokens": 695, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "72.8", "parsed": "72.8", "correct": true, "new_tokens": 854, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "72.8", "parsed": "60", "correct": false, "new_tokens": 667, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "72.8", "parsed": "60", "correct": false, "new_tokens": 1374, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "72.8", "parsed": "60", "correct": false, "new_tokens": 879, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "72.8", "parsed": "60\\%", "correct": false, "new_tokens": 724, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "72.8", "parsed": "60", "correct": false, "new_tokens": 659, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_13", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "72.8", "parsed": "60\\%", "correct": false, "new_tokens": 1225, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 845, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 704, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 1441, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 637, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "240", "parsed": "176", "correct": false, "new_tokens": 2462, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 618, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 702, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 685, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 778, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 790, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 663, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 1150, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "240", "parsed": "0", "correct": false, "new_tokens": 2099, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "240", "parsed": "240", "correct": true, "new_tokens": 786, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "240", "parsed": "3", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_250", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "240", "parsed": "16", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "\\frac{6271}{8192}", "parsed": "Case1:d=1q=0", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "\\frac{6271}{8192}", "parsed": "14899/16384", "correct": false, "new_tokens": 2291, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "\\frac{6271}{8192}", "parsed": "16343/16384", "correct": false, "new_tokens": 1910, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "\\frac{6271}{8192}", "parsed": "21/64", "correct": false, "new_tokens": 1620, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "\\frac{6271}{8192}", "parsed": "Case3:D=1Q=0", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "\\frac{6271}{8192}", "parsed": "101/16384", "correct": false, "new_tokens": 1535, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "\\frac{6271}{8192}", "parsed": "0.839", "correct": false, "new_tokens": 883, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "\\frac{6271}{8192}", "parsed": "Step3:Process1dime(10¢)", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "\\frac{6271}{8192}", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "\\frac{6271}{8192}", "parsed": "Subcase:d=0", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "\\frac{6271}{8192}", "parsed": "6271/8192", "correct": true, "new_tokens": 2505, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "\\frac{6271}{8192}", "parsed": "0.00616", "correct": false, "new_tokens": 1730, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "\\frac{6271}{8192}", "parsed": "19/1024", "correct": false, "new_tokens": 1810, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "\\frac{6271}{8192}", "parsed": "0.6162109375", "correct": false, "new_tokens": 1301, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "\\frac{6271}{8192}", "parsed": "16353/16384", "correct": false, "new_tokens": 2039, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_1711", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "\\frac{6271}{8192}", "parsed": "913/1024", "correct": false, "new_tokens": 1045, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 742, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 472, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 474, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 582, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 510, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 484, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 2208, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 1053, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 541, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 439, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 504, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 472, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 588, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "216", "parsed": "6", "correct": false, "new_tokens": 1667, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 567, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_765", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "216", "parsed": "216", "correct": true, "new_tokens": 2029, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "[0, 90^\\circ]", "parsed": "90.00^\\circ", "correct": false, "new_tokens": 1366, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "[0, 90^\\circ]", "parsed": "90", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "[0, 90^\\circ]", "parsed": "60.00^\\circ", "correct": false, "new_tokens": 1227, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "[0, 90^\\circ]", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "[0, 90^\\circ]", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "[0, 90^\\circ]", "parsed": "30.00^\\circ", "correct": false, "new_tokens": 2075, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "[0, 90^\\circ]", "parsed": "3", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "[0, 90^\\circ]", "parsed": "3", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "[0, 90^\\circ]", "parsed": "120.00^\\circ", "correct": false, "new_tokens": 1554, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "[0, 90^\\circ]", "parsed": "54.74", "correct": false, "new_tokens": 1898, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "[0, 90^\\circ]", "parsed": "3", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "[0, 90^\\circ]", "parsed": "60.00^\\circ", "correct": false, "new_tokens": 1875, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "[0, 90^\\circ]", "parsed": "45.00^\\circ", "correct": false, "new_tokens": 2185, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "[0, 90^\\circ]", "parsed": "35.26", "correct": false, "new_tokens": 1908, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "[0, 90^\\circ]", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_736", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "[0, 90^\\circ]", "parsed": "90", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 779, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "-1", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 1104, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 1117, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "-1", "parsed": "\\frac{-3\\pmi\\sqrt{7}}{8}", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 1116, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 1597, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 883, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "-1", "parsed": "0", "correct": false, "new_tokens": 984, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 1405, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 1825, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 2095, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "-1", "parsed": "1", "correct": false, "new_tokens": 1173, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 2407, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 1188, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_267", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "-1", "parsed": "-1", "correct": true, "new_tokens": 1489, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "\\frac{5964}{19683}", "parsed": "224/729", "correct": false, "new_tokens": 695, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "\\frac{5964}{19683}", "parsed": "224/729", "correct": false, "new_tokens": 858, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "\\frac{5964}{19683}", "parsed": "56/6561", "correct": false, "new_tokens": 998, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "\\frac{5964}{19683}", "parsed": "6047/19683", "correct": false, "new_tokens": 1231, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "\\frac{5964}{19683}", "parsed": "5916/19683", "correct": false, "new_tokens": 1157, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "\\frac{5964}{19683}", "parsed": "224/729", "correct": false, "new_tokens": 1063, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "\\frac{5964}{19683}", "parsed": "224/729", "correct": false, "new_tokens": 784, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "\\frac{5964}{19683}", "parsed": "1972/6561", "correct": false, "new_tokens": 1020, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "\\frac{5964}{19683}", "parsed": "6964/19683", "correct": false, "new_tokens": 909, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "\\frac{5964}{19683}", "parsed": "1972/6561", "correct": false, "new_tokens": 881, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "\\frac{5964}{19683}", "parsed": "1972/6561", "correct": false, "new_tokens": 1553, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "\\frac{5964}{19683}", "parsed": "6964/19683", "correct": false, "new_tokens": 1108, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "\\frac{5964}{19683}", "parsed": "6364/19683", "correct": false, "new_tokens": 991, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "\\frac{5964}{19683}", "parsed": "0.303", "correct": false, "new_tokens": 1129, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "\\frac{5964}{19683}", "parsed": "1972/6561", "correct": false, "new_tokens": 823, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2007", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "\\frac{5964}{19683}", "parsed": "224/729", "correct": false, "new_tokens": 1099, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "13", "parsed": "14", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "13", "parsed": "14", "correct": false, "new_tokens": 2354, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "13", "parsed": "15", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "13", "parsed": "14", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "13", "parsed": "11", "correct": false, "new_tokens": 2319, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "13", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "13", "parsed": "15", "correct": false, "new_tokens": 2441, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "13", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "13", "parsed": "1", "correct": false, "new_tokens": 1181, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "13", "parsed": "10", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "13", "parsed": "5", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "13", "parsed": "1", "correct": false, "new_tokens": 2412, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "13", "parsed": "8", "correct": false, "new_tokens": 1053, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "13", "parsed": "14", "correct": false, "new_tokens": 1799, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "13", "parsed": "8", "correct": false, "new_tokens": 1160, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_981", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "13", "parsed": "Case7:x=9", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "190", "parsed": "Case3:d=67", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "190", "parsed": "67", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "190", "parsed": "197", "correct": false, "new_tokens": 1426, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "190", "parsed": "201", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "190", "parsed": "197", "correct": false, "new_tokens": 1801, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "190", "parsed": "195", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "190", "parsed": "3", "correct": false, "new_tokens": 2020, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "190", "parsed": "67", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "190", "parsed": "167", "correct": false, "new_tokens": 1305, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "190", "parsed": "3", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "190", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "190", "parsed": "200", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "190", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "190", "parsed": "195", "correct": false, "new_tokens": 2489, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "190", "parsed": "5", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2660", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "190", "parsed": "197", "correct": false, "new_tokens": 1629, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 896, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "2", "parsed": "2", "correct": true, "new_tokens": 1222, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "2", "parsed": "2", "correct": true, "new_tokens": 1244, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "2", "parsed": "10", "correct": false, "new_tokens": 1288, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 975, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 1303, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 1190, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "2", "parsed": "10", "correct": false, "new_tokens": 1014, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "2", "parsed": "2", "correct": true, "new_tokens": 1220, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 1120, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 1230, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 913, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 977, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "2", "parsed": "2", "correct": true, "new_tokens": 1369, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 1245, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_528", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "2", "parsed": "14", "correct": false, "new_tokens": 1046, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "1", "parsed": "1", "correct": true, "new_tokens": 1212, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "1", "parsed": "128", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "1", "parsed": "3", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "1", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "1", "parsed": "1", "correct": true, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "1", "parsed": "Case7:s=-4", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "1", "parsed": "4", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "1", "parsed": "1", "correct": true, "new_tokens": 916, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "1", "parsed": "1", "correct": true, "new_tokens": 2357, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "1", "parsed": "a=0", "correct": false, "new_tokens": 2274, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "1", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "1", "parsed": "a=0", "correct": false, "new_tokens": 944, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "1", "parsed": "1", "correct": true, "new_tokens": 1049, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "1", "parsed": "1", "correct": true, "new_tokens": 1041, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "1", "parsed": "2", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_569", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "1", "parsed": "4", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "250", "parsed": "288", "correct": false, "new_tokens": 2404, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "250", "parsed": "288", "correct": false, "new_tokens": 2158, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "250", "parsed": "288", "correct": false, "new_tokens": 1859, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "250", "parsed": "10", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "250", "parsed": "288", "correct": false, "new_tokens": 2159, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "250", "parsed": "5", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "250", "parsed": "6", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "250", "parsed": "288", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "250", "parsed": "288", "correct": false, "new_tokens": 2349, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "250", "parsed": "12", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "250", "parsed": "288", "correct": false, "new_tokens": 2491, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "250", "parsed": "15", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "250", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "250", "parsed": "4", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "250", "parsed": "35", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_2665", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "250", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 0, "gold": "0", "parsed": "6020", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 1, "gold": "0", "parsed": "0", "correct": true, "new_tokens": 2422, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 2, "gold": "0", "parsed": "-15", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 3, "gold": "0", "parsed": "117", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 4, "gold": "0", "parsed": "-27", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 5, "gold": "0", "parsed": "6018", "correct": false, "new_tokens": 1831, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 6, "gold": "0", "parsed": "4", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 7, "gold": "0", "parsed": "2^{2007}-6020", "correct": false, "new_tokens": 2354, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 8, "gold": "0", "parsed": "1", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 9, "gold": "0", "parsed": "-99", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 10, "gold": "0", "parsed": "6", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 11, "gold": "0", "parsed": "9", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 12, "gold": "0", "parsed": "-27", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 13, "gold": "0", "parsed": "3\\cdot2^{2007}-6024", "correct": false, "new_tokens": 1349, "hit_cap": false, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 14, "gold": "0", "parsed": "3", "correct": false, "new_tokens": 2560, "hit_cap": true, "garble": false}
+{"axis": "B", "item_id": "mphard_976", "source": "MATH-Perturb-Hard", "sample": 15, "gold": "0", "parsed": "2^{2007}-6020", "correct": false, "new_tokens": 2140, "hit_cap": false, "garble": false}

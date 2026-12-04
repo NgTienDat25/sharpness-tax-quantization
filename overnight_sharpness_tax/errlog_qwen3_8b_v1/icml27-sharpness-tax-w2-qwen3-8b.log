@@ -1,0 +1,423 @@
+[{"stream_name":"stderr","time":6.286489396,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.28654314,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.286549389,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.286553018,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":6.822304486,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.82233231,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.822337106,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.822340809,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":7.9379362,"data":"[unpack] 14 files unpacked to /tmp/wave2_repo\n"}
+,{"stream_name":"stdout","time":7.978388733,"data":"[GPU] 0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":7.978430673,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":82.084001226,"data":"[import_check] OK 2.11.0+cu130 5.20.2 0.26.0 2.0\n"}
+,{"stream_name":"stdout","time":82.084029873,"data":"\n"}
+,{"stream_name":"stdout","time":82.084897053,"data":"[install_vllm] OK in 74.1s\n"}
+,{"stream_name":"stdout","time":86.10684872,"data":"test_cauchy_schwarz_ceq_strictly_beats_hadamard_on_anisotropic_fisher (__main__.TestCEQCorePureMath.test_cauchy_schwarz_ceq_strictly_beats_hadamard_on_anisotropic_fisher)\n"}
+,{"stream_name":"stdout","time":86.106885919,"data":"Prove numerically that g_j* = (F_j / M_j)^0.25 strictly beats standard Hadamard (g_j=1). ... ok\n"}
+,{"stream_name":"stdout","time":86.106891943,"data":"test_e2m1_codebook_and_midpoints (__main__.TestCEQCorePureMath.test_e2m1_codebook_and_midpoints) ... ok\n"}
+,{"stream_name":"stdout","time":86.10689644,"data":"test_symmetric_js_fisher_maximizes_at_conflict_boundary (__main__.TestCEQCorePureMath.test_symmetric_js_fisher_maximizes_at_conflict_boundary)\n"}
+,{"stream_name":"stdout","time":86.106901128,"data":"Verify midpoint q_bar = 0.5*(P^c + P^a) stays ~0.25 variance at conflict boundary where single-branch KL vanishes 500x! ... ok\n"}
+,{"stream_name":"stdout","time":86.106905602,"data":"test_theorem1_hadamard_smudging_and_ceq_dominates_both (__main__.TestCEQCorePureMath.test_theorem1_hadamard_smudging_and_ceq_dominates_both)\n"}
+,{"stream_name":"stdout","time":86.106910008,"data":"Theorem 1: when Cov(M, F) \u003c 0, Hadamard is strictly worse than unrotated, while CEQ strictly beats BOTH! ... ok\n"}
+,{"stream_name":"stdout","time":86.106914737,"data":"test_ceq_gptq_phi_metric_prevents_cholesky_cancellation (__main__.TestCEQCoreTorch.test_ceq_gptq_phi_metric_prevents_cholesky_cancellation)\n"}
+,{"stream_name":"stdout","time":86.106919093,"data":"Verify Phi*H_tilde*Phi fixes G^-1(G H^-1 G)G^-1 = H^-1 cancellation and beats QuaRot-GPTQ on MXFP4! ... ok\n"}
+,{"stream_name":"stdout","time":86.106923333,"data":"test_gqa_lossless_scale_absorption (__main__.TestCEQCoreTorch.test_gqa_lossless_scale_absorption) ... ok\n"}
+,{"stream_name":"stdout","time":86.106927684,"data":"test_mxfp4_idempotency_and_gptq_beats_rtn (__main__.TestCEQCoreTorch.test_mxfp4_idempotency_and_gptq_beats_rtn) ... ok\n"}
+,{"stream_name":"stdout","time":86.106932012,"data":"test_streaming_grad_hooks_and_ref_hiddens_kl_exact_parity (__main__.TestCEQCoreTorch.test_streaming_grad_hooks_and_ref_hiddens_kl_exact_parity) ... ok\n"}
+,{"stream_name":"stdout","time":86.106969882,"data":"test_theorem1_stage_audit_torch (__main__.TestCEQCoreTorch.test_theorem1_stage_audit_torch) ... ok\n"}
+,{"stream_name":"stdout","time":86.106975102,"data":"\n"}
+,{"stream_name":"stdout","time":86.106978418,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":86.10698249,"data":"Ran 9 tests in 3.289s\n"}
+,{"stream_name":"stdout","time":86.106986228,"data":"\n"}
+,{"stream_name":"stdout","time":86.106989345,"data":"OK\n"}
+,{"stream_name":"stdout","time":86.106992647,"data":"\n"}
+,{"stream_name":"stdout","time":166.890449469,"data":"[snapshot] /tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218\n"}
+,{"stream_name":"stdout","time":167.066809259,"data":"[disk /tmp] total=8758.4GB free=2679.6GB\n"}
+,{"stream_name":"stdout","time":167.087485037,"data":"[disk /tmp] total=8758.4GB free=2679.6GB\n"}
+,{"stream_name":"stdout","time":184.775526752,"data":"INFO 12-04 05:58:10 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 4096, 'tensor_parallel_size': 2, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'max_num_seqs': 16, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218'}\n"}
+,{"stream_name":"stdout","time":184.977060325,"data":"INFO 12-04 05:58:10 [api_utils.py:273] non-default args: {'dtype': 'float16', 'max_model_len': 4096, 'tensor_parallel_size': 2, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'max_num_seqs': 16, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218'}\n"}
+,{"stream_name":"stdout","time":198.819625741,"data":"INFO 12-04 05:58:24 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":198.819670506,"data":"WARNING 12-04 05:58:24 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":198.819978655,"data":"INFO 12-04 05:58:24 [model.py:1788] Using max model len 4096\n"}
+,{"stream_name":"stdout","time":198.826546466,"data":"INFO 12-04 05:58:24 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":198.847416742,"data":"INFO 12-04 05:58:24 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":198.847434523,"data":"WARNING 12-04 05:58:24 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":198.8475604,"data":"WARNING 12-04 05:58:24 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":198.848007979,"data":"INFO 12-04 05:58:24 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":198.848264648,"data":"INFO 12-04 05:58:24 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":198.969069819,"data":"INFO 12-04 05:58:25 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":199.027625334,"data":"INFO 12-04 05:58:24 [model.py:623] Resolved architecture: Qwen3ForCausalLM\n"}
+,{"stream_name":"stdout","time":199.027650098,"data":"WARNING 12-04 05:58:24 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":199.027653953,"data":"INFO 12-04 05:58:24 [model.py:1788] Using max model len 4096\n"}
+,{"stream_name":"stdout","time":199.027664542,"data":"INFO 12-04 05:58:24 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":199.02766721,"data":"INFO 12-04 05:58:24 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":199.027669734,"data":"WARNING 12-04 05:58:24 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":199.027672191,"data":"WARNING 12-04 05:58:24 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":199.027674749,"data":"INFO 12-04 05:58:24 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":199.02767724,"data":"INFO 12-04 05:58:24 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":199.027679553,"data":"INFO 12-04 05:58:25 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":215.577306999,"data":"(EngineCore pid=288) INFO 12-04 05:58:41 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218', speculative_config=None, tokenizer='/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":215.577376174,"data":"(EngineCore pid=288) WARNING 12-04 05:58:41 [multiproc_executor.py:1070] Reducing Torch parallelism from 2 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.\n"}
+,{"stream_name":"stdout","time":215.579012714,"data":"(EngineCore pid=288) INFO 12-04 05:58:41 [multiproc_executor.py:140] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=172.19.2.2 (local), world_size=2, local_world_size=2\n"}
+,{"stream_name":"stdout","time":215.780109506,"data":"(EngineCore pid=288) INFO 12-04 05:58:41 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218', speculative_config=None, tokenizer='/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":215.78019523,"data":"(EngineCore pid=288) WARNING 12-04 05:58:41 [multiproc_executor.py:1070] Reducing Torch parallelism from 2 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.\n"}
+,{"stream_name":"stdout","time":215.780200733,"data":"(EngineCore pid=288) INFO 12-04 05:58:41 [multiproc_executor.py:140] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=172.19.2.2 (local), world_size=2, local_world_size=2\n"}
+,{"stream_name":"stdout","time":233.492679555,"data":"(Worker pid=311) INFO 12-04 05:58:59 [parallel_state.py:1615] world_size=2 rank=0 local_rank=0 distributed_init_method=tcp://127.0.0.1:49211 backend=nccl\n"}
+,{"stream_name":"stdout","time":233.692616251,"data":"(Worker pid=312) INFO 12-04 05:58:59 [parallel_state.py:1615] world_size=2 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:49211 backend=nccl\n"}
+,{"stream_name":"stdout","time":233.704368853,"data":"(Worker pid=311) INFO 12-04 05:58:59 [parallel_state.py:1615] world_size=2 rank=0 local_rank=0 distributed_init_method=tcp://127.0.0.1:49211 backend=nccl\n"}
+,{"stream_name":"stdout","time":233.704408922,"data":"(Worker pid=312) INFO 12-04 05:58:59 [parallel_state.py:1615] world_size=2 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:49211 backend=nccl\n"}
+,{"stream_name":"stdout","time":241.879120879,"data":"(Worker pid=311) INFO 12-04 05:59:08 [pynccl.py:113] vLLM is using nccl==2.32.3\n"}
+,{"stream_name":"stdout","time":242.081953151,"data":"(Worker pid=311) INFO 12-04 05:59:08 [pynccl.py:113] vLLM is using nccl==2.32.3\n"}
+,{"stream_name":"stdout","time":242.674921531,"data":"(Worker pid=311) WARNING 12-04 05:59:08 [symm_mem.py:66] SymmMemCommunicator: Device capability 7.5 not supported, communicator is not available.\n"}
+,{"stream_name":"stdout","time":242.675508406,"data":"(Worker pid=312) WARNING 12-04 05:59:08 [symm_mem.py:66] SymmMemCommunicator: Device capability 7.5 not supported, communicator is not available.\n"}
+,{"stream_name":"stdout","time":242.712988843,"data":"(Worker pid=311) INFO 12-04 05:59:08 [cuda_communicator.py:264] Using ['CUSTOM', 'PYNCCL'] all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['NCCL_SYMM_MEM', 'QUICK_REDUCE', 'FLASHINFER', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].\n"}
+,{"stream_name":"stdout","time":242.72571514,"data":"(Worker pid=311) INFO 12-04 05:59:08 [parallel_state.py:1946] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":242.725734,"data":"(Worker pid=311) INFO 12-04 05:59:08 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":242.878342792,"data":"(Worker pid=311) WARNING 12-04 05:59:08 [symm_mem.py:66] SymmMemCommunicator: Device capability 7.5 not supported, communicator is not available.\n"}
+,{"stream_name":"stdout","time":242.878416509,"data":"(Worker pid=312) WARNING 12-04 05:59:08 [symm_mem.py:66] SymmMemCommunicator: Device capability 7.5 not supported, communicator is not available.\n"}
+,{"stream_name":"stdout","time":242.878439382,"data":"(Worker pid=311) INFO 12-04 05:59:08 [cuda_communicator.py:264] Using ['CUSTOM', 'PYNCCL'] all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['NCCL_SYMM_MEM', 'QUICK_REDUCE', 'FLASHINFER', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].\n"}
+,{"stream_name":"stdout","time":242.878446074,"data":"(Worker pid=311) INFO 12-04 05:59:08 [parallel_state.py:1946] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":242.878450989,"data":"(Worker pid=311) INFO 12-04 05:59:08 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":244.089502371,"data":"(Worker_TP1 pid=312) INFO 12-04 05:59:10 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":244.115021533,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:10 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":244.293997786,"data":"(Worker_TP1 pid=312) INFO 12-04 05:59:10 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":244.294070832,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:10 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":244.458516905,"data":"(Worker_TP0 pid=311) ERROR 12-04 05:59:10 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":244.460544691,"data":"(Worker_TP1 pid=312) ERROR 12-04 05:59:10 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":244.665363635,"data":"(Worker_TP0 pid=311) ERROR 12-04 05:59:10 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":244.665386329,"data":"(Worker_TP1 pid=312) ERROR 12-04 05:59:10 [fa_utils.py:253] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability \u003e= 8\n"}
+,{"stream_name":"stdout","time":244.68183073,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:10 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":244.885081193,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:10 [cuda.py:482] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":244.921648671,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:11 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 15.26 GiB. Available RAM: 25.75 GiB.\n"}
+,{"stream_name":"stdout","time":244.921833958,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:11 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":244.922923198,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:   0% Completed | 0/5 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":245.124436673,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:11 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 15.26 GiB. Available RAM: 25.75 GiB.\n"}
+,{"stream_name":"stdout","time":245.124466119,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:11 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":245.125514953,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:   0% Completed | 0/5 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":245.125534045,"data":"\n"}
+,{"stream_name":"stderr","time":245.125538332,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:   0% Completed | 0/5 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":252.337186205,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  20% Completed | 1/5 [00:07\u003c00:29,  7.41s/it]\n"}
+,{"stream_name":"stderr","time":252.540129442,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  20% Completed | 1/5 [00:07\u003c00:29,  7.41s/it]\n"}
+,{"stream_name":"stderr","time":252.540164729,"data":"\n"}
+,{"stream_name":"stderr","time":252.540169974,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  20% Completed | 1/5 [00:07\u003c00:29,  7.41s/it]\n"}
+,{"stream_name":"stderr","time":261.689162087,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  40% Completed | 2/5 [00:16\u003c00:25,  8.55s/it]\n"}
+,{"stream_name":"stderr","time":261.89266481,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  40% Completed | 2/5 [00:16\u003c00:25,  8.55s/it]\n"}
+,{"stream_name":"stderr","time":261.892689583,"data":"\n"}
+,{"stream_name":"stderr","time":261.8926938,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  40% Completed | 2/5 [00:16\u003c00:25,  8.55s/it]\n"}
+,{"stream_name":"stderr","time":274.255167445,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  60% Completed | 3/5 [00:29\u003c00:20, 10.39s/it]\n"}
+,{"stream_name":"stderr","time":274.461285363,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  60% Completed | 3/5 [00:29\u003c00:20, 10.39s/it]\n"}
+,{"stream_name":"stderr","time":274.461328604,"data":"\n"}
+,{"stream_name":"stderr","time":274.461334242,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  60% Completed | 3/5 [00:29\u003c00:20, 10.39s/it]\n"}
+,{"stream_name":"stderr","time":286.772001421,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  80% Completed | 4/5 [00:41\u003c00:11, 11.23s/it]\n"}
+,{"stream_name":"stderr","time":286.974715711,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  80% Completed | 4/5 [00:41\u003c00:11, 11.23s/it]\n"}
+,{"stream_name":"stderr","time":286.974747941,"data":"\n"}
+,{"stream_name":"stderr","time":286.974753295,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards:  80% Completed | 4/5 [00:41\u003c00:11, 11.23s/it]\n"}
+,{"stream_name":"stderr","time":291.878514023,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards: 100% Completed | 5/5 [00:46\u003c00:00,  9.02s/it]\n"}
+,{"stream_name":"stderr","time":291.878603126,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards: 100% Completed | 5/5 [00:46\u003c00:00,  9.39s/it]\n"}
+,{"stream_name":"stderr","time":291.878707321,"data":"(Worker_TP0 pid=311) \n"}
+,{"stream_name":"stdout","time":291.884171175,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:58 [default_loader.py:430] Loading weights took 46.96 seconds\n"}
+,{"stream_name":"stderr","time":292.081123556,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards: 100% Completed | 5/5 [00:46\u003c00:00,  9.02s/it]\n"}
+,{"stream_name":"stderr","time":292.081158863,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards: 100% Completed | 5/5 [00:46\u003c00:00,  9.39s/it]\n"}
+,{"stream_name":"stderr","time":292.081163983,"data":"(Worker_TP0 pid=311) \n"}
+,{"stream_name":"stderr","time":292.081167998,"data":"\n"}
+,{"stream_name":"stderr","time":292.081191806,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards: 100% Completed | 5/5 [00:46\u003c00:00,  9.02s/it]\n"}
+,{"stream_name":"stderr","time":292.081195226,"data":"(Worker_TP0 pid=311) \rLoading safetensors checkpoint shards: 100% Completed | 5/5 [00:46\u003c00:00,  9.39s/it]\n"}
+,{"stream_name":"stderr","time":292.08119842,"data":"(Worker_TP0 pid=311) \n"}
+,{"stream_name":"stdout","time":292.086251503,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:58 [default_loader.py:430] Loading weights took 46.96 seconds\n"}
+,{"stream_name":"stdout","time":292.907746068,"data":"(Worker_TP1 pid=312) INFO 12-04 05:59:59 [model_runner.py:305] Model loading took 7.64 GiB and 49.437338 seconds\n"}
+,{"stream_name":"stdout","time":292.953047542,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:59 [model_runner.py:305] Model loading took 7.64 GiB and 49.456221 seconds\n"}
+,{"stream_name":"stdout","time":292.958867607,"data":"(Worker_TP0 pid=311) WARNING 12-04 05:59:59 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":293.110641239,"data":"(Worker_TP1 pid=312) INFO 12-04 05:59:59 [model_runner.py:305] Model loading took 7.64 GiB and 49.437338 seconds\n"}
+,{"stream_name":"stdout","time":293.110675796,"data":"(Worker_TP0 pid=311) INFO 12-04 05:59:59 [model_runner.py:305] Model loading took 7.64 GiB and 49.456221 seconds\n"}
+,{"stream_name":"stdout","time":293.110679965,"data":"(Worker_TP0 pid=311) WARNING 12-04 05:59:59 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":304.252103287,"data":"(Worker_TP0 pid=311) INFO 12-04 06:00:10 [gpu_worker.py:560] Available KV cache memory: 4.56 GiB\n"}
+,{"stream_name":"stdout","time":304.254128061,"data":"(EngineCore pid=288) INFO 12-04 06:00:10 [kv_cache_utils.py:2177] GPU KV cache size: 66,432 tokens\n"}
+,{"stream_name":"stdout","time":304.254159521,"data":"(EngineCore pid=288) INFO 12-04 06:00:10 [kv_cache_utils.py:2178] Maximum concurrency for 4,096 tokens per request: 16.22x\n"}
+,{"stream_name":"stdout","time":304.434079042,"data":"(Worker_TP0 pid=311) INFO 12-04 06:00:10 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":304.434280955,"data":"(Worker_TP0 pid=311) INFO 12-04 06:00:10 [gpu_worker.py:857] Free memory on device (14.32/14.56 GiB) on startup. Desired GPU memory utilization is (0.88, 12.81 GiB). Actual usage is 7.64 GiB for weight, 0.6 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=4741117789` (4.42 GiB) to fit into requested memory, or `--kv-cache-memory=6354380800` (5.92 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.56 GiB.\n"}
+,{"stream_name":"stdout","time":304.436173266,"data":"(Worker_TP1 pid=312) INFO 12-04 06:00:10 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":304.436383753,"data":"(Worker_TP1 pid=312) INFO 12-04 06:00:10 [gpu_worker.py:857] Free memory on device (14.32/14.56 GiB) on startup. Desired GPU memory utilization is (0.88, 12.81 GiB). Actual usage is 7.64 GiB for weight, 0.6 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=4741117789` (4.42 GiB) to fit into requested memory, or `--kv-cache-memory=6354380800` (5.92 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.56 GiB.\n"}
+,{"stream_name":"stdout","time":304.455075329,"data":"(Worker_TP0 pid=311) INFO 12-04 06:00:10 [gpu_worker.py:560] Available KV cache memory: 4.56 GiB\n"}
+,{"stream_name":"stdout","time":304.455134005,"data":"(EngineCore pid=288) INFO 12-04 06:00:10 [kv_cache_utils.py:2177] GPU KV cache size: 66,432 tokens\n"}
+,{"stream_name":"stdout","time":304.45514004,"data":"(EngineCore pid=288) INFO 12-04 06:00:10 [kv_cache_utils.py:2178] Maximum concurrency for 4,096 tokens per request: 16.22x\n"}
+,{"stream_name":"stdout","time":304.455143812,"data":"(Worker_TP0 pid=311) INFO 12-04 06:00:10 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":304.455147813,"data":"(Worker_TP0 pid=311) INFO 12-04 06:00:10 [gpu_worker.py:857] Free memory on device (14.32/14.56 GiB) on startup. Desired GPU memory utilization is (0.88, 12.81 GiB). Actual usage is 7.64 GiB for weight, 0.6 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=4741117789` (4.42 GiB) to fit into requested memory, or `--kv-cache-memory=6354380800` (5.92 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.56 GiB.\n"}
+,{"stream_name":"stdout","time":304.455153053,"data":"(Worker_TP1 pid=312) INFO 12-04 06:00:10 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":304.455156594,"data":"(Worker_TP1 pid=312) INFO 12-04 06:00:10 [gpu_worker.py:857] Free memory on device (14.32/14.56 GiB) on startup. Desired GPU memory utilization is (0.88, 12.81 GiB). Actual usage is 7.64 GiB for weight, 0.6 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=4741117789` (4.42 GiB) to fit into requested memory, or `--kv-cache-memory=6354380800` (5.92 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.56 GiB.\n"}
+,{"stream_name":"stdout","time":326.639230522,"data":"(Worker_TP0 pid=311) INFO 12-04 06:00:32 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":326.639261141,"data":"(Worker_TP1 pid=312) INFO 12-04 06:00:32 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":326.847775449,"data":"(Worker_TP0 pid=311) INFO 12-04 06:00:32 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":326.847804854,"data":"(Worker_TP1 pid=312) INFO 12-04 06:00:32 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":327.195425079,"data":"(EngineCore pid=288) INFO 12-04 06:00:33 [core.py:347] init engine (profile, create kv cache, warmup model) took 34.22 s\n"}
+,{"stream_name":"stdout","time":327.398278507,"data":"(EngineCore pid=288) INFO 12-04 06:00:33 [core.py:347] init engine (profile, create kv cache, warmup model) took 34.22 s\n"}
+,{"stream_name":"stdout","time":329.020044253,"data":"(EngineCore pid=288) INFO 12-04 06:00:35 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":329.020258408,"data":"(EngineCore pid=288) WARNING 12-04 06:00:35 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":329.020273949,"data":"(EngineCore pid=288) WARNING 12-04 06:00:35 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":329.020790485,"data":"(EngineCore pid=288) INFO 12-04 06:00:35 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":329.020962091,"data":"(EngineCore pid=288) INFO 12-04 06:00:35 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":329.154909169,"data":"(EngineCore pid=288) INFO 12-04 06:00:35 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":329.222820187,"data":"(EngineCore pid=288) INFO 12-04 06:00:35 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":329.222885335,"data":"(EngineCore pid=288) WARNING 12-04 06:00:35 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":329.222894157,"data":"(EngineCore pid=288) WARNING 12-04 06:00:35 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":329.222898479,"data":"(EngineCore pid=288) INFO 12-04 06:00:35 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":329.222902554,"data":"(EngineCore pid=288) INFO 12-04 06:00:35 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":329.222909953,"data":"(EngineCore pid=288) INFO 12-04 06:00:35 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":330.52775325,"data":"(Worker_TP0 pid=311) WARNING 12-04 06:00:36 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":330.730622098,"data":"(Worker_TP0 pid=311) WARNING 12-04 06:00:36 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":332.397204911,"data":"(Worker_TP0 pid=311) WARNING 12-04 06:00:38 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":332.600166592,"data":"(Worker_TP0 pid=311) WARNING 12-04 06:00:38 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":333.727583306,"data":"[GPU=0,1] vLLM READY backend=auto tp=2 load=149.1s (Tesla T4)\n"}
+,{"stream_name":"stdout","time":333.930331121,"data":"[GPU=0,1] vLLM READY backend=auto tp=2 load=149.1s (Tesla T4)\n"}
+,{"stream_name":"stdout","time":363.146814468,"data":"(Worker_TP0 pid=311) WARNING 12-04 06:01:09 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":363.358461388,"data":"(Worker_TP0 pid=311) WARNING 12-04 06:01:09 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":642.382678863,"data":"[GPU=0,1] batch=cal done: 72 gens, 47848 tok in 308.5s (155.1 tok/s)\n"}
+,{"stream_name":"stdout","time":642.383395287,"data":"INFO 12-04 06:05:48 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":642.383653115,"data":"INFO 12-04 06:05:48 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":642.384137412,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":642.384530628,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":642.384784952,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":642.385821889,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":642.385836117,"data":"(Worker_TP0 pid=311) INFO 12-04 06:05:48 [multiproc_executor.py:793] Parent process exited, terminating worker queues\n"}
+,{"stream_name":"stdout","time":642.385840105,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [multiproc_executor.py:429] [shutdown] Executor: waiting for worker exit count=2\n"}
+,{"stream_name":"stdout","time":642.594035346,"data":"[GPU=0,1] batch=cal done: 72 gens, 47848 tok in 308.5s (155.1 tok/s)\n"}
+,{"stream_name":"stdout","time":642.594062479,"data":"INFO 12-04 06:05:48 [core_client.py:655] [shutdown] MPClient: start timeout=default\n"}
+,{"stream_name":"stdout","time":642.594067093,"data":"INFO 12-04 06:05:48 [core_client.py:657] [shutdown] MPClient: stopping engine manager\n"}
+,{"stream_name":"stdout","time":642.594070808,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":642.594074411,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":642.594078054,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":642.594081969,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":642.594085797,"data":"(Worker_TP0 pid=311) INFO 12-04 06:05:48 [multiproc_executor.py:793] Parent process exited, terminating worker queues\n"}
+,{"stream_name":"stdout","time":642.594089702,"data":"(EngineCore pid=288) INFO 12-04 06:05:48 [multiproc_executor.py:429] [shutdown] Executor: waiting for worker exit count=2\n"}
+,{"stream_name":"stdout","time":647.193484042,"data":"(EngineCore pid=288) INFO 12-04 06:05:53 [multiproc_executor.py:436] [shutdown] Executor: all workers exited gracefully\n"}
+,{"stream_name":"stdout","time":647.389540073,"data":"WARNING 12-04 06:05:53 [utils.py:626] [shutdown] Process manager: force killing remaining processes count=1\n"}
+,{"stream_name":"stdout","time":647.391539475,"data":"INFO 12-04 06:05:53 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":647.391568282,"data":"INFO 12-04 06:05:53 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":647.391573012,"data":"INFO 12-04 06:05:53 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":647.396208762,"data":"(EngineCore pid=288) INFO 12-04 06:05:53 [multiproc_executor.py:436] [shutdown] Executor: all workers exited gracefully\n"}
+,{"stream_name":"stdout","time":647.39623212,"data":"WARNING 12-04 06:05:53 [utils.py:626] [shutdown] Process manager: force killing remaining processes count=1\n"}
+,{"stream_name":"stdout","time":647.396249169,"data":"INFO 12-04 06:05:53 [core_client.py:659] [shutdown] MPClient: engine manager stopped\n"}
+,{"stream_name":"stdout","time":647.39625422,"data":"INFO 12-04 06:05:53 [core_client.py:660] [shutdown] MPClient: cleaning up background resources\n"}
+,{"stream_name":"stdout","time":647.396259065,"data":"INFO 12-04 06:05:53 [core_client.py:662] [shutdown] MPClient: complete\n"}
+,{"stream_name":"stdout","time":647.85121278,"data":"[GPU=0,1] FINISHED 72/72 gens | aborted=False | 155.1 tok/s\n"}
+,{"stream_name":"stdout","time":648.053685082,"data":"[GPU=0,1] FINISHED 72/72 gens | aborted=False | 155.1 tok/s\n"}
+,{"stream_name":"stderr","time":664.979982406,"data":"\rLoading weights:   0%|          | 0/399 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 0/399 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":666.207454894,"data":"\rLoading weights:   0%|          | 0/399 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/399 [00:01\u003c08:10,  1.23s/it]\rLoading weights:   0%|          | 1/399 [00:01\u003c08:10,  1.23s/it]\n"}
+,{"stream_name":"stderr","time":674.154141763,"data":"\rLoading weights:   0%|          | 1/399 [00:01\u003c08:10,  1.23s/it]\rLoading weights:   1%|          | 2/399 [00:09\u003c34:15,  5.18s/it]\rLoading weights:   1%|          | 2/399 [00:09\u003c34:15,  5.18s/it]\n"}
+,{"stream_name":"stderr","time":674.375326725,"data":"\rLoading weights:   1%|          | 2/399 [00:09\u003c34:15,  5.18s/it]\rLoading weights:  42%|████▏     | 169/399 [00:09\u003c00:08, 26.32it/s]\rLoading weights:  42%|████▏     | 169/399 [00:09\u003c00:08, 26.32it/s]\n"}
+,{"stream_name":"stderr","time":675.642322741,"data":"\rLoading weights:  42%|████▏     | 169/399 [00:09\u003c00:08, 26.32it/s]\rLoading weights:  51%|█████     | 203/399 [00:10\u003c00:07, 26.43it/s]\rLoading weights:  51%|█████     | 203/399 [00:10\u003c00:07, 26.43it/s]\n"}
+,{"stream_name":"stderr","time":677.078187687,"data":"\rLoading weights:  51%|█████     | 203/399 [00:10\u003c00:07, 26.43it/s]\rLoading weights:  56%|█████▋    | 225/399 [00:12\u003c00:07, 23.53it/s]\rLoading weights:  62%|██████▏   | 246/399 [00:12\u003c00:05, 28.22it/s]\rLoading weights:  56%|█████▋    | 225/399 [00:12\u003c00:07, 23.53it/s]\rLoading weights:  62%|██████▏   | 246/399 [00:12\u003c00:05, 28.22it/s]\n"}
+,{"stream_name":"stderr","time":677.502053905,"data":"\rLoading weights:  56%|█████▋    | 225/399 [00:12\u003c00:07, 23.53it/s]\rLoading weights:  62%|██████▏   | 246/399 [00:12\u003c00:05, 28.22it/s]\rLoading weights:  66%|██████▌   | 262/399 [00:12\u003c00:04, 30.50it/s]\rLoading weights:  66%|██████▌   | 262/399 [00:12\u003c00:04, 30.50it/s]\n"}
+,{"stream_name":"stderr","time":677.707058277,"data":"\rLoading weights:  66%|██████▌   | 262/399 [00:12\u003c00:04, 30.50it/s]\rLoading weights:  69%|██████▉   | 275/399 [00:12\u003c00:03, 33.36it/s]\rLoading weights:  69%|██████▉   | 275/399 [00:12\u003c00:03, 33.36it/s]\n"}
+,{"stream_name":"stderr","time":677.950038977,"data":"\rLoading weights:  69%|██████▉   | 275/399 [00:12\u003c00:03, 33.36it/s]\rLoading weights:  72%|███████▏  | 286/399 [00:12\u003c00:03, 34.90it/s]\rLoading weights:  72%|███████▏  | 286/399 [00:12\u003c00:03, 34.90it/s]\n"}
+,{"stream_name":"stderr","time":678.218074245,"data":"\rLoading weights:  72%|███████▏  | 286/399 [00:12\u003c00:03, 34.90it/s]\rLoading weights:  74%|███████▍  | 295/399 [00:13\u003c00:02, 34.88it/s]\rLoading weights:  76%|███████▌  | 302/399 [00:13\u003c00:02, 35.03it/s]\rLoading weights:  74%|███████▍  | 295/399 [00:13\u003c00:02, 34.88it/s]\rLoading weights:  76%|███████▌  | 302/399 [00:13\u003c00:02, 35.03it/s]\n"}
+,{"stream_name":"stderr","time":678.646433282,"data":"\rLoading weights:  74%|███████▍  | 295/399 [00:13\u003c00:02, 34.88it/s]\rLoading weights:  76%|███████▌  | 302/399 [00:13\u003c00:02, 35.03it/s]\rLoading weights:  78%|███████▊  | 312/399 [00:13\u003c00:02, 36.34it/s]\rLoading weights:  81%|████████  | 323/399 [00:13\u003c00:01, 42.36it/s]\rLoading weights:  78%|███████▊  | 312/399 [00:13\u003c00:02, 36.34it/s]\rLoading weights:  81%|████████  | 323/399 [00:13\u003c00:01, 42.36it/s]\n"}
+,{"stream_name":"stderr","time":679.053188898,"data":"\rLoading weights:  78%|███████▊  | 312/399 [00:13\u003c00:02, 36.34it/s]\rLoading weights:  81%|████████  | 323/399 [00:13\u003c00:01, 42.36it/s]\rLoading weights:  84%|████████▎ | 334/399 [00:14\u003c00:01, 42.26it/s]\rLoading weights:  86%|████████▋ | 345/399 [00:14\u003c00:01, 47.34it/s]\rLoading weights:  84%|████████▎ | 334/399 [00:14\u003c00:01, 42.26it/s]\rLoading weights:  86%|████████▋ | 345/399 [00:14\u003c00:01, 47.34it/s]\n"}
+,{"stream_name":"stderr","time":679.342289378,"data":"\rLoading weights:  84%|████████▎ | 334/399 [00:14\u003c00:01, 42.26it/s]\rLoading weights:  86%|████████▋ | 345/399 [00:14\u003c00:01, 47.34it/s]\rLoading weights:  88%|████████▊ | 351/399 [00:14\u003c00:01, 47.68it/s]\rLoading weights:  89%|████████▉ | 357/399 [00:14\u003c00:00, 45.60it/s]\rLoading weights:  88%|████████▊ | 351/399 [00:14\u003c00:01, 47.68it/s]\rLoading weights:  89%|████████▉ | 357/399 [00:14\u003c00:00, 45.60it/s]\n"}
+,{"stream_name":"stderr","time":679.747025979,"data":"\rLoading weights:  88%|████████▊ | 351/399 [00:14\u003c00:01, 47.68it/s]\rLoading weights:  89%|████████▉ | 357/399 [00:14\u003c00:00, 45.60it/s]\rLoading weights:  92%|█████████▏| 367/399 [00:14\u003c00:00, 43.22it/s]\rLoading weights:  95%|█████████▍| 378/399 [00:14\u003c00:00, 49.74it/s]\rLoading weights:  92%|█████████▏| 367/399 [00:14\u003c00:00, 43.22it/s]\rLoading weights:  95%|█████████▍| 378/399 [00:14\u003c00:00, 49.74it/s]\n"}
+,{"stream_name":"stderr","time":679.962747221,"data":"\rLoading weights:  92%|█████████▏| 367/399 [00:14\u003c00:00, 43.22it/s]\rLoading weights:  95%|█████████▍| 378/399 [00:14\u003c00:00, 49.74it/s]\rLoading weights:  96%|█████████▌| 384/399 [00:15\u003c00:00, 50.73it/s]\rLoading weights:  98%|█████████▊| 390/399 [00:15\u003c00:00, 49.44it/s]\rLoading weights: 100%|██████████| 399/399 [00:15\u003c00:00, 26.27it/s]\n"}
+,{"stream_name":"stderr","time":680.015996329,"data":"\rLoading weights:  96%|█████████▌| 384/399 [00:15\u003c00:00, 50.73it/s]\rLoading weights:  98%|█████████▊| 390/399 [00:15\u003c00:00, 49.44it/s]\rLoading weights: 100%|██████████| 399/399 [00:15\u003c00:00, 26.27it/s]\n"}
+,{"stream_name":"stderr","time":680.016028025,"data":"\n"}
+,{"stream_name":"stderr","time":680.016032616,"data":"\rLoading weights:  96%|█████████▌| 384/399 [00:15\u003c00:00, 50.73it/s]\rLoading weights:  98%|█████████▊| 390/399 [00:15\u003c00:00, 49.44it/s]\rLoading weights: 100%|██████████| 399/399 [00:15\u003c00:00, 26.27it/s]\n"}
+,{"stream_name":"stderr","time":953.956820744,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":953.958007351,"data":"  File \"/tmp/wave2_repo/wave2_quant_subproc.py\", line 107, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":953.958046954,"data":"    traj_norm, js_norm, fisher_meta = ceq_core.collect_symmetric_js_and_traj_fisher_columns(\n"}
+,{"stream_name":"stderr","time":953.958053253,"data":"                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.958057124,"data":"        model_fp,\n"}
+,{"stream_name":"stderr","time":953.958060877,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.958064642,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.958068469,"data":"        streaming_grad_hooks=bool(cfg.get(\"use_streaming_hooks\", False)),\n"}
+,{"stream_name":"stderr","time":953.958072006,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.95807538,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.958078593,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.958081804,"data":"  File \"/tmp/wave2_repo/ceq_core.py\", line 460, in collect_symmetric_js_and_traj_fisher_columns\n"}
+,{"stream_name":"stderr","time":953.958085325,"data":"    loss_diff.backward()\n"}
+,{"stream_name":"stderr","time":953.958088595,"data":"    ~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":953.958091842,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_tensor.py\", line 631, in backward\n"}
+,{"stream_name":"stderr","time":953.958095289,"data":"    torch.autograd.backward(\n"}
+,{"stream_name":"stderr","time":953.958098974,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.958102301,"data":"        self, gradient, retain_graph, create_graph, inputs=inputs\n"}
+,{"stream_name":"stderr","time":953.958105668,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.958109115,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.95811221,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.958115328,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py\", line 381, in backward\n"}
+,{"stream_name":"stderr","time":953.958118891,"data":"    _engine_run_backward(\n"}
+,{"stream_name":"stderr","time":953.95812369,"data":"    ~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":953.958131292,"data":"        tensors,\n"}
+,{"stream_name":"stderr","time":953.958133529,"data":"        ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.958135688,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":953.958137975,"data":"        accumulate_grad=True,\n"}
+,{"stream_name":"stderr","time":953.958154295,"data":"        ^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.958158267,"data":"    )\n"}
+,{"stream_name":"stderr","time":953.958161809,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.95816538,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n"}
+,{"stream_name":"stderr","time":953.958169775,"data":"    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":953.958173475,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.958177043,"data":"        t_outputs, *args, **kwargs\n"}
+,{"stream_name":"stderr","time":953.958183607,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":953.958186583,"data":"    )  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":953.958189946,"data":"    ^\n"}
+,{"stream_name":"stderr","time":953.958199852,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 96.00 MiB. GPU 1 has a total capacity of 14.56 GiB of which 24.81 MiB is free. Including non-PyTorch memory, this process has 14.54 GiB memory in use. Of the allocated memory 14.29 GiB is allocated by PyTorch, and 114.03 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":954.168717432,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":954.168756496,"data":"  File \"/tmp/wave2_repo/wave2_quant_subproc.py\", line 107, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":954.168762871,"data":"    traj_norm, js_norm, fisher_meta = ceq_core.collect_symmetric_js_and_traj_fisher_columns(\n"}
+,{"stream_name":"stderr","time":954.168767144,"data":"                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":954.168770781,"data":"        model_fp,\n"}
+,{"stream_name":"stderr","time":954.168773992,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168777247,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":954.168780592,"data":"        streaming_grad_hooks=bool(cfg.get(\"use_streaming_hooks\", False)),\n"}
+,{"stream_name":"stderr","time":954.168784146,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168787586,"data":"    )\n"}
+,{"stream_name":"stderr","time":954.168792257,"data":"    ^\n"}
+,{"stream_name":"stderr","time":954.168798672,"data":"  File \"/tmp/wave2_repo/ceq_core.py\", line 460, in collect_symmetric_js_and_traj_fisher_columns\n"}
+,{"stream_name":"stderr","time":954.168801328,"data":"    loss_diff.backward()\n"}
+,{"stream_name":"stderr","time":954.168803612,"data":"    ~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":954.168805847,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_tensor.py\", line 631, in backward\n"}
+,{"stream_name":"stderr","time":954.168808296,"data":"    torch.autograd.backward(\n"}
+,{"stream_name":"stderr","time":954.168810541,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":954.16881277,"data":"        self, gradient, retain_graph, create_graph, inputs=inputs\n"}
+,{"stream_name":"stderr","time":954.16881513,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168817398,"data":"    )\n"}
+,{"stream_name":"stderr","time":954.168819581,"data":"    ^\n"}
+,{"stream_name":"stderr","time":954.168821849,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py\", line 381, in backward\n"}
+,{"stream_name":"stderr","time":954.168824239,"data":"    _engine_run_backward(\n"}
+,{"stream_name":"stderr","time":954.168826452,"data":"    ~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":954.168828735,"data":"        tensors,\n"}
+,{"stream_name":"stderr","time":954.168831721,"data":"        ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168847134,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":954.168851489,"data":"        accumulate_grad=True,\n"}
+,{"stream_name":"stderr","time":954.168855312,"data":"        ^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168859252,"data":"    )\n"}
+,{"stream_name":"stderr","time":954.168870726,"data":"    ^\n"}
+,{"stream_name":"stderr","time":954.168874076,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n"}
+,{"stream_name":"stderr","time":954.168877681,"data":"    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":954.168881157,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168884626,"data":"        t_outputs, *args, **kwargs\n"}
+,{"stream_name":"stderr","time":954.168887848,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168891051,"data":"    )  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":954.168894325,"data":"    ^\n"}
+,{"stream_name":"stderr","time":954.168899868,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 96.00 MiB. GPU 1 has a total capacity of 14.56 GiB of which 24.81 MiB is free. Including non-PyTorch memory, this process has 14.54 GiB memory in use. Of the allocated memory 14.29 GiB is allocated by PyTorch, and 114.03 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":954.168914484,"data":"\n"}
+,{"stream_name":"stderr","time":954.168916894,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":954.168919137,"data":"  File \"/tmp/wave2_repo/wave2_quant_subproc.py\", line 107, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":954.168921585,"data":"    traj_norm, js_norm, fisher_meta = ceq_core.collect_symmetric_js_and_traj_fisher_columns(\n"}
+,{"stream_name":"stderr","time":954.168923914,"data":"                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":954.168926199,"data":"        model_fp,\n"}
+,{"stream_name":"stderr","time":954.168928798,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168943587,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":954.168947951,"data":"        streaming_grad_hooks=bool(cfg.get(\"use_streaming_hooks\", False)),\n"}
+,{"stream_name":"stderr","time":954.168952086,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168956224,"data":"    )\n"}
+,{"stream_name":"stderr","time":954.168959911,"data":"    ^\n"}
+,{"stream_name":"stderr","time":954.168963157,"data":"  File \"/tmp/wave2_repo/ceq_core.py\", line 460, in collect_symmetric_js_and_traj_fisher_columns\n"}
+,{"stream_name":"stderr","time":954.168966743,"data":"    loss_diff.backward()\n"}
+,{"stream_name":"stderr","time":954.168969869,"data":"    ~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":954.168973167,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_tensor.py\", line 631, in backward\n"}
+,{"stream_name":"stderr","time":954.168976572,"data":"    torch.autograd.backward(\n"}
+,{"stream_name":"stderr","time":954.168979754,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":954.168982946,"data":"        self, gradient, retain_graph, create_graph, inputs=inputs\n"}
+,{"stream_name":"stderr","time":954.168995947,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.168999537,"data":"    )\n"}
+,{"stream_name":"stderr","time":954.169006572,"data":"    ^\n"}
+,{"stream_name":"stderr","time":954.169009807,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py\", line 381, in backward\n"}
+,{"stream_name":"stderr","time":954.169013628,"data":"    _engine_run_backward(\n"}
+,{"stream_name":"stderr","time":954.169022246,"data":"    ~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":954.169025471,"data":"        tensors,\n"}
+,{"stream_name":"stderr","time":954.169049791,"data":"        ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.169053863,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":954.169057392,"data":"        accumulate_grad=True,\n"}
+,{"stream_name":"stderr","time":954.169061004,"data":"        ^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.169064463,"data":"    )\n"}
+,{"stream_name":"stderr","time":954.169067539,"data":"    ^\n"}
+,{"stream_name":"stderr","time":954.169071313,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py\", line 869, in _engine_run_backward\n"}
+,{"stream_name":"stderr","time":954.169075254,"data":"    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":954.169078726,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.169082144,"data":"        t_outputs, *args, **kwargs\n"}
+,{"stream_name":"stderr","time":954.169085374,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":954.169088582,"data":"    )  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":954.169091836,"data":"    ^\n"}
+,{"stream_name":"stderr","time":954.169095707,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 96.00 MiB. GPU 1 has a total capacity of 14.56 GiB of which 24.81 MiB is free. Including non-PyTorch memory, this process has 14.54 GiB memory in use. Of the allocated memory 14.29 GiB is allocated by PyTorch, and 114.03 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":957.784570092,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":957.785564675,"data":"  File \"/tmp/wave2_repo/wave2_orchestrator.py\", line 405, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":957.785586506,"data":"    main()\n"}
+,{"stream_name":"stderr","time":957.785590268,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":957.785593582,"data":"  File \"/tmp/wave2_repo/wave2_orchestrator.py\", line 223, in main\n"}
+,{"stream_name":"stderr","time":957.785597376,"data":"    subprocess.run(\n"}
+,{"stream_name":"stderr","time":957.785600724,"data":"    ~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":957.785603892,"data":"        [\n"}
+,{"stream_name":"stderr","time":957.785607122,"data":"        ^\n"}
+,{"stream_name":"stderr","time":957.785610307,"data":"    ...\u003c9 lines\u003e...\n"}
+,{"stream_name":"stderr","time":957.785614188,"data":"        check=True,\n"}
+,{"stream_name":"stderr","time":957.785617549,"data":"        ^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":957.785620864,"data":"    )\n"}
+,{"stream_name":"stderr","time":957.785624692,"data":"    ^\n"}
+,{"stream_name":"stderr","time":957.785628152,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n"}
+,{"stream_name":"stderr","time":957.785642224,"data":"    raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":957.785646034,"data":"                             output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":957.785650327,"data":"subprocess.CalledProcessError: Command '['/usr/bin/python3', '-u', '/tmp/wave2_repo/wave2_quant_subproc.py', '--mode', 'prepare_shared', '--repo-dir', '/tmp/wave2_repo', '--snap-dir', '/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218', '--config-json', '/tmp/wave2_repo/job_config.json', '--cal-cot-jsonl', '/tmp/cal_cot_clean.jsonl', '--shared-cache-dir', '/tmp/w2_shared_cache']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":957.818966888,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":957.818987767,"data":"  File \"/tmp/wave2_repo/wave2_orchestrator.py\", line 405, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":957.818993857,"data":"    main()\n"}
+,{"stream_name":"stderr","time":957.818997274,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":957.819000373,"data":"  File \"/tmp/wave2_repo/wave2_orchestrator.py\", line 223, in main\n"}
+,{"stream_name":"stderr","time":957.81900429,"data":"    subprocess.run(\n"}
+,{"stream_name":"stderr","time":957.819007773,"data":"    ~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":957.819010841,"data":"        [\n"}
+,{"stream_name":"stderr","time":957.819014085,"data":"        ^\n"}
+,{"stream_name":"stderr","time":957.819017301,"data":"    ...\u003c9 lines\u003e...\n"}
+,{"stream_name":"stderr","time":957.819020759,"data":"        check=True,\n"}
+,{"stream_name":"stderr","time":957.819024084,"data":"        ^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":957.819027178,"data":"    )\n"}
+,{"stream_name":"stderr","time":957.819030341,"data":"    ^\n"}
+,{"stream_name":"stderr","time":957.819033369,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n"}
+,{"stream_name":"stderr","time":957.819037001,"data":"    raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":957.819040423,"data":"                             output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":957.819044004,"data":"subprocess.CalledProcessError: Command '['/usr/bin/python3', '-u', '/tmp/wave2_repo/wave2_quant_subproc.py', '--mode', 'prepare_shared', '--repo-dir', '/tmp/wave2_repo', '--snap-dir', '/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218', '--config-json', '/tmp/wave2_repo/job_config.json', '--cal-cot-jsonl', '/tmp/cal_cot_clean.jsonl', '--shared-cache-dir', '/tmp/w2_shared_cache']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":957.819048606,"data":"\n"}
+,{"stream_name":"stderr","time":957.819051624,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":957.819054743,"data":"  File \"/tmp/wave2_repo/wave2_orchestrator.py\", line 405, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":957.819058053,"data":"    main()\n"}
+,{"stream_name":"stderr","time":957.819061183,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":957.819064574,"data":"  File \"/tmp/wave2_repo/wave2_orchestrator.py\", line 223, in main\n"}
+,{"stream_name":"stderr","time":957.819067752,"data":"    subprocess.run(\n"}
+,{"stream_name":"stderr","time":957.819070891,"data":"    ~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":957.819074125,"data":"        [\n"}
+,{"stream_name":"stderr","time":957.819076979,"data":"        ^\n"}
+,{"stream_name":"stderr","time":957.819080169,"data":"    ...\u003c9 lines\u003e...\n"}
+,{"stream_name":"stderr","time":957.819104662,"data":"        check=True,\n"}
+,{"stream_name":"stderr","time":957.819108241,"data":"        ^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":957.819111938,"data":"    )\n"}
+,{"stream_name":"stderr","time":957.819114936,"data":"    ^\n"}
+,{"stream_name":"stderr","time":957.819117904,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 578, in run\n"}
+,{"stream_name":"stderr","time":957.819121491,"data":"    raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":957.819124603,"data":"                             output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":957.819128123,"data":"subprocess.CalledProcessError: Command '['/usr/bin/python3', '-u', '/tmp/wave2_repo/wave2_quant_subproc.py', '--mode', 'prepare_shared', '--repo-dir', '/tmp/wave2_repo', '--snap-dir', '/tmp/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218', '--config-json', '/tmp/wave2_repo/job_config.json', '--cal-cot-jsonl', '/tmp/cal_cot_clean.jsonl', '--shared-cache-dir', '/tmp/w2_shared_cache']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":958.06221344,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":958.062981149,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":958.06299549,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":958.063000745,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":958.063004766,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":958.063008419,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":958.063011745,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":958.063016615,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":958.063023916,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":958.063026761,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":958.063029316,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":958.063031862,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":958.063034312,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":958.063036646,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":958.063038951,"data":"/tmp/ipykernel_23/3244018552.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":958.063041369,"data":"     19     ]\n"}
+,{"stream_name":"stderr","time":958.063043659,"data":"     20 ).returncode\n"}
+,{"stream_name":"stderr","time":958.06306441,"data":"---\u003e 21 assert rc == 0, f\"wave2_orchestrator exited with rc={rc}\"\n"}
+,{"stream_name":"stderr","time":958.063069056,"data":"\n"}
+,{"stream_name":"stderr","time":958.063072785,"data":"AssertionError: wave2_orchestrator exited with rc=1\n"}
+,{"stream_name":"stderr","time":958.063085585,"data":"\n"}
+,{"stream_name":"stderr","time":960.605770543,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":960.605804045,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":960.835980196,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":960.836004028,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":962.26980652,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":962.354563054,"data":"[NbConvertApp] Writing 310775 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":965.065278807,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":965.832834088,"data":"[NbConvertApp] Writing 598919 bytes to __results__.html\n"}
+]

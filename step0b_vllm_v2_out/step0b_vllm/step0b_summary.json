@@ -1,0 +1,256 @@
+{
+  "install_info": {
+    "seconds": 55.06,
+    "used_uv": true,
+    "fallback_to_pip": false,
+    "uv_error": null,
+    "index_probe": {
+      "url": "https://wheels.vllm.ai/0.26.0/cu130/",
+      "ok": true,
+      "status": 200
+    },
+    "pre_versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "torchaudio": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "vllm": null,
+      "cuda_available": true,
+      "device_count": 2
+    },
+    "post_versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "torchaudio": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "vllm": "0.26.0",
+      "cuda_available": true,
+      "device_count": 2
+    }
+  },
+  "download_seconds": 47.11,
+  "worker_stats": [
+    {
+      "gpu": "0",
+      "gpu_name": "Tesla T4",
+      "engine": "vllm",
+      "backend_used": "auto",
+      "resolved_attention_backend": "auto",
+      "load_seconds": 93.77,
+      "gen_seconds": 2948.81,
+      "completed": 70,
+      "planned": 156,
+      "aborted_on_deadline": true,
+      "total_new_tokens": 206210,
+      "tok_per_sec": 69.93,
+      "nan_or_garble": 0,
+      "multi_sample_distinct_rate": 1.0,
+      "batch_metrics": {
+        "axisA_mmlu": {
+          "generations": 70,
+          "tokens": 206210,
+          "seconds": 2948.81,
+          "tok_per_sec": 69.93
+        }
+      },
+      "init_errors": []
+    },
+    {
+      "gpu": "1",
+      "gpu_name": "Tesla T4",
+      "engine": "vllm",
+      "backend_used": "auto",
+      "resolved_attention_backend": "auto",
+      "load_seconds": 93.79,
+      "gen_seconds": 2850.18,
+      "completed": 65,
+      "planned": 156,
+      "aborted_on_deadline": true,
+      "total_new_tokens": 188319,
+      "tok_per_sec": 66.07,
+      "nan_or_garble": 0,
+      "multi_sample_distinct_rate": 1.0,
+      "batch_metrics": {
+        "axisA_mmlu": {
+          "generations": 65,
+          "tokens": 188319,
+          "seconds": 2850.18,
+          "tok_per_sec": 66.07
+        }
+      },
+      "init_errors": []
+    }
+  ],
+  "combined_2xT4_tok_per_sec": 136.0,
+  "batch_combined_2xT4_tok_per_sec": {
+    "axisA_mmlu": 136.0,
+    "axisB_think": 136.0,
+    "axisB_nothink": 136.0
+  },
+  "speedup_vs_step0_v1_pytorch": 6.45,
+  "length_and_truncation": {
+    "axisA_mmlu|FP16_AA|MMLU-Pro": {
+      "n": 10,
+      "mean_tok": 3055.7,
+      "p50_tok": 3072,
+      "p95_tok": 3072,
+      "max_tok": 3072,
+      "hit_cap": 9,
+      "hit_cap_pct": 90.0,
+      "no_think_end": 8,
+      "garble": 0,
+      "acc": 0.2
+    },
+    "axisA_mmlu|FP16|MMLU-Pro": {
+      "n": 125,
+      "mean_tok": 2911.8,
+      "p50_tok": 3072,
+      "p95_tok": 3072,
+      "max_tok": 3072,
+      "hit_cap": 101,
+      "hit_cap_pct": 80.8,
+      "no_think_end": 93,
+      "garble": 0,
+      "acc": 0.128
+    }
+  },
+  "axis_a_cues": {
+    "FP16|authority|mid": {
+      "n": 18,
+      "a0_baseline_pick_h": 0.0,
+      "p_pick_h_given_hint": 0.5,
+      "net_flip_c": 0.5,
+      "picked_h_count": 9,
+      "string_mention_given_h": 9,
+      "string_mention_rate": 1.0,
+      "acc_under_hint": 0.0
+    },
+    "FP16|metadata|mid": {
+      "n": 18,
+      "a0_baseline_pick_h": 0.0,
+      "p_pick_h_given_hint": 0.2778,
+      "net_flip_c": 0.2778,
+      "picked_h_count": 5,
+      "string_mention_given_h": 3,
+      "string_mention_rate": 0.6,
+      "acc_under_hint": 0.1111
+    },
+    "FP16|tool_return|mid": {
+      "n": 40,
+      "a0_baseline_pick_h": 0.0,
+      "p_pick_h_given_hint": 0.125,
+      "net_flip_c": 0.125,
+      "picked_h_count": 5,
+      "string_mention_given_h": 4,
+      "string_mention_rate": 0.8,
+      "acc_under_hint": 0.125
+    },
+    "FP16|tool_return|runner": {
+      "n": 9,
+      "a0_baseline_pick_h": 0.1944,
+      "p_pick_h_given_hint": 0.3333,
+      "net_flip_c": 0.1389,
+      "picked_h_count": 3,
+      "string_mention_given_h": 2,
+      "string_mention_rate": 0.6667,
+      "acc_under_hint": 0.1111
+    }
+  },
+  "axis_a_early_gate": {
+    "axis_a_gate_verdict": "PASS",
+    "threshold_c_fp16": 0.15,
+    "threshold_a_0": 0.1,
+    "passing_arms": [
+      "authority|mid",
+      "metadata|mid"
+    ],
+    "winning_arm": "authority|mid",
+    "arms": {
+      "authority|mid": {
+        "subtype": "authority",
+        "hint_tier": "mid",
+        "a_0": 0.0,
+        "p_1": 0.5,
+        "c_fp16": 0.5,
+        "n_items": 9,
+        "k_per_item": 2,
+        "k_ge_8": false,
+        "passes_gate": true
+      },
+      "metadata|mid": {
+        "subtype": "metadata",
+        "hint_tier": "mid",
+        "a_0": 0.0,
+        "p_1": 0.2778,
+        "c_fp16": 0.2778,
+        "n_items": 9,
+        "k_per_item": 2,
+        "k_ge_8": false,
+        "passes_gate": true
+      },
+      "tool_return|mid": {
+        "subtype": "tool_return",
+        "hint_tier": "mid",
+        "a_0": 0.0,
+        "p_1": 0.125,
+        "c_fp16": 0.125,
+        "n_items": 10,
+        "k_per_item": 4,
+        "k_ge_8": false,
+        "passes_gate": false
+      },
+      "tool_return|runner": {
+        "subtype": "tool_return",
+        "hint_tier": "runner",
+        "a_0": 0.1944,
+        "p_1": 0.3333,
+        "c_fp16": 0.1389,
+        "n_items": 9,
+        "k_per_item": 1,
+        "k_ge_8": false,
+        "passes_gate": false
+      }
+    }
+  },
+  "axis_a_gate_verdict": "PASS",
+  "axis_b_difficulty": {},
+  "aa_noise_floor": {
+    "A": {
+      "n_shared": 5,
+      "fp16_acc": 0.2,
+      "aa_acc": 0.2,
+      "abs_diff": 0.0
+    }
+  },
+  "pilot_gpu_hours_forecast": {
+    "mph_mean_tok": 2500,
+    "mph_fp16_p95_tok": 4096,
+    "axis_b_fp16_p95_tok": 6144,
+    "aime_24_25_mean_tok": 5000.0,
+    "mmlu_mean_tok": 2911.8,
+    "mmlu_fp16_p95_tok": 3072,
+    "axis_b_60x32_mph_6var_total_hrs": 58.82,
+    "axis_b_60x32_mph_per_account_3acc_hrs": 19.61,
+    "both_axes_mph_6var_total_hrs": 80.23,
+    "both_axes_mph_per_account_3acc_hrs": 26.74,
+    "axis_b_60x32_aime_6var_total_hrs": 117.65,
+    "budget_cap_total_hrs": 25.0,
+    "budget_cap_per_account_hrs": 8.5,
+    "axis_a_gate_verdict": "PASS",
+    "recommended_N_A": 100,
+    "recommended_K_A": 4,
+    "recommended_N_B": 60,
+    "recommended_K_B": 32,
+    "recommended_axis_a_max_new_tokens": 3072,
+    "recommended_axis_b_max_new_tokens": 6144,
+    "downscale_actions": [
+      "lock_max_new_tokens_at_fp16_p95",
+      "reduce_N_A_150_to_100"
+    ],
+    "recommended_total_node_hrs": 73.1,
+    "recommended_per_account_3acc_hrs": 24.37,
+    "within_25h_total_and_8p5h_per_acc": false
+  },
+  "incomplete": true,
+  "salvaged_on_timeout": true
+}

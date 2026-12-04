@@ -1,0 +1,19 @@
+{
+  "ref": "/code/tnm1nh309/icml27-sharpness-tax-gate1-v1-tunneling",
+  "url": "https://www.kaggle.com/code/tnm1nh309/icml27-sharpness-tax-gate1-v1-tunneling",
+  "version_number": 1,
+  "error": "",
+  "invalid_tags": [],
+  "pushed_at_epoch": 1796238932.8449948,
+  "quota_snapshot": {
+    "acc_key": "acc_b",
+    "owner": "tnm1nh309",
+    "allowed_hours": 30.0,
+    "used_hours": 14.95,
+    "remaining_hours": 15.05,
+    "quota_refresh_time": "2026-12-05 00:00:00",
+    "active_kernels": [],
+    "own_active": [],
+    "foreign_active": []
+  }
+}

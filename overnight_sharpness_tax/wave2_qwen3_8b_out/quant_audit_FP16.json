@@ -1,0 +1,56 @@
+{
+  "variant": "FP16",
+  "quant_info": {
+    "quant_format": "fp16",
+    "use_gptq": false,
+    "use_ceq": false,
+    "extra_bits_over_baseline": 0.0,
+    "effective_bpw_including_scales": 16.0,
+    "seconds": 0.0
+  },
+  "wiki2": {
+    "ppl": 9.634,
+    "nll": 2.265295,
+    "kl_nats": 0.0,
+    "tokens": 49128,
+    "nan_batches": 0
+  },
+  "c4": {
+    "ppl": 12.7145,
+    "nll": 2.542739,
+    "kl_nats": 0.0,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "think_canary": {
+    "ppl": 2.1601,
+    "nll": 0.770132,
+    "kl_nats": 0.0,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "fp16_ref": {
+    "wiki2": {
+      "ppl": 9.634,
+      "nll": 2.265295,
+      "kl_nats": 0.0,
+      "tokens": 49128,
+      "nan_batches": 0
+    },
+    "c4": {
+      "ppl": 12.7145,
+      "nll": 2.542739,
+      "kl_nats": 0.0,
+      "tokens": 16352,
+      "nan_batches": 0
+    },
+    "think_canary": {
+      "ppl": 2.1601,
+      "nll": 0.770132,
+      "kl_nats": 0.0,
+      "tokens": 16352,
+      "nan_batches": 0
+    }
+  },
+  "total_quant_and_audit_sec": 0.02
+}

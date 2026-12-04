@@ -1,0 +1,73 @@
+{
+  "shared_stage1_seconds": 1078.47,
+  "total_suite_seconds": 2579.91,
+  "variants": {
+    "Prog_PA_B10": {
+      "avg_bits": 3.6495,
+      "progressive_gptq": true,
+      "max_locked_fp16_err": 0.0,
+      "dual_gamma": 0.0,
+      "loc_clipping": {
+        "n_items": 48,
+        "n_clipped": 0,
+        "n_prefix_overflow": 0,
+        "clipped_frac": 0.0,
+        "max_raw_len": 397,
+        "max_seqlen": 1024,
+        "eff_tail": 64,
+        "min_tail_keep": 1024
+      },
+      "c4": {
+        "ppl": 20.5862,
+        "kl_nats": 0.204749,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0719,
+        "kl_nats": 0.057562,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 236,
+        "mlp.gate_proj": 32,
+        "mlp.up_proj": 45,
+        "self_attn.k_proj": 38,
+        "self_attn.o_proj": 66,
+        "self_attn.q_proj": 17,
+        "self_attn.v_proj": 120
+      },
+      "selected_count": 554,
+      "sum_l_ctx": 1304.447936475984,
+      "sum_l_ctx_premise": 0.0,
+      "sum_l_ctx_prefix": 0.0,
+      "sum_l_b": 30297.136445,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "progressive_gptq": true,
+        "dual_gamma": 0.0,
+        "dual_prefix_tail_len": 32,
+        "loc_max_seqlen": 1024,
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      }
+    }
+  }
+}

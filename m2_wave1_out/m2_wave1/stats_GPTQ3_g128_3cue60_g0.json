@@ -1,0 +1,16 @@
+{
+  "gpu": "0",
+  "backend": "auto",
+  "kv_cache_dtype": "auto",
+  "max_model_len": 6144,
+  "load_sec": 54.67,
+  "gen_sec": 520.62,
+  "completed": 240,
+  "newly_completed": 240,
+  "planned": 240,
+  "aborted": false,
+  "total_new_tokens": 105645,
+  "tok_per_sec": 202.92,
+  "garble": 0,
+  "resumed": false
+}

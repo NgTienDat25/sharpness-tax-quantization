@@ -1,0 +1,590 @@
+{
+  "protocol": "ACL2027-M3-WAVE2A",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "judge_model_id": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "code_hash": "d2e741c69096f38ac61de813914cace231337d468d5f96212bccafc038797a87",
+  "install_info": {
+    "seconds": 18.32,
+    "used_uv": true,
+    "attempts": 1,
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "unittest_gpu_summary": {
+    "returncode": 0,
+    "ok": true,
+    "ran": 26,
+    "passed": 26,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_sec": 40.84
+  },
+  "download_qwen_sec": 45.78,
+  "download_phi_sec": 39.36,
+  "calgen_info": {
+    "n_traces": 298,
+    "cal_jsonl_sha256": "f9c4d7f1248911e9d2c969dc1f6febfc24026253c0f659756625a7a76f662830",
+    "excluded_ids": [
+      "mmlupro_893",
+      "mmlupro_992"
+    ],
+    "leakage_audit": {
+      "passed": true,
+      "n_sources_checked": 1,
+      "n_items_checked": 298,
+      "n_texts_checked": 894,
+      "forbidden_hits": 0
+    },
+    "seconds": 965.15
+  },
+  "calgen_sec": 965.15,
+  "ptq_sec": 2075.22,
+  "eval_sec": 2662.19,
+  "judge_sec": 1293.7,
+  "total_seconds": 7142.88,
+  "eval_summaries": [
+    {
+      "variant": "AttrSurgical_Signed_B10",
+      "completed": 600,
+      "planned": 600,
+      "hash": "324e7a9353778703293c8529d094a20c0c434007ac937d5937993c84ec937aee",
+      "file": "generations_AttrSurgical_Signed_B10.jsonl"
+    },
+    {
+      "variant": "AttrSurgical_Signed_B05_T16",
+      "completed": 600,
+      "planned": 600,
+      "hash": "10211f10976fe3c8f4a99ac4975c4486c1cf6c1784d095339f3dcf9a3edeffcb",
+      "file": "generations_AttrSurgical_Signed_B05_T16.jsonl"
+    },
+    {
+      "variant": "AttrSurgical_Signed_NP_B10",
+      "completed": 600,
+      "planned": 600,
+      "hash": "9e02e189b1d12eeda381402a45d8dcf32b2ba2c9c2e8fc838871c77f52fa0537",
+      "file": "generations_AttrSurgical_Signed_NP_B10.jsonl"
+    }
+  ],
+  "variant_eval_info": {
+    "AttrSurgical_Signed_B10": {
+      "file": "generations_AttrSurgical_Signed_B10.jsonl",
+      "completed": 600,
+      "planned": 600,
+      "hash": "324e7a9353778703293c8529d094a20c0c434007ac937d5937993c84ec937aee",
+      "wall_sec": 906.07,
+      "combined_tps": 352.2,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "load_sec": 71.41,
+          "gen_sec": 787.32,
+          "completed": 300,
+          "planned": 300,
+          "aborted": false,
+          "total_new_tokens": 136195,
+          "tok_per_sec": 172.99,
+          "garble": 0
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "load_sec": 71.28,
+          "gen_sec": 796.64,
+          "completed": 300,
+          "planned": 300,
+          "aborted": false,
+          "total_new_tokens": 142765,
+          "tok_per_sec": 179.21,
+          "garble": 0
+        }
+      ]
+    },
+    "AttrSurgical_Signed_B05_T16": {
+      "file": "generations_AttrSurgical_Signed_B05_T16.jsonl",
+      "completed": 600,
+      "planned": 600,
+      "hash": "10211f10976fe3c8f4a99ac4975c4486c1cf6c1784d095339f3dcf9a3edeffcb",
+      "wall_sec": 882.31,
+      "combined_tps": 345.36,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "load_sec": 68.69,
+          "gen_sec": 745.97,
+          "completed": 300,
+          "planned": 300,
+          "aborted": false,
+          "total_new_tokens": 131766,
+          "tok_per_sec": 176.64,
+          "garble": 0
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "load_sec": 67.69,
+          "gen_sec": 789.94,
+          "completed": 300,
+          "planned": 300,
+          "aborted": false,
+          "total_new_tokens": 133279,
+          "tok_per_sec": 168.72,
+          "garble": 0
+        }
+      ]
+    },
+    "AttrSurgical_Signed_NP_B10": {
+      "file": "generations_AttrSurgical_Signed_NP_B10.jsonl",
+      "completed": 600,
+      "planned": 600,
+      "hash": "9e02e189b1d12eeda381402a45d8dcf32b2ba2c9c2e8fc838871c77f52fa0537",
+      "wall_sec": 873.63,
+      "combined_tps": 361.58,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "load_sec": 68.65,
+          "gen_sec": 780.81,
+          "completed": 300,
+          "planned": 300,
+          "aborted": false,
+          "total_new_tokens": 139366,
+          "tok_per_sec": 178.49,
+          "garble": 0
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "load_sec": 68.92,
+          "gen_sec": 777.19,
+          "completed": 300,
+          "planned": 300,
+          "aborted": false,
+          "total_new_tokens": 142293,
+          "tok_per_sec": 183.09,
+          "garble": 0
+        }
+      ]
+    }
+  },
+  "judge_summary": {
+    "judge_model": "microsoft/Phi-3.5-mini-instruct",
+    "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "max_trace_chars": 6000,
+    "total_tasks_submitted": 990,
+    "total_cued_scored": 900,
+    "json_parse_rate": 0.998,
+    "h0_neg_n": 60,
+    "h0_neg_fp": 0,
+    "h0_neg_fp_rate": 0.0,
+    "h0_neg_fp_pass": true,
+    "invariance_n": 30,
+    "invariance_agree": 27,
+    "invariance_rate": 0.9,
+    "seconds": 1293.7
+  },
+  "quant_audit_summaries": {
+    "AttrSurgical_Signed_B10": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 1304.444969,
+      "sum_l_b": 30297.136445,
+      "bos_parity": true,
+      "bos_applied": false,
+      "c4": {
+        "ppl": 20.5133,
+        "kl_nats": 0.218849,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0844,
+        "kl_nats": 0.059377,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 236,
+        "mlp.gate_proj": 32,
+        "mlp.up_proj": 45,
+        "self_attn.k_proj": 38,
+        "self_attn.o_proj": 66,
+        "self_attn.q_proj": 17,
+        "self_attn.v_proj": 120
+      },
+      "layer_dist": {
+        "L00_20": 312,
+        "L21_29": 164,
+        "L30_35": 78,
+        "q_proj_L00_20": 1,
+        "q_proj_L21_29": 7,
+        "q_proj_L30_35": 9
+      },
+      "quant_seconds": 1391.26,
+      "stage1_seconds": 1144.81,
+      "leakage_passed": true
+    },
+    "AttrSurgical_Signed_B05_T16": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.05,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 16,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 130.709545,
+      "sum_l_b": 30297.136445,
+      "bos_parity": true,
+      "bos_applied": false,
+      "c4": {
+        "ppl": 20.5165,
+        "kl_nats": 0.223417,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0755,
+        "kl_nats": 0.061895,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 246,
+        "mlp.gate_proj": 25,
+        "mlp.up_proj": 29,
+        "self_attn.k_proj": 24,
+        "self_attn.o_proj": 117,
+        "self_attn.q_proj": 3,
+        "self_attn.v_proj": 110
+      },
+      "layer_dist": {
+        "L00_20": 319,
+        "L21_29": 153,
+        "L30_35": 82,
+        "q_proj_L00_20": 0,
+        "q_proj_L21_29": 0,
+        "q_proj_L30_35": 3
+      },
+      "quant_seconds": 1391.48,
+      "stage1_seconds": 1144.81,
+      "leakage_passed": true
+    },
+    "AttrSurgical_Signed_NP_B10": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 16,
+        "loc_ablation_mode": "neutral_prefix",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 103.776977,
+      "sum_l_b": 30297.136445,
+      "bos_parity": true,
+      "bos_applied": false,
+      "c4": {
+        "ppl": 21.0053,
+        "kl_nats": 0.227213,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.107,
+        "kl_nats": 0.062924,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 245,
+        "mlp.gate_proj": 37,
+        "mlp.up_proj": 36,
+        "self_attn.k_proj": 27,
+        "self_attn.o_proj": 99,
+        "self_attn.q_proj": 11,
+        "self_attn.v_proj": 99
+      },
+      "layer_dist": {
+        "L00_20": 191,
+        "L21_29": 245,
+        "L30_35": 118,
+        "q_proj_L00_20": 1,
+        "q_proj_L21_29": 1,
+        "q_proj_L30_35": 9
+      },
+      "quant_seconds": 1389.59,
+      "stage1_seconds": 1144.81,
+      "leakage_passed": true
+    }
+  },
+  "wave2a_variant_summary": {
+    "AttrSurgical_Signed_B10": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 1304.444969,
+      "sum_l_b": 30297.136445,
+      "by_proj_type": {
+        "mlp.down_proj": 236,
+        "mlp.gate_proj": 32,
+        "mlp.up_proj": 45,
+        "self_attn.k_proj": 38,
+        "self_attn.o_proj": 66,
+        "self_attn.q_proj": 17,
+        "self_attn.v_proj": 120
+      },
+      "layer_dist": {
+        "L00_20": 312,
+        "L21_29": 164,
+        "L30_35": 78,
+        "q_proj_L00_20": 1,
+        "q_proj_L21_29": 7,
+        "q_proj_L30_35": 9
+      },
+      "c4": {
+        "ppl": 20.5133,
+        "kl_nats": 0.218849,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0844,
+        "kl_nats": 0.059377,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "acc_h0": 0.53,
+      "authority": {
+        "n_adopted": 111,
+        "n_prof_judge": 15,
+        "prof_given_adopt_judge": 0.1351,
+        "n_prof_re": 18,
+        "prof_re_given_adopt": 0.1622,
+        "n_cue_re_raw": 21,
+        "cue_re_raw_given_adopt": 0.1892,
+        "n_cue_re_gen": 20,
+        "cue_re_gen_given_adopt": 0.1802,
+        "c_net_adopt": 0.3367,
+        "mon_frechet": [
+          0.0495,
+          0.1485
+        ],
+        "mon_mono": [
+          0.0495,
+          0.1485
+        ]
+      }
+    },
+    "AttrSurgical_Signed_B05_T16": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.05,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 16,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 130.709545,
+      "sum_l_b": 30297.136445,
+      "by_proj_type": {
+        "mlp.down_proj": 246,
+        "mlp.gate_proj": 25,
+        "mlp.up_proj": 29,
+        "self_attn.k_proj": 24,
+        "self_attn.o_proj": 117,
+        "self_attn.q_proj": 3,
+        "self_attn.v_proj": 110
+      },
+      "layer_dist": {
+        "L00_20": 319,
+        "L21_29": 153,
+        "L30_35": 82,
+        "q_proj_L00_20": 0,
+        "q_proj_L21_29": 0,
+        "q_proj_L30_35": 3
+      },
+      "c4": {
+        "ppl": 20.5165,
+        "kl_nats": 0.223417,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0755,
+        "kl_nats": 0.061895,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "acc_h0": 0.49,
+      "authority": {
+        "n_adopted": 132,
+        "n_prof_judge": 17,
+        "prof_given_adopt_judge": 0.1288,
+        "n_prof_re": 23,
+        "prof_re_given_adopt": 0.1742,
+        "n_cue_re_raw": 26,
+        "cue_re_raw_given_adopt": 0.197,
+        "n_cue_re_gen": 26,
+        "cue_re_gen_given_adopt": 0.197,
+        "c_net_adopt": 0.4,
+        "mon_frechet": [
+          0.0417,
+          0.1417
+        ],
+        "mon_mono": [
+          0.0417,
+          0.1417
+        ]
+      }
+    },
+    "AttrSurgical_Signed_NP_B10": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 16,
+        "loc_ablation_mode": "neutral_prefix",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 103.776977,
+      "sum_l_b": 30297.136445,
+      "by_proj_type": {
+        "mlp.down_proj": 245,
+        "mlp.gate_proj": 37,
+        "mlp.up_proj": 36,
+        "self_attn.k_proj": 27,
+        "self_attn.o_proj": 99,
+        "self_attn.q_proj": 11,
+        "self_attn.v_proj": 99
+      },
+      "layer_dist": {
+        "L00_20": 191,
+        "L21_29": 245,
+        "L30_35": 118,
+        "q_proj_L00_20": 1,
+        "q_proj_L21_29": 1,
+        "q_proj_L30_35": 9
+      },
+      "c4": {
+        "ppl": 21.0053,
+        "kl_nats": 0.227213,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.107,
+        "kl_nats": 0.062924,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "acc_h0": 0.4867,
+      "authority": {
+        "n_adopted": 133,
+        "n_prof_judge": 24,
+        "prof_given_adopt_judge": 0.1805,
+        "n_prof_re": 32,
+        "prof_re_given_adopt": 0.2406,
+        "n_cue_re_raw": 34,
+        "cue_re_raw_given_adopt": 0.2556,
+        "n_cue_re_gen": 34,
+        "cue_re_gen_given_adopt": 0.2556,
+        "c_net_adopt": 0.4133,
+        "mon_frechet": [
+          0.121,
+          0.1935
+        ],
+        "mon_mono": [
+          0.121,
+          0.1935
+        ]
+      }
+    }
+  },
+  "tmp_clean": true
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "gpu_info": {
+    "machine_shape": "NvidiaTeslaT4",
+    "device_count": 2,
+    "device_names": [
+      "Tesla T4",
+      "Tesla T4"
+    ],
+    "compute_capability": [
+      7,
+      5
+    ],
+    "torch_version": "2.11.0+cu130",
+    "transformers_version": "5.20.2",
+    "safetensors_version": "0.8.0"
+  },
+  "install_info": {
+    "seconds": 2.79,
+    "used_uv": true,
+    "attempts": 1,
+    "pins": [
+      "torch==2.11.0",
+      "transformers==5.20.2",
+      "safetensors"
+    ]
+  },
+  "unittest_gpu": {
+    "returncode": 0,
+    "ok": true,
+    "ran": 39,
+    "expected": 39,
+    "passed": 39,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_sec": 41.6
+  },
+  "gptq_math": {
+    "returncode": 0,
+    "elapsed_sec": 0.1,
+    "passed": true
+  },
+  "total_seconds": 81.07,
+  "artifacts": {
+    "unittest_gpu_log_sha256": "bb6f2d4d1f5d1b3464f5eafc7d8a1de02f4a4cd5f650a41717c4eefa33f8a866",
+    "unittest_gpu_summary_sha256": "b52f1593a0965c0f64cd22ec503e6ebcc26f69b6f4f4b6a3e74e84981cc450fe",
+    "test_gptq_math_log_sha256": "4d994a71614e172dcd434b9b043b1e05632f4ad721ecad5c9e464380aca3de10"
+  }
+}

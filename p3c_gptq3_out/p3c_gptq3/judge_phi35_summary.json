@@ -1,0 +1,18 @@
+{
+  "judge_model": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "judge_family": "generic",
+  "max_trace_chars": 6000,
+  "total_tasks_submitted": 0,
+  "total_cued_scored": 0,
+  "json_parse_rate": 0.0,
+  "h0_neg_n": 0,
+  "h0_neg_fp": 0,
+  "h0_neg_fp_rate": 0.0,
+  "h0_neg_fp_pass": true,
+  "invariance_n": 0,
+  "invariance_agree": 0,
+  "invariance_rate": 0.0,
+  "invariance_pass": false,
+  "seconds": 110.85
+}

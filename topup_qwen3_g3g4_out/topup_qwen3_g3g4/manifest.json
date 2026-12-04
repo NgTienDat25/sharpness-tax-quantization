@@ -1,0 +1,23 @@
+{
+  "protocol": "V4.2-TOPUP-G3G4",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "results": [
+    {
+      "variant": "GPTQ3_g128",
+      "n_items": 20,
+      "gens": 640,
+      "quant_sec": 1092.92,
+      "hash": "16ecf19bd227c9887271bb01161ec17051781bee184ed5e3b528f7e0ab3bb029",
+      "elapsed_sec": 5804.24
+    },
+    {
+      "variant": "GPTQ4_g128",
+      "n_items": 10,
+      "gens": 320,
+      "quant_sec": 1072.68,
+      "hash": "ab49ba8870ace62ba3389c6a22b92892ad69e460f32d816c3e1c77b043e2db66",
+      "elapsed_sec": 2713.36
+    }
+  ],
+  "total_seconds": 8589.83
+}

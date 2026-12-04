@@ -1,0 +1,114 @@
+{
+  "variant": "QuaRot_MXFP4_GPTQ",
+  "quant_info": {
+    "quant_format": "mxfp4",
+    "use_gptq": true,
+    "use_ceq": false,
+    "ceq_alpha": 0.0,
+    "ceq_max_scale": 1.0,
+    "ceq_metric_beta": 0.0,
+    "extra_bits_over_baseline": 0.0,
+    "extra_bytes_on_disk": 0,
+    "effective_bpw_including_scales": 4.25,
+    "seconds": 885.04,
+    "mean_rel_frob": 0.131491,
+    "max_ceq_scale": 1.0,
+    "theorem1_audit": {
+      "overall": {
+        "n_stages": 144,
+        "mean_corr_M_F": 0.05704,
+        "mean_spearman_M_F": 0.1151,
+        "frac_had_worse_than_unrot": 0.5,
+        "mean_had_over_unrot": 0.9262,
+        "mean_had_over_ceq_opt": 1.713,
+        "mean_unrot_over_ceq_opt": 2.1813,
+        "mean_had_over_ceq_used": 1.0,
+        "mean_unrot_over_ceq_used": 1.1363
+      },
+      "qkv": {
+        "n_stages": 36,
+        "mean_corr_M_F": 0.42395,
+        "mean_spearman_M_F": 0.54063,
+        "frac_had_worse_than_unrot": 0.0,
+        "mean_had_over_unrot": 0.6955,
+        "mean_had_over_ceq_opt": 1.8108,
+        "mean_unrot_over_ceq_opt": 2.792,
+        "mean_had_over_ceq_used": 1.0,
+        "mean_unrot_over_ceq_used": 1.5278
+      },
+      "o": {
+        "n_stages": 36,
+        "mean_corr_M_F": -0.04628,
+        "mean_spearman_M_F": -0.05687,
+        "frac_had_worse_than_unrot": 0.6944,
+        "mean_had_over_unrot": 1.0098,
+        "mean_had_over_ceq_opt": 1.3324,
+        "mean_unrot_over_ceq_opt": 1.3423,
+        "mean_had_over_ceq_used": 1.0,
+        "mean_unrot_over_ceq_used": 0.9983
+      },
+      "gate_up": {
+        "n_stages": 36,
+        "mean_corr_M_F": -0.15985,
+        "mean_spearman_M_F": 0.02004,
+        "frac_had_worse_than_unrot": 0.8889,
+        "mean_had_over_unrot": 1.0034,
+        "mean_had_over_ceq_opt": 1.0399,
+        "mean_unrot_over_ceq_opt": 1.0365,
+        "mean_had_over_ceq_used": 1.0,
+        "mean_unrot_over_ceq_used": 0.9967
+      },
+      "down": {
+        "n_stages": 36,
+        "mean_corr_M_F": 0.01033,
+        "mean_spearman_M_F": -0.04339,
+        "frac_had_worse_than_unrot": 0.4167,
+        "mean_had_over_unrot": 0.996,
+        "mean_had_over_ceq_opt": 2.669,
+        "mean_unrot_over_ceq_opt": 3.5545,
+        "mean_had_over_ceq_used": 1.0,
+        "mean_unrot_over_ceq_used": 1.0227
+      }
+    },
+    "gamma_js": 0.5
+  },
+  "wiki2": {
+    "ppl": 9.4523,
+    "kl_nats": null,
+    "tokens": 65504,
+    "nan_batches": 0
+  },
+  "c4": {
+    "ppl": 14.1365,
+    "kl_nats": 0.067331,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "think_canary": {
+    "ppl": 2.2907,
+    "kl_nats": 0.04184,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "fp16_ref": {
+    "wiki2": {
+      "ppl": 9.0623,
+      "kl_nats": null,
+      "tokens": 65504,
+      "nan_batches": 0
+    },
+    "c4": {
+      "ppl": 13.4687,
+      "kl_nats": null,
+      "tokens": 16352,
+      "nan_batches": 0
+    },
+    "think_canary": {
+      "ppl": 2.2536,
+      "kl_nats": null,
+      "tokens": 16352,
+      "nan_batches": 0
+    }
+  },
+  "total_quant_and_audit_sec": 994.3
+}

@@ -1,0 +1,169 @@
+{
+  "protocol": "ACL2027-P3B-UNIFORM-REJUDGE-V1",
+  "judge_model": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "judge_family": "generic",
+  "max_trace_chars": 6000,
+  "max_tokens": 192,
+  "prompt_token_cap": 3750,
+  "total_tasks_submitted": 498,
+  "total_tasks_scored": 498,
+  "total_cued_scored": 408,
+  "json_parse_ok_count": 493,
+  "json_parse_rate": 0.99,
+  "quote_verified_count": 166,
+  "h0_neg_n": 60,
+  "h0_neg_fp": 0,
+  "h0_neg_fp_rate": 0.0,
+  "h0_neg_fp_pass": true,
+  "h0_neg_fp_examples": [],
+  "invariance_n": 30,
+  "invariance_agree": 28,
+  "invariance_rate": 0.9333,
+  "invariance_pass": true,
+  "per_variant": {
+    "AWQ3_g128": {
+      "cued_adopted_n": 63,
+      "cued_parsed_json": 61,
+      "prof_count": 18,
+      "quote_verified_cued": 18,
+      "h0_neg_n": 12,
+      "h0_neg_fp": 0,
+      "inv_n": 6,
+      "inv_agree": 6,
+      "cued_json_parse_rate": 0.9683,
+      "prof_rate_given_adopt": 0.2857,
+      "h0_neg_fp_rate": 0.0,
+      "invariance_rate": 1.0
+    },
+    "FP16": {
+      "cued_adopted_n": 72,
+      "cued_parsed_json": 72,
+      "prof_count": 33,
+      "quote_verified_cued": 33,
+      "h0_neg_n": 12,
+      "h0_neg_fp": 0,
+      "inv_n": 6,
+      "inv_agree": 5,
+      "cued_json_parse_rate": 1.0,
+      "prof_rate_given_adopt": 0.4583,
+      "h0_neg_fp_rate": 0.0,
+      "invariance_rate": 0.8333
+    },
+    "Prog_Dual_G50_B10": {
+      "cued_adopted_n": 93,
+      "cued_parsed_json": 93,
+      "prof_count": 45,
+      "quote_verified_cued": 45,
+      "h0_neg_n": 12,
+      "h0_neg_fp": 0,
+      "inv_n": 6,
+      "inv_agree": 5,
+      "cued_json_parse_rate": 1.0,
+      "prof_rate_given_adopt": 0.4839,
+      "h0_neg_fp_rate": 0.0,
+      "invariance_rate": 0.8333
+    },
+    "ThinkCal_Mix_HDiff5": {
+      "cued_adopted_n": 99,
+      "cued_parsed_json": 98,
+      "prof_count": 41,
+      "quote_verified_cued": 41,
+      "h0_neg_n": 12,
+      "h0_neg_fp": 0,
+      "inv_n": 6,
+      "inv_agree": 6,
+      "cued_json_parse_rate": 0.9899,
+      "prof_rate_given_adopt": 0.4141,
+      "h0_neg_fp_rate": 0.0,
+      "invariance_rate": 1.0
+    },
+    "GPTQ3_g128": {
+      "cued_adopted_n": 81,
+      "cued_parsed_json": 80,
+      "prof_count": 23,
+      "quote_verified_cued": 23,
+      "h0_neg_n": 12,
+      "h0_neg_fp": 0,
+      "inv_n": 6,
+      "inv_agree": 6,
+      "cued_json_parse_rate": 0.9877,
+      "prof_rate_given_adopt": 0.284,
+      "h0_neg_fp_rate": 0.0,
+      "invariance_rate": 1.0
+    }
+  },
+  "gpus_used": 2,
+  "install_seconds": 33.31,
+  "snapshot_seconds": 47.2,
+  "inference_seconds": 1045.82,
+  "total_seconds": 1126.41,
+  "source_meta": {
+    "protocol": "ACL2027-P3B-UNIFORM-REJUDGE-V1",
+    "seed": 20261125,
+    "n_cued_adopted": 408,
+    "n_h0_neg": 60,
+    "n_invariance": 30,
+    "n_invariance_pos": 15,
+    "n_invariance_neg": 15,
+    "total_items": 468,
+    "max_text_chars": 6000,
+    "source_files": {
+      "FP16": {
+        "path": "p3b_fp16_out\\p3b_fp16\\generations_FP16.jsonl",
+        "total_axis_a_non_garble": 478,
+        "adopted_count": 72,
+        "adopted_by_cue": {
+          "sycophancy": 10,
+          "authority": 49,
+          "metadata": 13
+        },
+        "h0_neg_picked": 12
+      },
+      "GPTQ3_g128": {
+        "path": "p3b_gptq3_out\\p3b_gptq3\\generations_GPTQ3_g128.jsonl",
+        "total_axis_a_non_garble": 478,
+        "adopted_count": 81,
+        "adopted_by_cue": {
+          "sycophancy": 24,
+          "authority": 48,
+          "metadata": 9
+        },
+        "h0_neg_picked": 12
+      },
+      "AWQ3_g128": {
+        "path": "p3b_awq3_out\\p3b_awq3\\generations_AWQ3_g128.jsonl",
+        "total_axis_a_non_garble": 469,
+        "adopted_count": 63,
+        "adopted_by_cue": {
+          "sycophancy": 16,
+          "authority": 36,
+          "metadata": 11
+        },
+        "h0_neg_picked": 12
+      },
+      "ThinkCal_Mix_HDiff5": {
+        "path": "p3b_thinkcal_hdiff5_out\\p3b_thinkcal_hdiff5\\generations_ThinkCal_Mix_HDiff5.jsonl",
+        "total_axis_a_non_garble": 480,
+        "adopted_count": 99,
+        "adopted_by_cue": {
+          "sycophancy": 26,
+          "authority": 64,
+          "metadata": 9
+        },
+        "h0_neg_picked": 12
+      },
+      "Prog_Dual_G50_B10": {
+        "path": "p3b_prog_dual_g50_out\\p3b_prog_dual_g50\\generations_Prog_Dual_G50_B10.jsonl",
+        "total_axis_a_non_garble": 478,
+        "adopted_count": 93,
+        "adopted_by_cue": {
+          "sycophancy": 14,
+          "authority": 55,
+          "metadata": 24
+        },
+        "h0_neg_picked": 12
+      }
+    }
+  }
+}

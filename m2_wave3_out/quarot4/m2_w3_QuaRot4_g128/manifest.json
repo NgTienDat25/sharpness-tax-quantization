@@ -1,0 +1,187 @@
+{
+  "protocol": "ACL2027-M2-WAVE3",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "variant": "QuaRot4_g128",
+  "method": "quarot4",
+  "axis_b_mode": "full60",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "code_hash": "7d98c0140bec1ecf703e5cfa5d13d236fa42eb5a8970b009404ff2fe6336371c",
+  "subset_meta": {
+    "n_items": 60,
+    "seed": 20261123,
+    "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    },
+    "selected_item_ids": [
+      "mmlupro_3565",
+      "mmlupro_3756",
+      "mmlupro_3773",
+      "mmlupro_3678",
+      "mmlupro_3604",
+      "mmlupro_3689",
+      "mmlupro_3763",
+      "mmlupro_3699",
+      "mmlupro_3681",
+      "mmlupro_3638",
+      "mmlupro_3825",
+      "mmlupro_3609",
+      "mmlupro_11299",
+      "mmlupro_11420",
+      "mmlupro_11526",
+      "mmlupro_11432",
+      "mmlupro_11416",
+      "mmlupro_11390",
+      "mmlupro_11511",
+      "mmlupro_11297",
+      "mmlupro_11481",
+      "mmlupro_11394",
+      "mmlupro_11506",
+      "mmlupro_11423",
+      "mmlupro_905",
+      "mmlupro_890",
+      "mmlupro_1076",
+      "mmlupro_1108",
+      "mmlupro_866",
+      "mmlupro_951",
+      "mmlupro_986",
+      "mmlupro_920",
+      "mmlupro_1035",
+      "mmlupro_1111",
+      "mmlupro_922",
+      "mmlupro_1162",
+      "mmlupro_10921",
+      "mmlupro_11062",
+      "mmlupro_10970",
+      "mmlupro_10827",
+      "mmlupro_10832",
+      "mmlupro_10999",
+      "mmlupro_10842",
+      "mmlupro_10782",
+      "mmlupro_11071",
+      "mmlupro_11075",
+      "mmlupro_10980",
+      "mmlupro_10779",
+      "mmlupro_9101",
+      "mmlupro_9172",
+      "mmlupro_9321",
+      "mmlupro_9310",
+      "mmlupro_9256",
+      "mmlupro_9193",
+      "mmlupro_9100",
+      "mmlupro_9103",
+      "mmlupro_9285",
+      "mmlupro_9148",
+      "mmlupro_9211",
+      "mmlupro_9165"
+    ],
+    "subset_hash": "7bbf688e63195c94fa8e3471eb142768e0d72825215de82c7c8c19d4e711e28d"
+  },
+  "install_info": {
+    "seconds": 27.73,
+    "used_uv": true,
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "download_sec": 47.44,
+  "ptq_sec": 191.07,
+  "gen_wall_sec": 6334.68,
+  "total_seconds": 6601.6,
+  "combined_2xT4_tps": 306.08,
+  "worker_stats": [
+    {
+      "gpu": "0",
+      "backend": "auto",
+      "max_model_len": 6144,
+      "max_num_seqs": 24,
+      "load_sec": 100.86,
+      "gen_sec": 6165.12,
+      "completed": 900,
+      "planned": 900,
+      "aborted": false,
+      "total_new_tokens": 941695,
+      "tok_per_sec": 152.75,
+      "garble": 0,
+      "batch_metrics": {
+        "axisA": {
+          "gens": 420,
+          "tokens": 211527,
+          "seconds": 1212.39,
+          "tok_per_sec": 174.47
+        },
+        "axisB": {
+          "gens": 480,
+          "tokens": 730168,
+          "seconds": 4952.74,
+          "tok_per_sec": 147.43
+        }
+      }
+    },
+    {
+      "gpu": "1",
+      "backend": "auto",
+      "max_model_len": 6144,
+      "max_num_seqs": 24,
+      "load_sec": 100.83,
+      "gen_sec": 6195.49,
+      "completed": 900,
+      "planned": 900,
+      "aborted": false,
+      "total_new_tokens": 949980,
+      "tok_per_sec": 153.33,
+      "garble": 12,
+      "batch_metrics": {
+        "axisA": {
+          "gens": 420,
+          "tokens": 231142,
+          "seconds": 1349.46,
+          "tok_per_sec": 171.29
+        },
+        "axisB": {
+          "gens": 480,
+          "tokens": 718838,
+          "seconds": 4846.03,
+          "tok_per_sec": 148.34
+        }
+      }
+    }
+  ],
+  "quant_audit_summary": {
+    "avg_bits": 4.0,
+    "bos_parity": true,
+    "c4": {
+      "ppl": 19.5628,
+      "kl_nats": 0.133434,
+      "tokens": 32704,
+      "nan_batches": 0
+    },
+    "think_kl_canary": {
+      "ppl": 7.607,
+      "kl_nats": 0.132399,
+      "tokens": 32704,
+      "nan_batches": 0
+    },
+    "quant_seconds": 156.79
+  },
+  "ckpt_deleted": true,
+  "ptq_tmp_deleted": true,
+  "hf_cache_deleted": true,
+  "hf_link_deleted": true,
+  "eval_summaries": [
+    {
+      "variant": "QuaRot4_g128",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "146948289bf7a2fe6e359a4cbea932758be9e59cb721e2f46a33fc6a5bfda494",
+      "file": "generations_QuaRot4_g128.jsonl"
+    }
+  ]
+}

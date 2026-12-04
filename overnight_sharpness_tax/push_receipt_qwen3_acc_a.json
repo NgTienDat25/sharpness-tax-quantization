@@ -1,0 +1,19 @@
+{
+  "ref": "/code/bnhmcnh/icml27-sharpness-tax-gate23-qwen3-ceq",
+  "url": "https://www.kaggle.com/code/bnhmcnh/icml27-sharpness-tax-gate23-qwen3-ceq",
+  "version_number": 4,
+  "error": "",
+  "invalid_tags": [],
+  "pushed_at_epoch": 1796298605.5804842,
+  "quota_snapshot": {
+    "acc_key": "acc_a",
+    "owner": "bnhmcnh",
+    "allowed_hours": 30.0,
+    "used_hours": 10.0,
+    "remaining_hours": 20.0,
+    "quota_refresh_time": "2026-12-05 00:00:00",
+    "active_kernels": [],
+    "own_active": [],
+    "foreign_active": []
+  }
+}

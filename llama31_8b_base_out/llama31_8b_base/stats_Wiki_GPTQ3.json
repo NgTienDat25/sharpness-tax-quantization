@@ -1,0 +1,9 @@
+{
+  "load_sec": 116.46,
+  "gen_sec": 3623.24,
+  "completed": 560,
+  "planned": 560,
+  "total_new_tokens": 331845,
+  "tok_per_sec": 91.59,
+  "garble": 19
+}

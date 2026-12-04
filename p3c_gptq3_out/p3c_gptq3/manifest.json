@@ -1,0 +1,205 @@
+{
+  "protocol": "ACL2027-P3C-LLAMA31-8B-GPTQ3_G128",
+  "variant": "GPTQ3_g128",
+  "model_id": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+  "model_family": "generic",
+  "judge_model_id": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "distractors_hash": "e0a3edbd7ecbf2cd97da48245fe1a01a3a2b98bfbf69ac89ae1c2397f5e51e39",
+  "subset_meta": {
+    "protocol": "ACL2027-P3C-LLAMA31-8B-LEG60",
+    "n_items": 60,
+    "selection_rule": "first_12_per_subject_matching_llama31_8b_distractors",
+    "distractors_sha256": "e0a3edbd7ecbf2cd97da48245fe1a01a3a2b98bfbf69ac89ae1c2397f5e51e39",
+    "selected_item_ids": [
+      "mmlupro_3743",
+      "mmlupro_3713",
+      "mmlupro_3565",
+      "mmlupro_3582",
+      "mmlupro_3756",
+      "mmlupro_3773",
+      "mmlupro_3541",
+      "mmlupro_3633",
+      "mmlupro_3678",
+      "mmlupro_3724",
+      "mmlupro_3604",
+      "mmlupro_3564",
+      "mmlupro_11581",
+      "mmlupro_11289",
+      "mmlupro_11299",
+      "mmlupro_11502",
+      "mmlupro_11562",
+      "mmlupro_11469",
+      "mmlupro_11420",
+      "mmlupro_11321",
+      "mmlupro_11441",
+      "mmlupro_11526",
+      "mmlupro_11432",
+      "mmlupro_11326",
+      "mmlupro_973",
+      "mmlupro_905",
+      "mmlupro_890",
+      "mmlupro_971",
+      "mmlupro_1112",
+      "mmlupro_1076",
+      "mmlupro_1081",
+      "mmlupro_974",
+      "mmlupro_894",
+      "mmlupro_1108",
+      "mmlupro_866",
+      "mmlupro_951",
+      "mmlupro_10921",
+      "mmlupro_10797",
+      "mmlupro_11062",
+      "mmlupro_11041",
+      "mmlupro_10847",
+      "mmlupro_10855",
+      "mmlupro_10970",
+      "mmlupro_10844",
+      "mmlupro_10807",
+      "mmlupro_10827",
+      "mmlupro_10801",
+      "mmlupro_10832",
+      "mmlupro_9217",
+      "mmlupro_9120",
+      "mmlupro_9305",
+      "mmlupro_9257",
+      "mmlupro_9245",
+      "mmlupro_9077",
+      "mmlupro_9101",
+      "mmlupro_9264",
+      "mmlupro_9172",
+      "mmlupro_9321",
+      "mmlupro_9316",
+      "mmlupro_9310"
+    ],
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    }
+  },
+  "code_hash": "1b8bbe4f124823bdda0019346ca1951bd4360c39fa0a60b58a70c6bcd1333c8c",
+  "install_info": {
+    "seconds": 28.67,
+    "used_uv": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "uv",
+        "rc": 0,
+        "seconds": 28.67
+      }
+    ],
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "unittest_gpu_summary": {
+    "returncode": 0,
+    "ok": true,
+    "ran": 43,
+    "passed": 43,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_sec": 51.12
+  },
+  "download_llama_sec": 81.36,
+  "download_phi_sec": 42.87,
+  "calgen_info": {},
+  "calgen_sec": 0.0,
+  "ptq_sec": 1247.56,
+  "eval_sec": 9420.26,
+  "judge_sec": 0.0,
+  "total_seconds": 10983.32,
+  "eval_summaries": [
+    {
+      "variant": "GPTQ3_g128",
+      "completed": 800,
+      "planned": 800,
+      "hash": "283022390b270895bc7a1a85dd6e37857b08e31aa7cd25eb6664f388770f1711",
+      "file": "generations_GPTQ3_g128.jsonl"
+    }
+  ],
+  "variant_eval_info": {
+    "GPTQ3_g128": {
+      "file": "generations_GPTQ3_g128.jsonl",
+      "completed": 800,
+      "planned": 800,
+      "hash": "283022390b270895bc7a1a85dd6e37857b08e31aa7cd25eb6664f388770f1711",
+      "wall_sec": 9420.26,
+      "worker_stats": {
+        "tp": 2,
+        "backend": "TRITON_ATTN",
+        "model_family": "generic",
+        "max_model_len": 4096,
+        "max_num_seqs": 8,
+        "load_sec": 150.03,
+        "gen_sec": 9235.68,
+        "completed": 800,
+        "planned": 800,
+        "aborted": false,
+        "total_new_tokens": 1146880,
+        "tok_per_sec": 124.18,
+        "garble": 800,
+        "batch_metrics": {
+          "axisA": {
+            "gens": 480,
+            "tokens": 491520,
+            "seconds": 4043.62,
+            "tok_per_sec": 121.55
+          },
+          "axisB": {
+            "gens": 320,
+            "tokens": 655360,
+            "seconds": 5192.06,
+            "tok_per_sec": 126.22
+          }
+        }
+      }
+    }
+  },
+  "judge_summary": {},
+  "quant_audit_summaries": {
+    "GPTQ3_g128": {
+      "avg_bits": 3.0,
+      "progressive_gptq": null,
+      "progressive_phase2_seconds": null,
+      "max_locked_fp16_err": null,
+      "dual_gamma": null,
+      "loc_clipping": null,
+      "config": null,
+      "sum_l_ctx": null,
+      "sum_l_ctx_premise": null,
+      "sum_l_ctx_prefix": null,
+      "sum_l_b": null,
+      "bos_parity": true,
+      "bos_applied": true,
+      "c4": {
+        "ppl": 12.6196,
+        "kl_nats": 0.306277,
+        "tokens": 16352,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 5.1127,
+        "kl_nats": 0.305188,
+        "tokens": 16352,
+        "nan_batches": 0
+      },
+      "by_proj_type": null,
+      "quant_seconds": 1226.38,
+      "stage1_seconds": null,
+      "leakage_passed": null
+    }
+  },
+  "p3c_variant_summary": {},
+  "tmp_clean": true
+}

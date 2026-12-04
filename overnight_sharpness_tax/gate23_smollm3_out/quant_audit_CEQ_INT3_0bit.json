@@ -1,0 +1,53 @@
+{
+  "variant": "CEQ_INT3_0bit",
+  "quant_info": {
+    "quant_format": "int3",
+    "use_gptq": true,
+    "use_ceq": true,
+    "ceq_alpha": 0.25,
+    "extra_bits_over_baseline": 0.0,
+    "effective_bpw_including_scales": 3.25,
+    "seconds": 873.16,
+    "mean_rel_frob": 0.251729,
+    "max_ceq_scale": 4.0
+  },
+  "wiki2": {
+    "ppl": 10.7555,
+    "kl_nats": null,
+    "tokens": 65504,
+    "nan_batches": 0
+  },
+  "c4": {
+    "ppl": 15.9361,
+    "kl_nats": 0.246811,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "think_canary": {
+    "ppl": 2.4237,
+    "kl_nats": 0.12198,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "fp16_ref": {
+    "wiki2": {
+      "ppl": 9.0623,
+      "kl_nats": null,
+      "tokens": 65504,
+      "nan_batches": 0
+    },
+    "c4": {
+      "ppl": 13.4687,
+      "kl_nats": null,
+      "tokens": 16352,
+      "nan_batches": 0
+    },
+    "think_canary": {
+      "ppl": 2.2964,
+      "kl_nats": null,
+      "tokens": 16352,
+      "nan_batches": 0
+    }
+  },
+  "total_quant_and_audit_sec": 993.49
+}

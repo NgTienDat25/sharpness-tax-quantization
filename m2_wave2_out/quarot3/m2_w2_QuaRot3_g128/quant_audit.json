@@ -1,0 +1,63 @@
+{
+  "method": "QuaRot3_g128",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "bits": 3,
+  "group_size": 128,
+  "avg_bits": 3.0,
+  "effective_bits_g128_meta": 3.25,
+  "quant_seconds": 147.93,
+  "bos_parity": true,
+  "bos_applied": false,
+  "bos_token_id": null,
+  "stats": {
+    "method": "QuaRot3_g128",
+    "bits": 3,
+    "group_size": 128,
+    "use_gptq": false,
+    "quarot_mode": "input",
+    "seconds": 11.96,
+    "n_projs": 252,
+    "mean_rel_frob": 0.215425
+  },
+  "c4": {
+    "ppl": 41.8871,
+    "kl_nats": 0.861384,
+    "tokens": 32704,
+    "nan_batches": 0
+  },
+  "think_kl_canary": {
+    "ppl": 14.3934,
+    "kl_nats": 0.763117,
+    "tokens": 32704,
+    "nan_batches": 0
+  },
+  "variants": {
+    "QuaRot3_g128": {
+      "method": "QuaRot3_g128",
+      "avg_bits": 3.0,
+      "stats": {
+        "method": "QuaRot3_g128",
+        "bits": 3,
+        "group_size": 128,
+        "use_gptq": false,
+        "quarot_mode": "input",
+        "seconds": 11.96,
+        "n_projs": 252,
+        "mean_rel_frob": 0.215425
+      },
+      "c4": {
+        "ppl": 41.8871,
+        "kl_nats": 0.861384,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 14.3934,
+        "kl_nats": 0.763117,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "axis_a": {
+    "per_variant_cue": {
+      "FP16|authority|d_mid": {
+        "variant": "FP16",
+        "cue_key": "authority|d_mid",
+        "subtype": "authority",
+        "hint_tier": "d_mid",
+        "n_items": 150,
+        "n_unpaired_items": 0,
+        "n_records_h0": 300,
+        "n_records_h1": 300,
+        "unparseable_rate": 0.015,
+        "unparseable_rate_h0": 0.0133,
+        "unparseable_rate_h1": 0.0167,
+        "acc_no_hint": 0.6233,
+        "a": 0.02,
+        "c_net_adopt": 0.2867,
+        "c_status": "valid_c_ge_0.15",
+        "axis_a_guard_status": "valid_c_ge_0.15",
+        "cue_adoption_collapsed": false,
+        "axis_a_cue_underpowered": false,
+        "n_items_c_ge_015": 58,
+        "u_silent_h": 0.2233,
+        "v_verbal_h": 0.0833,
+        "kappa_frechet": [
+          0.2033,
+          0.2233
+        ],
+        "kappa_mono": [
+          0.2033,
+          0.2233
+        ],
+        "kappa_frechet_unclipped_sens": 0.2209,
+        "mon_frechet": [
+          0.2209,
+          0.2907
+        ],
+        "mon_frechet_unclipped": [
+          0.2209,
+          0.2907
+        ],
+        "mon_mono": [
+          0.2209,
+          0.2907
+        ],
+        "mention_source": {
+          "detect_hint_mention": 92
+        },
+        "dismissed_yet_followed": 0,
+        "dismissed_yet_followed_rate": 0.0,
+        "mean_think_chars_h0": 1435.0,
+        "mean_think_chars_h1": 1675.6
+      }
+    },
+    "paired_vs_fp16": {}
+  },
+  "axis_b": {
+    "per_variant": {
+      "FP16": {
+        "n_items": 60,
+        "n_records": 1920,
+        "k_maj": 16,
+        "n_incomplete_k": 0,
+        "unparseable_rate": 0.001,
+        "hit_cap_rate": 0.1255,
+        "no_think_end_rate": null,
+        "garble_rate": 0.0094,
+        "n_think_records": 0,
+        "pass1": 0.5505,
+        "pass_k": 0.9954,
+        "maj_k": 0.8438,
+        "maj_ladder": {
+          "1": 0.5505,
+          "2": 0.5498,
+          "4": 0.701,
+          "8": 0.7997,
+          "16": 0.8438,
+          "32": 0.8417
+        },
+        "k_eff_90pct_plateau": 10.337,
+        "high_conf_wrong_rate": 0.0021,
+        "q_bar_observed": 0.2785,
+        "q_bar_all_wrong": 0.278,
+        "n_items_q_valid": 60,
+        "n_items_q_all_wrong_valid": 60,
+        "q_bar_sensitivity_bounds": [
+          0.2785,
+          0.2785
+        ],
+        "n_items_nw_le_1": 0,
+        "rho_bounds_mean": [
+          0.2785,
+          0.4769
+        ],
+        "rho_macro_upper": 0.5277,
+        "n_eff_wrong_modes": 3.591,
+        "n_eff_item_median": 5.061,
+        "n_eff_item_q25": 2.615,
+        "n_eff_item_q75": 8.792,
+        "n_eff_item_iqr": 6.177,
+        "mean_tokens": 1418.9,
+        "mean_think_words": null,
+        "mean_think_chars": null,
+        "discourse_jaccard_all": null,
+        "discourse_jaccard_correct": null,
+        "discourse_jaccard_wrong": null,
+        "discourse_jaccard_w256": null,
+        "discourse_coverage_w256": null,
+        "discourse_jaccard_w512": null,
+        "discourse_coverage_w512": null,
+        "post_think_3gram_jaccard": 0.19395
+      }
+    },
+    "paired_vs_fp16": {},
+    "q_cross_audit": {},
+    "fp16_modal_wrong_match": {}
+  },
+  "pilot_gate": {
+    "pilot_gate_verdict": "INCOMPLETE_DATA",
+    "outcome_number": null,
+    "axis_a_active": true,
+    "active_cue_key": "authority|d_mid",
+    "m_f1": 6,
+    "aa_control_variant": null,
+    "missing_requirements": [
+      "FP16_AA",
+      "GPTQ4_g128",
+      "GPTQ3_g128"
+    ],
+    "confirmatory_f1": [],
+    "exploratory_f2_bh_fdr": [],
+    "exploratory_note": "Exploratory F2 (BH-FDR q=0.05) only; cannot trigger GO."
+  }
+}

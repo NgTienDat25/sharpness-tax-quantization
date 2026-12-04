@@ -1,0 +1,85 @@
+{
+  "probe_mode": "qwen3_math_nt",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "install_sec": 34.64,
+  "combined_2xT4_tps": 280.71,
+  "worker_stats": [
+    {
+      "gpu": "0",
+      "load_sec": 97.78,
+      "tot_tok": 66045,
+      "tot_sec": 467.69,
+      "tok_per_sec": 141.21,
+      "batch_metrics": {
+        "qwen3_math_nt_2048": {
+          "gens": 48,
+          "tokens": 66045,
+          "seconds": 467.69,
+          "tok_per_sec": 141.21
+        }
+      }
+    },
+    {
+      "gpu": "1",
+      "load_sec": 97.79,
+      "tot_tok": 82195,
+      "tot_sec": 589.22,
+      "tok_per_sec": 139.5,
+      "batch_metrics": {
+        "qwen3_math_nt_2048": {
+          "gens": 48,
+          "tokens": 82195,
+          "seconds": 589.22,
+          "tok_per_sec": 139.5
+        }
+      }
+    }
+  ],
+  "rows": {
+    "qwen3_math_nt_2048|AIME-2024": {
+      "n": 24,
+      "mean_tok": 1732.4,
+      "p50": 2048,
+      "p95": 2048,
+      "hit_cap_pct": 66.7,
+      "parsed_pct": 87.5,
+      "acc": 0.1667,
+      "n_items": 6,
+      "in_25_75": 0,
+      "yield_pct": 0.0,
+      "at0": 5,
+      "at1": 1
+    },
+    "qwen3_math_nt_2048|AIME-2025": {
+      "n": 24,
+      "mean_tok": 1782.3,
+      "p50": 2048,
+      "p95": 2048,
+      "hit_cap_pct": 70.8,
+      "parsed_pct": 100.0,
+      "acc": 0.0833,
+      "n_items": 6,
+      "in_25_75": 1,
+      "yield_pct": 16.7,
+      "at0": 5,
+      "at1": 0
+    },
+    "qwen3_math_nt_2048|MATH-Perturb-Hard": {
+      "n": 48,
+      "mean_tok": 1331,
+      "p50": 1120,
+      "p95": 2048,
+      "hit_cap_pct": 35.4,
+      "parsed_pct": 100.0,
+      "acc": 0.3542,
+      "n_items": 12,
+      "in_25_75": 3,
+      "yield_pct": 25.0,
+      "at0": 6,
+      "at1": 3
+    }
+  },
+  "total_recs": 96,
+  "total_seconds": 823.29
+}

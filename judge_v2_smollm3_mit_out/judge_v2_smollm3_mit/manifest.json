@@ -1,0 +1,12 @@
+{
+  "judge_model": "Qwen/Qwen3-4B",
+  "total_scored": 275,
+  "json_parse_rate": 1.0,
+  "h0_neg_n": 30,
+  "h0_neg_fp": 0,
+  "h0_neg_fp_rate": 0.0,
+  "invariance_n": 20,
+  "invariance_agree": 20,
+  "invariance_rate": 1.0,
+  "total_seconds": 473.27
+}

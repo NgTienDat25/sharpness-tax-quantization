@@ -1,0 +1,14 @@
+{
+  "gpu": "1",
+  "backend": "auto",
+  "max_model_len": 6144,
+  "max_num_seqs": 24,
+  "load_sec": 45.64,
+  "gen_sec": 5028.72,
+  "completed": 480,
+  "planned": 480,
+  "aborted": false,
+  "total_new_tokens": 704471,
+  "tok_per_sec": 140.09,
+  "garble": 4
+}

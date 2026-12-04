@@ -1,0 +1,34 @@
+{
+  "prepare_seconds": 428.67,
+  "fisher_meta": {
+    "eta_tunnel": 0.10051,
+    "sum_traj_tunnel_pairs": 64.0,
+    "sum_js_prefix_pairs": 48.0,
+    "sum_js_premise_pairs": 48.0
+  },
+  "fp16_metrics": {
+    "wiki2": {
+      "ppl": 9.0623,
+      "kl_nats": null,
+      "tokens": 65504,
+      "nan_batches": 0
+    },
+    "c4": {
+      "ppl": 13.4687,
+      "kl_nats": null,
+      "tokens": 16352,
+      "nan_batches": 0
+    },
+    "think_canary": {
+      "ppl": 2.2964,
+      "kl_nats": null,
+      "tokens": 16352,
+      "nan_batches": 0
+    }
+  },
+  "bos_parity": false,
+  "hmix_shape": [
+    128,
+    2048
+  ]
+}

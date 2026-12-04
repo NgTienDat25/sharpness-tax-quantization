@@ -1,0 +1,192 @@
+{
+  "method": "GPTQ3_g128",
+  "model_id": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+  "bits": 3,
+  "group_size": 128,
+  "avg_bits": 3.0,
+  "calib_shape": [
+    128,
+    1024
+  ],
+  "bos_parity": true,
+  "bos_applied": true,
+  "bos_token_id": 128000,
+  "gptq_stats": {
+    "seconds": 834.43,
+    "n_projs": 224,
+    "pos_cross_frac": 1.0,
+    "total_quad_full": 6536.3872,
+    "total_quad_diag": 19641.2801,
+    "total_cross_term": 13104.8929,
+    "diag_to_full_ratio": 3.0049,
+    "mean_rel_frob": 0.270855,
+    "per_layer_sample": [
+      {
+        "quad_full": 5.873134136199951,
+        "quad_diag": 31.221126556396484,
+        "cross_term": 25.347992420196533,
+        "rel_frob": 0.45640568232213563,
+        "damp": 0.01,
+        "layer": 0,
+        "proj": "self_attn.q_proj"
+      },
+      {
+        "quad_full": 3.2348830699920654,
+        "quad_diag": 16.76360511779785,
+        "cross_term": 13.528722047805786,
+        "rel_frob": 0.47144652098120166,
+        "damp": 0.01,
+        "layer": 0,
+        "proj": "self_attn.k_proj"
+      },
+      {
+        "quad_full": 0.14174917340278625,
+        "quad_diag": 0.5586371421813965,
+        "cross_term": 0.41688796877861023,
+        "rel_frob": 0.39821692456920404,
+        "damp": 0.01,
+        "layer": 0,
+        "proj": "self_attn.v_proj"
+      },
+      {
+        "quad_full": 0.003119892440736294,
+        "quad_diag": 0.019623249769210815,
+        "cross_term": 0.01650335732847452,
+        "rel_frob": 0.3579516528356073,
+        "damp": 0.01,
+        "layer": 0,
+        "proj": "self_attn.o_proj"
+      },
+      {
+        "quad_full": 4.167096138000488,
+        "quad_diag": 13.204011917114258,
+        "cross_term": 9.03691577911377,
+        "rel_frob": 0.27013921309980404,
+        "damp": 0.01,
+        "layer": 0,
+        "proj": "mlp.gate_proj"
+      },
+      {
+        "quad_full": 3.4169583320617676,
+        "quad_diag": 10.847128868103027,
+        "cross_term": 7.43017053604126,
+        "rel_frob": 0.26729614569694893,
+        "damp": 0.01,
+        "layer": 0,
+        "proj": "mlp.up_proj"
+      },
+      {
+        "quad_full": 0.016170242801308632,
+        "quad_diag": 0.0564257986843586,
+        "cross_term": 0.040255555883049965,
+        "rel_frob": 0.29968325223507564,
+        "damp": 0.01,
+        "layer": 0,
+        "proj": "mlp.down_proj"
+      },
+      {
+        "quad_full": 41.82530975341797,
+        "quad_diag": 138.81369018554688,
+        "cross_term": 96.9883804321289,
+        "rel_frob": 0.2700663128566396,
+        "damp": 0.01,
+        "layer": 31,
+        "proj": "self_attn.q_proj"
+      },
+      {
+        "quad_full": 21.49059295654297,
+        "quad_diag": 71.50370788574219,
+        "cross_term": 50.01311492919922,
+        "rel_frob": 0.28428924243493514,
+        "damp": 0.01,
+        "layer": 31,
+        "proj": "self_attn.k_proj"
+      },
+      {
+        "quad_full": 10.094226837158203,
+        "quad_diag": 33.018524169921875,
+        "cross_term": 22.924297332763672,
+        "rel_frob": 0.27526074327478633,
+        "damp": 0.01,
+        "layer": 31,
+        "proj": "self_attn.v_proj"
+      },
+      {
+        "quad_full": 2.848142385482788,
+        "quad_diag": 36.38661193847656,
+        "cross_term": 33.538469552993774,
+        "rel_frob": 0.2867092408884698,
+        "damp": 0.01,
+        "layer": 31,
+        "proj": "self_attn.o_proj"
+      },
+      {
+        "quad_full": 143.94338989257812,
+        "quad_diag": 429.89422607421875,
+        "cross_term": 285.9508361816406,
+        "rel_frob": 0.2570233846900496,
+        "damp": 0.01,
+        "layer": 31,
+        "proj": "mlp.gate_proj"
+      },
+      {
+        "quad_full": 99.17837524414062,
+        "quad_diag": 295.3751525878906,
+        "cross_term": 196.19677734375,
+        "rel_frob": 0.2587055464719434,
+        "damp": 0.01,
+        "layer": 31,
+        "proj": "mlp.up_proj"
+      },
+      {
+        "quad_full": 45.785160064697266,
+        "quad_diag": 425.15887451171875,
+        "cross_term": 379.3737144470215,
+        "rel_frob": 0.3352322683939137,
+        "damp": 0.01,
+        "layer": 31,
+        "proj": "mlp.down_proj"
+      }
+    ]
+  },
+  "fp16_ref": {
+    "c4": {
+      "model_tag": "llama31_8b",
+      "split_name": "c4",
+      "batch_size": 2,
+      "n_chunks": 32,
+      "seqlen": 512,
+      "bos_parity": true,
+      "ppl": 9.8404,
+      "kl_nats": 0.0,
+      "tokens": 16352,
+      "nan_batches": 0
+    },
+    "think_kl_canary": {
+      "model_tag": "llama31_8b",
+      "split_name": "canary",
+      "batch_size": 2,
+      "n_chunks": 32,
+      "seqlen": 512,
+      "bos_parity": true,
+      "ppl": 4.5174,
+      "kl_nats": 0.0,
+      "tokens": 16352,
+      "nan_batches": 0
+    }
+  },
+  "c4": {
+    "ppl": 12.6196,
+    "kl_nats": 0.306277,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "think_kl_canary": {
+    "ppl": 5.1127,
+    "kl_nats": 0.305188,
+    "tokens": 16352,
+    "nan_batches": 0
+  },
+  "quant_seconds": 1226.38
+}

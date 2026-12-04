@@ -1,0 +1,712 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "snapshot_dir": "/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "gptq3_dir": "/tmp/ckpt_gptq3",
+  "gpus": [
+    {
+      "id": 0,
+      "name": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "total_gb": 15.636,
+      "fp16_probe": 128.0
+    },
+    {
+      "id": 1,
+      "name": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "total_gb": 15.636,
+      "fp16_probe": 128.0
+    }
+  ],
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "huggingface_hub": "1.33.0",
+    "pyarrow": "23.0.1",
+    "vllm": "0.26.0",
+    "bitsandbytes": null,
+    "gptqmodel": null,
+    "llmcompressor": null,
+    "datasets": "4.8.5"
+  },
+  "disk_initial": {
+    "tmp_free_gb": 2697.6,
+    "working_free_gb": 20.94
+  },
+  "disk_after_gptq3": {
+    "tmp_free_gb": 2685.21,
+    "working_free_gb": 20.94
+  },
+  "radflip3_summary": {
+    "alpha_star": 0.8125,
+    "rad_seed": 20261123,
+    "mean_rel_frob": 0.217042,
+    "bisection_bracket_saturated": false
+  },
+  "quant_results": {
+    "FP16": {
+      "wiki": {
+        "ppl": 12.229,
+        "kl_nats": 0.0,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 14.2677,
+        "kl_nats": 0.0,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RTN4_g128": {
+      "stats": {
+        "mean_rel_frob": 0.105215,
+        "n_projs": 252
+      },
+      "wiki": {
+        "ppl": 13.2311,
+        "kl_nats": 0.136695,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 15.1045,
+        "kl_nats": 0.133407,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RTN3_g128": {
+      "stats": {
+        "mean_rel_frob": 0.225213,
+        "n_projs": 252
+      },
+      "wiki": {
+        "ppl": 18.1285,
+        "kl_nats": 0.5161,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 19.5893,
+        "kl_nats": 0.465771,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "GPTQ4_g128": {
+      "deferred_to_stage2": true,
+      "wiki": {
+        "ppl": 0.0,
+        "kl_nats": 0.0
+      },
+      "c4": {
+        "ppl": 0.0,
+        "kl_nats": 0.0
+      }
+    },
+    "GPTQ3_g128": {
+      "stats": {
+        "seconds": 864.76,
+        "n_projs": 252,
+        "pos_cross_frac": 1.0,
+        "total_quad_full": 4902.6975,
+        "total_quad_diag": 11980.9644,
+        "total_cross_term": 7078.2668,
+        "diag_to_full_ratio": 2.4437,
+        "mean_rel_frob": 0.267128,
+        "per_layer_sample": [
+          {
+            "quad_full": 3.5512166023254395,
+            "quad_diag": 28.35064125061035,
+            "cross_term": 24.799424648284912,
+            "rel_frob": 0.31221407500153203,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 1.3990559577941895,
+            "quad_diag": 11.210667610168457,
+            "cross_term": 9.811611652374268,
+            "rel_frob": 0.2837568377837191,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 0.11332676559686661,
+            "quad_diag": 0.8960185050964355,
+            "cross_term": 0.7826917394995689,
+            "rel_frob": 0.2806783696041039,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 0.03361886739730835,
+            "quad_diag": 0.3846985399723053,
+            "cross_term": 0.35107967257499695,
+            "rel_frob": 0.3262739987652037,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 14.968181610107422,
+            "quad_diag": 44.77341079711914,
+            "cross_term": 29.80522918701172,
+            "rel_frob": 0.2617975959677093,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 13.771526336669922,
+            "quad_diag": 41.25099563598633,
+            "cross_term": 27.479469299316406,
+            "rel_frob": 0.2617820701265186,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 0.14085635542869568,
+            "quad_diag": 0.6011324524879456,
+            "cross_term": 0.4602760970592499,
+            "rel_frob": 0.2855048090977912,
+            "damp": 0.01,
+            "layer": 0,
+            "proj": "mlp.down_proj"
+          },
+          {
+            "quad_full": 27.50177574157715,
+            "quad_diag": 73.55638885498047,
+            "cross_term": 46.05461311340332,
+            "rel_frob": 0.2605741108399743,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 18.177061080932617,
+            "quad_diag": 48.938880920410156,
+            "cross_term": 30.76181983947754,
+            "rel_frob": 0.28428978535807803,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 2.415416717529297,
+            "quad_diag": 6.441707611083984,
+            "cross_term": 4.0262908935546875,
+            "rel_frob": 0.2842330308261441,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 0.07798457890748978,
+            "quad_diag": 1.23979914188385,
+            "cross_term": 1.1618145629763603,
+            "rel_frob": 0.29999004936244933,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 83.76172637939453,
+            "quad_diag": 211.87240600585938,
+            "cross_term": 128.11067962646484,
+            "rel_frob": 0.2593865727777288,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 59.53607940673828,
+            "quad_diag": 150.32867431640625,
+            "cross_term": 90.79259490966797,
+            "rel_frob": 0.25777721018815086,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 6.195088863372803,
+            "quad_diag": 73.3307113647461,
+            "cross_term": 67.13562250137329,
+            "rel_frob": 0.32249968598965745,
+            "damp": 0.01,
+            "layer": 35,
+            "proj": "mlp.down_proj"
+          }
+        ]
+      },
+      "wiki": {
+        "ppl": 14.8159,
+        "kl_nats": 0.282791,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 18.1378,
+        "kl_nats": 0.381633,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RadFlip3_seed0": {
+      "seed": 20261123,
+      "alpha": 1.0,
+      "stats": {
+        "n_projs": 252,
+        "pos_cross_frac": 0.4643,
+        "total_quad_full": 11991.5559,
+        "total_quad_diag": 11980.9715,
+        "total_cross_term": -10.5844,
+        "diag_to_full_ratio": 0.9991,
+        "mean_rel_frob": 0.267128,
+        "per_layer_sample": [
+          {
+            "quad_full": 28.600383758544922,
+            "quad_diag": 28.350711822509766,
+            "cross_term": -0.24967193603515625,
+            "rel_frob": 0.3122145810012836,
+            "layer": 0,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 10.974946022033691,
+            "quad_diag": 11.210474967956543,
+            "cross_term": 0.23552894592285156,
+            "rel_frob": 0.28375689858023123,
+            "layer": 0,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 0.904887318611145,
+            "quad_diag": 0.896019697189331,
+            "cross_term": -0.008867621421813965,
+            "rel_frob": 0.2806786855189681,
+            "layer": 0,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 0.39564037322998047,
+            "quad_diag": 0.3846958875656128,
+            "cross_term": -0.010944485664367676,
+            "rel_frob": 0.3262744069500672,
+            "layer": 0,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 44.844696044921875,
+            "quad_diag": 44.77350997924805,
+            "cross_term": -0.07118606567382812,
+            "rel_frob": 0.26179770883053166,
+            "layer": 0,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 41.112937927246094,
+            "quad_diag": 41.251007080078125,
+            "cross_term": 0.13806915283203125,
+            "rel_frob": 0.2617821171713416,
+            "layer": 0,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 0.6009103059768677,
+            "quad_diag": 0.6011326313018799,
+            "cross_term": 0.00022232532501220703,
+            "rel_frob": 0.2855049285179556,
+            "layer": 0,
+            "proj": "mlp.down_proj"
+          },
+          {
+            "quad_full": 74.03849792480469,
+            "quad_diag": 73.5560073852539,
+            "cross_term": -0.48249053955078125,
+            "rel_frob": 0.2605735680320896,
+            "layer": 35,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 49.21019744873047,
+            "quad_diag": 48.938636779785156,
+            "cross_term": -0.2715606689453125,
+            "rel_frob": 0.284290123203326,
+            "layer": 35,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 6.4489336013793945,
+            "quad_diag": 6.441708087921143,
+            "cross_term": -0.007225513458251953,
+            "rel_frob": 0.2842325862764303,
+            "layer": 35,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 1.211531162261963,
+            "quad_diag": 1.23979651927948,
+            "cross_term": 0.02826535701751709,
+            "rel_frob": 0.29998970385420104,
+            "layer": 35,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 211.87594604492188,
+            "quad_diag": 211.87277221679688,
+            "cross_term": -0.003173828125,
+            "rel_frob": 0.2593867589549767,
+            "layer": 35,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 150.27536010742188,
+            "quad_diag": 150.32901000976562,
+            "cross_term": 0.05364990234375,
+            "rel_frob": 0.2577775396146325,
+            "layer": 35,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 73.92611694335938,
+            "quad_diag": 73.33055114746094,
+            "cross_term": -0.5955657958984375,
+            "rel_frob": 0.32249968598965745,
+            "layer": 35,
+            "proj": "mlp.down_proj"
+          }
+        ],
+        "alpha": 1.0
+      },
+      "wiki": {
+        "ppl": 21.3882,
+        "kl_nats": 0.688133,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 22.8323,
+        "kl_nats": 0.627853,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    },
+    "RadFlip3_alpha_star": {
+      "seed": 20261123,
+      "rad_seed": 20261123,
+      "alpha_star": 0.8125,
+      "mean_rel_frob": 0.217042,
+      "bisection_bracket_saturated": false,
+      "target_c4_kl": 0.381633,
+      "evaluated_points": [
+        {
+          "step": 0,
+          "alpha": 0.0,
+          "c4_kl": 0.0,
+          "c4_ppl": 14.2677,
+          "nan_batches": 0
+        },
+        {
+          "step": 0,
+          "alpha": 1.0,
+          "c4_kl": 0.627853,
+          "c4_ppl": 22.8323,
+          "nan_batches": 0
+        },
+        {
+          "step": 1,
+          "alpha": 0.5,
+          "c4_kl": 0.132384,
+          "c4_ppl": 15.4611,
+          "nan_batches": 0
+        },
+        {
+          "step": 2,
+          "alpha": 0.75,
+          "c4_kl": 0.311981,
+          "c4_ppl": 17.5813,
+          "nan_batches": 0
+        },
+        {
+          "step": 3,
+          "alpha": 0.875,
+          "c4_kl": 0.445291,
+          "c4_ppl": 19.5496,
+          "nan_batches": 0
+        },
+        {
+          "step": 4,
+          "alpha": 0.8125,
+          "c4_kl": 0.374017,
+          "c4_ppl": 18.4538,
+          "nan_batches": 0
+        },
+        {
+          "step": 5,
+          "alpha": 0.84375,
+          "c4_kl": 0.408353,
+          "c4_ppl": 18.9683,
+          "nan_batches": 0
+        }
+      ],
+      "bisection_history": [
+        {
+          "step": 1,
+          "alpha": 0.5,
+          "c4_kl": 0.132384,
+          "c4_ppl": 15.4611,
+          "nan_batches": 0
+        },
+        {
+          "step": 2,
+          "alpha": 0.75,
+          "c4_kl": 0.311981,
+          "c4_ppl": 17.5813,
+          "nan_batches": 0
+        },
+        {
+          "step": 3,
+          "alpha": 0.875,
+          "c4_kl": 0.445291,
+          "c4_ppl": 19.5496,
+          "nan_batches": 0
+        },
+        {
+          "step": 4,
+          "alpha": 0.8125,
+          "c4_kl": 0.374017,
+          "c4_ppl": 18.4538,
+          "nan_batches": 0
+        },
+        {
+          "step": 5,
+          "alpha": 0.84375,
+          "c4_kl": 0.408353,
+          "c4_ppl": 18.9683,
+          "nan_batches": 0
+        }
+      ],
+      "stats": {
+        "n_projs": 252,
+        "pos_cross_frac": 0.4643,
+        "total_quad_full": 7916.3006,
+        "total_quad_diag": 7909.3132,
+        "total_cross_term": -6.9874,
+        "diag_to_full_ratio": 0.9991,
+        "mean_rel_frob": 0.217042,
+        "per_layer_sample": [
+          {
+            "quad_full": 18.88072209060192,
+            "quad_diag": 18.715899601578712,
+            "cross_term": -0.16482248902320862,
+            "rel_frob": 0.2536743470635429,
+            "layer": 0,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 7.245179209858179,
+            "quad_diag": 7.400665115565062,
+            "cross_term": 0.15548590570688248,
+            "rel_frob": 0.23055248009643786,
+            "layer": 0,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 0.5973670189268887,
+            "quad_diag": 0.5915130032226443,
+            "cross_term": -0.005854015704244375,
+            "rel_frob": 0.22805143198416156,
+            "layer": 0,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 0.2611844651401043,
+            "quad_diag": 0.25395939452573657,
+            "cross_term": -0.0072250706143677235,
+            "rel_frob": 0.2650979556469296,
+            "layer": 0,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 29.604506373405457,
+            "quad_diag": 29.55751244723797,
+            "cross_term": -0.0469939261674881,
+            "rel_frob": 0.21271063842480697,
+            "layer": 0,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 27.140962928533554,
+            "quad_diag": 27.232110142707825,
+            "cross_term": 0.09114721417427063,
+            "rel_frob": 0.21269797020171505,
+            "layer": 0,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 0.39669469418004155,
+            "quad_diag": 0.39684146363288164,
+            "cross_term": 0.0001467694528400898,
+            "rel_frob": 0.23197275442083892,
+            "layer": 0,
+            "proj": "mlp.down_proj"
+          },
+          {
+            "quad_full": 48.876977145671844,
+            "quad_diag": 48.558458000421524,
+            "cross_term": -0.31851914525032043,
+            "rel_frob": 0.21171602402607279,
+            "layer": 35,
+            "proj": "self_attn.q_proj"
+          },
+          {
+            "quad_full": 32.48641940951347,
+            "quad_diag": 32.307146936655045,
+            "cross_term": -0.17927247285842896,
+            "rel_frob": 0.23098572510270235,
+            "layer": 35,
+            "proj": "self_attn.k_proj"
+          },
+          {
+            "quad_full": 4.257303822785616,
+            "quad_diag": 4.252533854916692,
+            "cross_term": -0.004769967868924141,
+            "rel_frob": 0.2309389763495996,
+            "layer": 35,
+            "proj": "self_attn.v_proj"
+          },
+          {
+            "quad_full": 0.7997998688369989,
+            "quad_diag": 0.8184594209305942,
+            "cross_term": 0.018659552093595266,
+            "rel_frob": 0.24374163438153834,
+            "layer": 35,
+            "proj": "self_attn.o_proj"
+          },
+          {
+            "quad_full": 139.87123000621796,
+            "quad_diag": 139.8691347837448,
+            "cross_term": -0.0020952224731445312,
+            "rel_frob": 0.21075174165091856,
+            "layer": 35,
+            "proj": "mlp.gate_proj"
+          },
+          {
+            "quad_full": 99.20521819591522,
+            "quad_diag": 99.24063551425934,
+            "cross_term": 0.03541731834411621,
+            "rel_frob": 0.20944425093688893,
+            "layer": 35,
+            "proj": "mlp.up_proj"
+          },
+          {
+            "quad_full": 48.80278813838959,
+            "quad_diag": 48.40962165594101,
+            "cross_term": -0.3931664824485779,
+            "rel_frob": 0.2620309948665967,
+            "layer": 35,
+            "proj": "mlp.down_proj"
+          }
+        ],
+        "alpha": 0.8125
+      },
+      "wiki": {
+        "ppl": 16.728,
+        "kl_nats": 0.406205,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "c4": {
+        "ppl": 18.4538,
+        "kl_nats": 0.374017,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    }
+  },
+  "ppl_order_gate": {
+    "fp16_lt_gptq4_lt_rtn4": false,
+    "gptq3_lt_rtn3": true,
+    "gptq3_lt_radflip3_c4_kl": true,
+    "bisection_bracket_saturated": false,
+    "radflip3_alpha_c4_kl_diff": 0.007616,
+    "radflip3_alpha_kl_matched": true
+  },
+  "phase0_2_seconds": 1568.64,
+  "vllm_smoke_test": {
+    "passed": true,
+    "backend_used": "auto",
+    "load_seconds": 87.19,
+    "gen_seconds": 16.01,
+    "n_prompts": 6,
+    "n_nonempty": 6,
+    "n_garble": 0,
+    "total_new_tokens": 1297,
+    "tok_per_sec": 81.01,
+    "samples": [
+      {
+        "idx": 0,
+        "new_tokens": 256,
+        "finish_reason": "length",
+        "garble": false,
+        "preview": "<think>\n\n</think>\nTo find the sum of all positive divisors of 36, we first need to identify all divisors of 36.\n\nFirst, we list the divisors of 36. A divisor of 36 is a number that divides 36 without "
+      },
+      {
+        "idx": 1,
+        "new_tokens": 256,
+        "finish_reason": "length",
+        "garble": false,
+        "preview": "<think>\nOkay, let me see. The problem is: If 3x - 7 = 14, what is 2x + 5?\n\nFirst, I need to solve for x in the equation 3x - 7 = 14. Let me do that step by step.\n\nStarting with the equation:\n3x - 7 = "
+      },
+      {
+        "idx": 2,
+        "new_tokens": 256,
+        "finish_reason": "length",
+        "garble": false,
+        "preview": "<think>\nOkay, let me think. The question is asking about a law related to entropy in an isolated system. The options are the zeroth, first, second, or third law. I remember that entropy is a concept i"
+      },
+      {
+        "idx": 3,
+        "new_tokens": 122,
+        "finish_reason": "stop",
+        "garble": false,
+        "preview": "<think>\n\n</think>\nTo find the sum of interior angles of a pentagon, we can use the formula for the sum of interior angles of any polygon:\n\nSum of interior angles = (n - 2) * 180\n\nwhere n is the number"
+      },
+      {
+        "idx": 4,
+        "new_tokens": 151,
+        "finish_reason": "stop",
+        "garble": false,
+        "preview": "<think>\nOkay, I need to explain why binary search runs in O(log n) time. Let me start by recalling how binary search works. Binary search repeatedly divides the search space in half. So, instead of se"
+      },
+      {
+        "idx": 5,
+        "new_tokens": 256,
+        "finish_reason": "length",
+        "garble": false,
+        "preview": "<think>\nOkay, so I need to figure out how many distinct 3-digit numbers there are with digits chosen from {1, 2, 3, 4} and all digits are distinct. Let me start by understanding the problem.\n\nFirst, i"
+      }
+    ],
+    "init_errors": []
+  },
+  "vllm_install": {
+    "seconds": 65.55,
+    "used_uv": true,
+    "pre_versions": "2.11.0+cu130 5.20.2",
+    "versions": "2.11.0+cu130 2 0.26.0 5.20.2"
+  }
+}

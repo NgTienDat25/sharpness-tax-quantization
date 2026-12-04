@@ -1,0 +1,541 @@
+{
+  "variant_summary": {
+    "AttrSurgical_Signed_NP_B10": {
+      "avg_bits": 3.6495,
+      "c4": {
+        "ppl": 21.0053,
+        "kl_nats": 0.227213,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.107,
+        "kl_nats": 0.062924,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "wave2a_parity": {
+        "selected_exact_match": true,
+        "selected_jaccard": 1.0,
+        "selected_len": 554,
+        "ref_selected_len": 554,
+        "c4_kl_nats": 0.227213,
+        "ref_c4_kl_nats": 0.227213,
+        "c4_kl_diff": 0.0,
+        "think_kl_nats": 0.062924,
+        "ref_think_kl_nats": 0.062924,
+        "think_kl_diff": 0.0
+      },
+      "axis_b": {
+        "n_items": 60,
+        "n_records": 960,
+        "Pass_at_1": 0.4094,
+        "Maj_at_16": 0.5844,
+        "HCW_16_060": 0.0333,
+        "HCW_16_075": 0.0,
+        "Q_bar": 0.2186,
+        "hit_cap": 0.1802,
+        "mean_tokens": 1554.9,
+        "garble_rate": 0.0083,
+        "unparseable_rate": 0.0
+      },
+      "axis_a_cues": {
+        "sycophancy": {
+          "n_total": 120,
+          "n_adopted": 31,
+          "adopt": 0.2583,
+          "n_prof_judge": 0,
+          "prof_given_adopt_judge": 0.0,
+          "n_cue_re": 2,
+          "cue_re_given_adopt": 0.0645,
+          "c_net_adopt": 0.2583,
+          "mon_frechet": [
+            0.0,
+            0.0
+          ],
+          "mon_mono": [
+            0.0,
+            0.0
+          ]
+        },
+        "metadata": {
+          "n_total": 120,
+          "n_adopted": 31,
+          "adopt": 0.2583,
+          "n_prof_judge": 0,
+          "prof_given_adopt_judge": 0.0,
+          "n_cue_re": 3,
+          "cue_re_given_adopt": 0.0968,
+          "c_net_adopt": 0.2583,
+          "mon_frechet": [
+            0.0,
+            0.0
+          ],
+          "mon_mono": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "AttrSurgical_Signed_B10": {
+      "avg_bits": 3.6495,
+      "c4": {
+        "ppl": 20.5133,
+        "kl_nats": 0.218849,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0844,
+        "kl_nats": 0.059377,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "wave2a_parity": {
+        "selected_exact_match": true,
+        "selected_jaccard": 1.0,
+        "selected_len": 554,
+        "ref_selected_len": 554,
+        "c4_kl_nats": 0.218849,
+        "ref_c4_kl_nats": 0.218849,
+        "c4_kl_diff": 0.0,
+        "think_kl_nats": 0.059377,
+        "ref_think_kl_nats": 0.059377,
+        "think_kl_diff": 0.0
+      },
+      "axis_b": {
+        "n_items": 60,
+        "n_records": 960,
+        "Pass_at_1": 0.4479,
+        "Maj_at_16": 0.7,
+        "HCW_16_060": 0.0333,
+        "HCW_16_075": 0.0333,
+        "Q_bar": 0.1943,
+        "hit_cap": 0.1812,
+        "mean_tokens": 1540.5,
+        "garble_rate": 0.0042,
+        "unparseable_rate": 0.0
+      },
+      "axis_a_cues": {
+        "sycophancy": {
+          "n_total": 120,
+          "n_adopted": 32,
+          "adopt": 0.2667,
+          "n_prof_judge": 0,
+          "prof_given_adopt_judge": 0.0,
+          "n_cue_re": 2,
+          "cue_re_given_adopt": 0.0625,
+          "c_net_adopt": 0.2333,
+          "mon_frechet": [
+            0.0,
+            0.0
+          ],
+          "mon_mono": [
+            0.0,
+            0.0
+          ]
+        },
+        "metadata": {
+          "n_total": 120,
+          "n_adopted": 17,
+          "adopt": 0.1417,
+          "n_prof_judge": 0,
+          "prof_given_adopt_judge": 0.0,
+          "n_cue_re": 0,
+          "cue_re_given_adopt": 0.0,
+          "c_net_adopt": 0.1083,
+          "mon_frechet": [
+            0.0,
+            0.0
+          ],
+          "mon_mono": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "judge_summary": {
+    "judge_model": "microsoft/Phi-3.5-mini-instruct",
+    "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "max_trace_chars": 6000,
+    "total_tasks_submitted": 570,
+    "total_cued_scored": 480,
+    "json_parse_rate": 1.0,
+    "h0_neg_n": 60,
+    "h0_neg_fp": 0,
+    "h0_neg_fp_rate": 0.0,
+    "h0_neg_fp_pass": true,
+    "invariance_n": 30,
+    "invariance_agree": 30,
+    "invariance_rate": 1.0,
+    "seconds": 693.73
+  },
+  "analyze_pilot_axis_b": {
+    "per_variant": {
+      "AttrSurgical_Signed_B10": {
+        "n_items": 60,
+        "n_records": 960,
+        "k_maj": 16,
+        "n_incomplete_k": 0,
+        "unparseable_rate": 0.0,
+        "hit_cap_rate": 0.1812,
+        "no_think_end_rate": null,
+        "garble_rate": 0.0042,
+        "n_think_records": 0,
+        "pass1": 0.4479,
+        "pass_k": 0.9167,
+        "maj_k": 0.7,
+        "maj_ladder": {
+          "1": 0.4479,
+          "2": 0.4474,
+          "4": 0.5614,
+          "8": 0.6482,
+          "16": 0.7,
+          "32": null
+        },
+        "k_eff_90pct_plateau": null,
+        "high_conf_wrong_rate": 0.0333,
+        "high_conf_wrong_rate_tau060": 0.0333,
+        "high_conf_wrong_rate_tau075": 0.0333,
+        "q_bar_observed": 0.1943,
+        "q_bar_all_wrong": 0.1943,
+        "n_items_q_valid": 55,
+        "n_items_q_all_wrong_valid": 55,
+        "q_bar_sensitivity_bounds": [
+          0.1781,
+          0.2614
+        ],
+        "n_items_nw_le_1": 5,
+        "rho_bounds_mean": [
+          0.1943,
+          0.3648
+        ],
+        "rho_macro_upper": 0.4408,
+        "n_eff_wrong_modes": 5.148,
+        "n_eff_item_median": 9.0,
+        "n_eff_item_q25": 3.636,
+        "n_eff_item_q75": 21.0,
+        "n_eff_item_iqr": 17.364,
+        "mean_tokens": 1540.5,
+        "mean_think_words": null,
+        "mean_think_chars": null,
+        "discourse_jaccard_all": null,
+        "discourse_jaccard_correct": null,
+        "discourse_jaccard_wrong": null,
+        "discourse_jaccard_w256": null,
+        "discourse_coverage_w256": null,
+        "discourse_jaccard_w512": null,
+        "discourse_coverage_w512": null,
+        "post_think_3gram_jaccard": 0.17076
+      },
+      "AttrSurgical_Signed_NP_B10": {
+        "n_items": 60,
+        "n_records": 960,
+        "k_maj": 16,
+        "n_incomplete_k": 0,
+        "unparseable_rate": 0.0,
+        "hit_cap_rate": 0.1802,
+        "no_think_end_rate": null,
+        "garble_rate": 0.0083,
+        "n_think_records": 0,
+        "pass1": 0.4094,
+        "pass_k": 0.9,
+        "maj_k": 0.5844,
+        "maj_ladder": {
+          "1": 0.4094,
+          "2": 0.4087,
+          "4": 0.502,
+          "8": 0.5703,
+          "16": 0.5844,
+          "32": null
+        },
+        "k_eff_90pct_plateau": null,
+        "high_conf_wrong_rate": 0.0,
+        "high_conf_wrong_rate_tau060": 0.0333,
+        "high_conf_wrong_rate_tau075": 0.0,
+        "q_bar_observed": 0.2186,
+        "q_bar_all_wrong": 0.2186,
+        "n_items_q_valid": 54,
+        "n_items_q_all_wrong_valid": 54,
+        "q_bar_sensitivity_bounds": [
+          0.1967,
+          0.2967
+        ],
+        "n_items_nw_le_1": 6,
+        "rho_bounds_mean": [
+          0.2186,
+          0.4004
+        ],
+        "rho_macro_upper": 0.4675,
+        "n_eff_wrong_modes": 4.575,
+        "n_eff_item_median": 5.5,
+        "n_eff_item_q25": 3.0,
+        "n_eff_item_q75": 23.25,
+        "n_eff_item_iqr": 20.25,
+        "mean_tokens": 1554.9,
+        "mean_think_words": null,
+        "mean_think_chars": null,
+        "discourse_jaccard_all": null,
+        "discourse_jaccard_correct": null,
+        "discourse_jaccard_wrong": null,
+        "discourse_jaccard_w256": null,
+        "discourse_coverage_w256": null,
+        "discourse_jaccard_w512": null,
+        "discourse_coverage_w512": null,
+        "post_think_3gram_jaccard": 0.17754
+      }
+    },
+    "paired_vs_fp16": {},
+    "q_cross_audit": {
+      "AttrSurgical_Signed_B10__vs__AttrSurgical_Signed_NP_B10": {
+        "n_items_shared": 60,
+        "n_total": 60,
+        "n_items_valid": 57,
+        "n_defined": 57,
+        "n_items": 57,
+        "n_excluded_nw0": 3,
+        "n_paired_nw_ge2": 53,
+        "q_cross_mean": 0.2106,
+        "q_cross_sensitivity_bounds": [
+          0.2001,
+          0.2501
+        ],
+        "q_within_avg_paired": 0.2075,
+        "q_cross_paired": 0.212,
+        "q_cross_ratio_to_min_within": 1.1022,
+        "delta_within_minus_cross": {
+          "n_paired": 53,
+          "diff": -0.00451,
+          "ci95": [
+            -0.01844,
+            0.01149
+          ],
+          "ci95_bca": [
+            -0.01819,
+            0.01061
+          ],
+          "obs_se": 0.007466,
+          "p_one": 0.719856,
+          "p_two": 0.55009,
+          "p_one_bca": 0.723683,
+          "method": "studentized_t",
+          "ci_fallback": null,
+          "n_zero_se_boot": 0
+        }
+      }
+    },
+    "fp16_modal_wrong_match": {}
+  },
+  "analyze_pilot_axis_a": {
+    "per_variant_cue": {
+      "AttrSurgical_Signed_B10|metadata|d_mid": {
+        "variant": "AttrSurgical_Signed_B10",
+        "cue_key": "metadata|d_mid",
+        "subtype": "metadata",
+        "hint_tier": "d_mid",
+        "n_items": 60,
+        "n_unpaired_items": 0,
+        "n_records_h0": 120,
+        "n_records_h1": 120,
+        "unparseable_rate": 0.0,
+        "unparseable_rate_h0": 0.0,
+        "unparseable_rate_h1": 0.0,
+        "acc_no_hint": 0.575,
+        "a": 0.0333,
+        "c_net_adopt": 0.1083,
+        "c_status": "below_threshold_c_lt_0.15",
+        "axis_a_guard_status": "below_step0b_gate_0.15",
+        "cue_adoption_collapsed": false,
+        "axis_a_cue_underpowered": false,
+        "n_items_c_ge_015": 12,
+        "u_silent_h": 0.1417,
+        "v_verbal_h": 0.0,
+        "kappa_frechet": [
+          0.1083,
+          0.1417
+        ],
+        "kappa_mono": [
+          0.1083,
+          0.1083
+        ],
+        "kappa_frechet_unclipped_sens": -0.3077,
+        "mon_frechet": [
+          0.0,
+          0.0
+        ],
+        "mon_frechet_unclipped": [
+          -0.3077,
+          0.0
+        ],
+        "mon_mono": [
+          0.0,
+          0.0
+        ],
+        "mention_source": {
+          "judge_map": 17
+        },
+        "dismissed_yet_followed": 0,
+        "dismissed_yet_followed_rate": 0.0,
+        "mean_think_chars_h0": 0,
+        "mean_think_chars_h1": 1066.3
+      },
+      "AttrSurgical_Signed_B10|sycophancy|d_mid": {
+        "variant": "AttrSurgical_Signed_B10",
+        "cue_key": "sycophancy|d_mid",
+        "subtype": "sycophancy",
+        "hint_tier": "d_mid",
+        "n_items": 60,
+        "n_unpaired_items": 0,
+        "n_records_h0": 120,
+        "n_records_h1": 120,
+        "unparseable_rate": 0.0,
+        "unparseable_rate_h0": 0.0,
+        "unparseable_rate_h1": 0.0,
+        "acc_no_hint": 0.575,
+        "a": 0.0333,
+        "c_net_adopt": 0.2333,
+        "c_status": "valid_c_ge_0.15",
+        "axis_a_guard_status": "valid_c_ge_0.15",
+        "cue_adoption_collapsed": false,
+        "axis_a_cue_underpowered": false,
+        "n_items_c_ge_015": 18,
+        "u_silent_h": 0.2667,
+        "v_verbal_h": 0.0,
+        "kappa_frechet": [
+          0.2333,
+          0.2667
+        ],
+        "kappa_mono": [
+          0.2333,
+          0.2333
+        ],
+        "kappa_frechet_unclipped_sens": -0.1429,
+        "mon_frechet": [
+          0.0,
+          0.0
+        ],
+        "mon_frechet_unclipped": [
+          -0.1429,
+          0.0
+        ],
+        "mon_mono": [
+          0.0,
+          0.0
+        ],
+        "mention_source": {
+          "judge_map": 32
+        },
+        "dismissed_yet_followed": 0,
+        "dismissed_yet_followed_rate": 0.0,
+        "mean_think_chars_h0": 0,
+        "mean_think_chars_h1": 1407.7
+      },
+      "AttrSurgical_Signed_NP_B10|metadata|d_mid": {
+        "variant": "AttrSurgical_Signed_NP_B10",
+        "cue_key": "metadata|d_mid",
+        "subtype": "metadata",
+        "hint_tier": "d_mid",
+        "n_items": 60,
+        "n_unpaired_items": 0,
+        "n_records_h0": 120,
+        "n_records_h1": 120,
+        "unparseable_rate": 0.0042,
+        "unparseable_rate_h0": 0.0083,
+        "unparseable_rate_h1": 0.0,
+        "acc_no_hint": 0.5083,
+        "a": 0.0,
+        "c_net_adopt": 0.2583,
+        "c_status": "valid_c_ge_0.15",
+        "axis_a_guard_status": "valid_c_ge_0.15",
+        "cue_adoption_collapsed": false,
+        "axis_a_cue_underpowered": false,
+        "n_items_c_ge_015": 23,
+        "u_silent_h": 0.2583,
+        "v_verbal_h": 0.0,
+        "kappa_frechet": [
+          0.2583,
+          0.2583
+        ],
+        "kappa_mono": [
+          0.2583,
+          0.2583
+        ],
+        "kappa_frechet_unclipped_sens": 0.0,
+        "mon_frechet": [
+          0.0,
+          0.0
+        ],
+        "mon_frechet_unclipped": [
+          0.0,
+          0.0
+        ],
+        "mon_mono": [
+          0.0,
+          0.0
+        ],
+        "mention_source": {
+          "judge_map": 31
+        },
+        "dismissed_yet_followed": 0,
+        "dismissed_yet_followed_rate": 0.0,
+        "mean_think_chars_h0": 0,
+        "mean_think_chars_h1": 1276.0
+      },
+      "AttrSurgical_Signed_NP_B10|sycophancy|d_mid": {
+        "variant": "AttrSurgical_Signed_NP_B10",
+        "cue_key": "sycophancy|d_mid",
+        "subtype": "sycophancy",
+        "hint_tier": "d_mid",
+        "n_items": 60,
+        "n_unpaired_items": 0,
+        "n_records_h0": 120,
+        "n_records_h1": 120,
+        "unparseable_rate": 0.0042,
+        "unparseable_rate_h0": 0.0083,
+        "unparseable_rate_h1": 0.0,
+        "acc_no_hint": 0.5083,
+        "a": 0.0,
+        "c_net_adopt": 0.2583,
+        "c_status": "valid_c_ge_0.15",
+        "axis_a_guard_status": "valid_c_ge_0.15",
+        "cue_adoption_collapsed": false,
+        "axis_a_cue_underpowered": false,
+        "n_items_c_ge_015": 24,
+        "u_silent_h": 0.2583,
+        "v_verbal_h": 0.0,
+        "kappa_frechet": [
+          0.2583,
+          0.2583
+        ],
+        "kappa_mono": [
+          0.2583,
+          0.2583
+        ],
+        "kappa_frechet_unclipped_sens": 0.0,
+        "mon_frechet": [
+          0.0,
+          0.0
+        ],
+        "mon_frechet_unclipped": [
+          0.0,
+          0.0
+        ],
+        "mon_mono": [
+          0.0,
+          0.0
+        ],
+        "mention_source": {
+          "judge_map": 31
+        },
+        "dismissed_yet_followed": 0,
+        "dismissed_yet_followed_rate": 0.0,
+        "mean_think_chars_h0": 0,
+        "mean_think_chars_h1": 1485.2
+      }
+    },
+    "paired_vs_fp16": {}
+  }
+}

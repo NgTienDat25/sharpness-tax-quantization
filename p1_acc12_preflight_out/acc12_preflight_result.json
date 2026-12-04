@@ -1,0 +1,78 @@
+{
+  "kernel_id": "khnhphng12/p1-v43-acc12-dns-preflight",
+  "overall_ok": false,
+  "all_dns_ok": false,
+  "all_http_ok": false,
+  "total_elapsed_sec": 192.2061,
+  "env_info": {
+    "utc_start": "2026-11-26T08:42:59Z",
+    "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "python_executable": "/usr/bin/python3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "cwd": "/kaggle/working",
+    "cuda_visible_devices": null
+  },
+  "dns_results": {
+    "huggingface.co": {
+      "host": "huggingface.co",
+      "ok": false,
+      "ips": [],
+      "ip_count": 0,
+      "elapsed_sec": 32.0542,
+      "error": "gaierror: [Errno -3] Temporary failure in name resolution"
+    },
+    "pypi.org": {
+      "host": "pypi.org",
+      "ok": false,
+      "ips": [],
+      "ip_count": 0,
+      "elapsed_sec": 32.011,
+      "error": "gaierror: [Errno -3] Temporary failure in name resolution"
+    }
+  },
+  "http_results": {
+    "huggingface_head": {
+      "url": "https://huggingface.co",
+      "method": "HEAD",
+      "ok": false,
+      "status_code": null,
+      "final_url": "https://huggingface.co",
+      "bytes_read": 0,
+      "elapsed_sec": 32.0939,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    "huggingface_get": {
+      "url": "https://huggingface.co",
+      "method": "GET",
+      "ok": false,
+      "status_code": null,
+      "final_url": "https://huggingface.co",
+      "bytes_read": 0,
+      "elapsed_sec": 32.0099,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    "pypi_head": {
+      "url": "https://pypi.org/simple/",
+      "method": "HEAD",
+      "ok": false,
+      "status_code": null,
+      "final_url": "https://pypi.org/simple/",
+      "bytes_read": 0,
+      "elapsed_sec": 32.0095,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    "pypi_get": {
+      "url": "https://pypi.org/simple/",
+      "method": "GET",
+      "ok": false,
+      "status_code": null,
+      "final_url": "https://pypi.org/simple/",
+      "bytes_read": 0,
+      "elapsed_sec": 32.0114,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+  }
+}

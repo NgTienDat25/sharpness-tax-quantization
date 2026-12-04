@@ -1,0 +1,25 @@
+{
+  "method": "GPTQ3_g128",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "bits": 3,
+  "group_size": 128,
+  "avg_bits": 3.0,
+  "bos_parity": true,
+  "bos_applied": false,
+  "bos_token_id": null,
+  "c4": {
+    "ppl": 20.8898,
+    "kl_nats": 0.272081,
+    "tokens": 32704,
+    "nan_batches": 0
+  },
+  "think_kl_canary": {
+    "ppl": 8.6471,
+    "kl_nats": 0.313626,
+    "tokens": 32704,
+    "nan_batches": 0
+  },
+  "kl_audit_seconds": 144.62,
+  "quant_seconds": 1314.36
+}

@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "all_passed": true,
+  "checks": [
+    {
+      "url": "https://pypi.org/simple/vllm/",
+      "host": "pypi.org",
+      "dns_ok": true,
+      "http_ok": true,
+      "ips": [
+        "151.101.0.223",
+        "151.101.128.223",
+        "151.101.192.223",
+        "151.101.64.223"
+      ],
+      "http_status": 200
+    },
+    {
+      "url": "https://wheels.vllm.ai/0.26.0/cu130/",
+      "host": "wheels.vllm.ai",
+      "dns_ok": true,
+      "http_ok": true,
+      "ips": [
+        "2600:9000:202b:1e00:6:4dbf:580:93a1",
+        "2600:9000:202b:2c00:6:4dbf:580:93a1",
+        "2600:9000:202b:400:6:4dbf:580:93a1",
+        "2600:9000:202b:5200:6:4dbf:580:93a1"
+      ],
+      "http_status": 200
+    },
+    {
+      "url": "https://download.pytorch.org/whl/cu130/",
+      "host": "download.pytorch.org",
+      "dns_ok": true,
+      "http_ok": true,
+      "ips": [
+        "2600:9000:202b:200:d:607e:4540:93a1",
+        "2600:9000:202b:3600:d:607e:4540:93a1",
+        "2600:9000:202b:5000:d:607e:4540:93a1",
+        "2600:9000:202b:6000:d:607e:4540:93a1"
+      ],
+      "http_status": 200
+    },
+    {
+      "url": "https://huggingface.co/",
+      "host": "huggingface.co",
+      "dns_ok": true,
+      "http_ok": true,
+      "ips": [
+        "2600:9000:284f:1a00:17:b174:6d00:93a1",
+        "2600:9000:284f:2c00:17:b174:6d00:93a1",
+        "2600:9000:284f:5c00:17:b174:6d00:93a1",
+        "2600:9000:284f:6000:17:b174:6d00:93a1"
+      ],
+      "http_status": 200
+    }
+  ]
+}

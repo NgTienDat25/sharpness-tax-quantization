@@ -1,0 +1,12 @@
+{
+  "method": "GPTQ3_g128",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "bits": 3,
+  "group_size": 128,
+  "n_cal_chunks": 128,
+  "cal_seqlen": 2048,
+  "recipe": "pilot_v42_runner.py:run_quant_variant",
+  "quant_seconds": 1154.88,
+  "ckpt_dir": "/tmp/ckpt_gptq3"
+}

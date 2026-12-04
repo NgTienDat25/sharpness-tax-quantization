@@ -1,0 +1,15 @@
+{
+  "kernel": "tnguyntinnnnnnn/p1-v42-step0-qwen3-4b",
+  "version": 1,
+  "pushed_at": "2026-11-23T20:32:05+07:00",
+  "protocol": "PROTOCOL_V4.2.md (locked before push)",
+  "model": "Qwen/Qwen3-4B@1cfa9a7208912126459214e8b04321603b3df60c",
+  "machine_shape": "NvidiaTeslaT4 (2x Tesla T4)",
+  "bundle_hash": "15838891f304518613346187e8d3179d9cbffd727680cc51a5ed7a700eb12f92",
+  "main_py_sha256_raw": "944e75052e2d5d8d57f0015ab238ca4db3066498868fb697eda9935acc7963ff",
+  "main_py_sha256_lf": "ddc28ea6c753b402da87dd25b1bb196fdf310eff8896a336195d6acef1b3204e",
+  "planned_generations": 360,
+  "max_new_tokens": 6144,
+  "wall_cap_seconds": 7200,
+  "status_note": "Push succeeded; execution verified only upon COMPLETE + manifest.json + output hashes."
+}

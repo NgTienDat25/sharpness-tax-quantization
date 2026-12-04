@@ -1,0 +1,18 @@
+{
+  "method": "FP16",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "avg_bits": 16.0,
+  "c4": {
+    "ppl": null,
+    "kl_nats": 0.0,
+    "tokens": 0,
+    "nan_batches": 0
+  },
+  "think_kl_canary": {
+    "ppl": null,
+    "kl_nats": 0.0,
+    "tokens": 0,
+    "nan_batches": 0
+  }
+}

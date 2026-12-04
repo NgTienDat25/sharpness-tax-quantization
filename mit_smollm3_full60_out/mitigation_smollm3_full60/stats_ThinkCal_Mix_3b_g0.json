@@ -1,0 +1,11 @@
+{
+  "gpu": "0",
+  "load_sec": 72.79,
+  "gen_sec": 6348.92,
+  "completed": 1260,
+  "planned": 1260,
+  "aborted": false,
+  "total_new_tokens": 1102008,
+  "tok_per_sec": 173.57,
+  "garble": 7
+}

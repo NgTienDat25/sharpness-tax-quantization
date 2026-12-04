@@ -1,0 +1,82 @@
+{
+  "shared_stage1_seconds": 1090.59,
+  "total_suite_seconds": 1834.68,
+  "variants": {
+    "Hadamard_ThinkCal_3b": {
+      "avg_bits": 3.0,
+      "c4": {
+        "ppl": 21.3279,
+        "kl_nats": 0.248767,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0932,
+        "kl_nats": 0.070739,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {},
+      "selected_count": 0,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true
+    },
+    "DualSubspace_HDiff5_Fair": {
+      "avg_bits": 3.6495,
+      "c4": {
+        "ppl": 20.6279,
+        "kl_nats": 0.228316,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.0759,
+        "kl_nats": 0.06442,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 15,
+        "mlp.gate_proj": 70,
+        "mlp.up_proj": 119,
+        "self_attn.k_proj": 52,
+        "self_attn.o_proj": 18,
+        "self_attn.q_proj": 223,
+        "self_attn.v_proj": 57
+      },
+      "selected_count": 554,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true
+    },
+    "DualSubspace_AttrSurgical": {
+      "avg_bits": 3.6495,
+      "c4": {
+        "ppl": 20.4534,
+        "kl_nats": 0.217236,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.08,
+        "kl_nats": 0.06023,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 42,
+        "mlp.gate_proj": 6,
+        "mlp.up_proj": 38,
+        "self_attn.k_proj": 48,
+        "self_attn.o_proj": 70,
+        "self_attn.q_proj": 198,
+        "self_attn.v_proj": 152
+      },
+      "selected_count": 554,
+      "bos_parity": true,
+      "bos_applied": false,
+      "leakage_passed": true
+    }
+  }
+}

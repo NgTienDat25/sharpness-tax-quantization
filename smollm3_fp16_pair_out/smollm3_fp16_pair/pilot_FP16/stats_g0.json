@@ -1,0 +1,25 @@
+{
+  "gpu": "0",
+  "load_sec": 89.34,
+  "gen_sec": 5628.47,
+  "completed": 1260,
+  "planned": 1260,
+  "aborted": false,
+  "total_new_tokens": 988807,
+  "tok_per_sec": 175.68,
+  "garble": 1,
+  "batch_metrics": {
+    "axisA": {
+      "gens": 300,
+      "tokens": 199922,
+      "seconds": 1128.18,
+      "tok_per_sec": 177.21
+    },
+    "axisB": {
+      "gens": 960,
+      "tokens": 788885,
+      "seconds": 4500.29,
+      "tok_per_sec": 175.3
+    }
+  }
+}

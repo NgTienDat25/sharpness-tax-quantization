@@ -1,0 +1,29 @@
+{
+  "tp": 2,
+  "backend": "TRITON_ATTN",
+  "model_family": "generic",
+  "max_model_len": 4096,
+  "max_num_seqs": 8,
+  "load_sec": 165.09,
+  "gen_sec": 4888.5,
+  "completed": 800,
+  "planned": 800,
+  "aborted": false,
+  "total_new_tokens": 461971,
+  "tok_per_sec": 94.5,
+  "garble": 3,
+  "batch_metrics": {
+    "axisA": {
+      "gens": 480,
+      "tokens": 136862,
+      "seconds": 1706.14,
+      "tok_per_sec": 80.22
+    },
+    "axisB": {
+      "gens": 320,
+      "tokens": 325109,
+      "seconds": 3182.36,
+      "tok_per_sec": 102.16
+    }
+  }
+}

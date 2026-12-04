@@ -1,0 +1,46 @@
+{
+  "protocol": "PROTOCOL_V4.2.md (Step 0)",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "bundle_hash": "15838891f304518613346187e8d3179d9cbffd727680cc51a5ed7a700eb12f92",
+  "code_hash": "ddc28ea6c753b402da87dd25b1bb196fdf310eff8896a336195d6acef1b3204e",
+  "generations_planned": 360,
+  "generations_completed": 6,
+  "generations_hash": "17f4aeb40646e2248b3fc27183018c407695ec6a460ffc938bc7a715fadcceb2",
+  "summary_hash": "77b722b1cc9ce23e833591d918a2fe34d37cd15f0a108b04ff955d5be2454644",
+  "total_seconds": 8599.79,
+  "gpus": [
+    {
+      "id": 0,
+      "name": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "total_gb": 15.636,
+      "fp16_probe": 128.0
+    },
+    {
+      "id": 1,
+      "name": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "total_gb": 15.636,
+      "fp16_probe": 128.0
+    }
+  ],
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "huggingface_hub": "1.33.0",
+    "pyarrow": "23.0.1",
+    "vllm": null,
+    "bitsandbytes": null,
+    "gptqmodel": null,
+    "llmcompressor": null,
+    "datasets": "4.8.5"
+  }
+}

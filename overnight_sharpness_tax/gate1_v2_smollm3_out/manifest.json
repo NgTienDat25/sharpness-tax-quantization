@@ -1,0 +1,22 @@
+{
+  "__notebook__.ipynb": {
+    "bytes": 244630,
+    "sha256": "4683f62c6603108e890e7c2d19089156581e96aa83395eef51a39bbb8b154433"
+  },
+  "calibration_audit.json": {
+    "bytes": 2997,
+    "sha256": "e3471b917a03d67fcf23f453b78fafb2526bdcc71600901da9bed5300817cf64"
+  },
+  "gate1_v2_smollm3_axis_a.jsonl": {
+    "bytes": 3553493,
+    "sha256": "82e4f56e35fe405e4a158a73701bfda2dd21796aff7df346802d9ba7d38703b0"
+  },
+  "gate1_v2_smollm3_axis_b.jsonl": {
+    "bytes": 5229918,
+    "sha256": "c7ab727e94d1c4458730c084d847b9ba5ada51f1576ca775f7e4519ee29e99ac"
+  },
+  "gate1_v2_smollm3_summary.json": {
+    "bytes": 82151,
+    "sha256": "7478239fbc56f8603c7299c34e85dc5a0eb9c565e5b3000e2802e49c6e0cc0c5"
+  }
+}

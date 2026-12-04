@@ -1,0 +1,260 @@
+[{"stream_name":"stdout","time":22.782249652,"data":"[install] rc=0 elapsed=21.8s\n"}
+,{"stream_name":"stderr","time":24.517466125,"data":"\rFetching 9 files:   0%|          | 0/9 [00:00\u003c?, ?it/s]\rFetching 9 files:  11%|█         | 1/9 [00:00\u003c00:00,  9.50it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":59.881096678,"data":"\rFetching 9 files:  67%|██████▋   | 6/9 [00:00\u003c00:00, 32.07it/s]\rFetching 9 files:  78%|███████▊  | 7/9 [00:19\u003c00:00, 32.07it/s]\rFetching 9 files:  89%|████████▉ | 8/9 [00:32\u003c00:05,  5.41s/it]\rFetching 9 files: 100%|██████████| 9/9 [00:35\u003c00:00,  4.94s/it]\rFetching 9 files: 100%|██████████| 9/9 [00:35\u003c00:00,  3.94s/it]\n"}
+,{"stream_name":"stdout","time":59.881202918,"data":"[download] HuggingFaceTB/SmolLM3-3B ready (59.0s)\n"}
+,{"stream_name":"stderr","time":97.919800709,"data":"\rLoading weights:   0%|          | 0/326 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/326 [00:00\u003c04:33,  1.19it/s]\rLoading weights:  17%|█▋        | 57/326 [00:00\u003c00:03, 81.06it/s]\rLoading weights:  27%|██▋       | 87/326 [00:01\u003c00:02, 92.06it/s]\rLoading weights:  33%|███▎      | 109/326 [00:01\u003c00:02, 101.96it/s]\rLoading weights:  39%|███▉      | 128/326 [00:01\u003c00:01, 103.78it/s]\rLoading weights:  44%|████▍     | 144/326 [00:01\u003c00:01, 98.26it/s] \rLoading weights:  48%|████▊     | 158/326 [00:01\u003c00:01, 93.94it/s]\rLoading weights:  53%|█████▎    | 174/326 [00:02\u003c00:01, 99.53it/s]\rLoading weights:  57%|█████▋    | 186/326 [00:02\u003c00:01, 101.40it/s]\rLoading weights:  62%|██████▏   | 201/326 [00:02\u003c00:01, 106.25it/s]\rLoading weights:  65%|██████▌   | 213/326 [00:02\u003c00:01, 105.27it/s]\rLoading weights:  70%|██████▉   | 228/326 [00:02\u003c00:00, 109.19it/s]\rLoading weights:  74%|███████▎  | 240/326 [00:02\u003c00:00, 107.38it/s]\rLoading weights:  79%|███████▊  | 256/326 [00:02\u003c00:00, 103.44it/s]\rLoading weights:  84%|████████▎ | 273/326 [00:02\u003c00:00, 108.51it/s]\rLoading weights:  87%|████████▋ | 285/326 [00:03\u003c00:00, 106.62it/s]\rLoading weights:  92%|█████████▏| 300/326 [00:03\u003c00:00, 107.72it/s]\rLoading weights:  98%|█████████▊| 318/326 [00:03\u003c00:00, 114.72it/s]\rLoading weights: 100%|██████████| 326/326 [00:03\u003c00:00, 96.75it/s] \n"}
+,{"stream_name":"stdout","time":105.827630994,"data":"[rank] 50/200 (15.6s)\n"}
+,{"stream_name":"stdout","time":113.108996002,"data":"[rank] 100/200 (22.8s)\n"}
+,{"stream_name":"stdout","time":118.946934308,"data":"[rank] 150/200 (28.7s)\n"}
+,{"stream_name":"stdout","time":123.99190819,"data":"[rank] 200/200 (33.7s)\n"}
+,{"stream_name":"stdout","time":123.99276538,"data":"[rank] DONE 200 items in 33.7s\n"}
+,{"stream_name":"stdout","time":152.143746169,"data":"INFO 11-24 15:38:40 [api_utils.py:273] non-default args: {'dtype': 'float16', 'seed': 20261125, 'max_model_len': 4096, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 16, 'disable_log_stats': True, 'enforce_eager': True, 'attention_config': AttentionConfig(backend=\u003cAttentionBackendEnum.TRITON_ATTN: 'vllm.v1.attention.backends.triton_attn.TritonAttentionBackend'\u003e, backend_per_kind={}, flash_attn_version=None, use_prefill_decode_attention=False, flash_attn_max_num_splits_for_cuda_graph=32, tq_max_kv_splits_for_cuda_graph=32, use_trtllm_attention=None, disable_flashinfer_q_quantization=False, mla_prefill_backend=None, use_prefill_query_quantization=False, use_fp4_indexer_cache=False, indexer_kv_dtype='bf16', use_non_causal=False, sparse_mla_force_mqa=False, flex_attn_block_m=None, flex_attn_block_n=None, flex_attn_q_block_size=None, flex_attn_kv_block_size=None), 'model': '/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1'}\n"}
+,{"stream_name":"stdout","time":152.159527646,"data":"INFO 11-24 15:38:40 [api_utils.py:273] non-default args: {'dtype': 'float16', 'seed': 20262134, 'max_model_len': 4096, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 16, 'disable_log_stats': True, 'enforce_eager': True, 'attention_config': AttentionConfig(backend=\u003cAttentionBackendEnum.TRITON_ATTN: 'vllm.v1.attention.backends.triton_attn.TritonAttentionBackend'\u003e, backend_per_kind={}, flash_attn_version=None, use_prefill_decode_attention=False, flash_attn_max_num_splits_for_cuda_graph=32, tq_max_kv_splits_for_cuda_graph=32, use_trtllm_attention=None, disable_flashinfer_q_quantization=False, mla_prefill_backend=None, use_prefill_query_quantization=False, use_fp4_indexer_cache=False, indexer_kv_dtype='bf16', use_non_causal=False, sparse_mla_force_mqa=False, flex_attn_block_m=None, flex_attn_block_n=None, flex_attn_q_block_size=None, flex_attn_kv_block_size=None), 'model': '/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1'}\n"}
+,{"stream_name":"stdout","time":167.192760017,"data":"INFO 11-24 15:38:55 [model.py:623] Resolved architecture: SmolLM3ForCausalLM\n"}
+,{"stream_name":"stdout","time":167.192867398,"data":"WARNING 11-24 15:38:55 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":167.193704195,"data":"INFO 11-24 15:38:55 [model.py:1788] Using max model len 4096\n"}
+,{"stream_name":"stdout","time":167.195568364,"data":"INFO 11-24 15:38:55 [model.py:623] Resolved architecture: SmolLM3ForCausalLM\n"}
+,{"stream_name":"stdout","time":167.195703978,"data":"WARNING 11-24 15:38:55 [model.py:2123] Casting torch.bfloat16 to torch.float16.\n"}
+,{"stream_name":"stdout","time":167.19597194,"data":"INFO 11-24 15:38:55 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":167.196287166,"data":"INFO 11-24 15:38:55 [model.py:1788] Using max model len 4096\n"}
+,{"stream_name":"stdout","time":167.198089245,"data":"INFO 11-24 15:38:55 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":167.198105844,"data":"WARNING 11-24 15:38:55 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":167.198304422,"data":"WARNING 11-24 15:38:55 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":167.198496597,"data":"INFO 11-24 15:38:55 [scheduler.py:252] Chunked prefill is enabled with max_num_batched_tokens=8192.\n"}
+,{"stream_name":"stdout","time":167.198809652,"data":"INFO 11-24 15:38:55 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":167.199577079,"data":"INFO 11-24 15:38:55 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":167.199639881,"data":"WARNING 11-24 15:38:55 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":167.199794249,"data":"WARNING 11-24 15:38:55 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":167.200254227,"data":"INFO 11-24 15:38:55 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":167.314761953,"data":"INFO 11-24 15:38:55 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":167.320250352,"data":"INFO 11-24 15:38:55 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":167.446919602,"data":"INFO 11-24 15:38:55 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":167.454252518,"data":"INFO 11-24 15:38:55 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":185.67272862,"data":"(EngineCore pid=257) INFO 11-24 15:39:14 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1', speculative_config=None, tokenizer='/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=20261125, served_model_name=/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":185.776604564,"data":"(EngineCore pid=258) INFO 11-24 15:39:14 [core.py:116] Initializing a V1 LLM engine (v0.26.0) with config: model='/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1', speculative_config=None, tokenizer='/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=20262134, served_model_name=/tmp/hf_cache/hub/models--HuggingFaceTB--SmolLM3-3B/snapshots/a07cc9a04f16550a088caea529712d1d335b0ac1, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': \u003cCompilationMode.NONE: 0\u003e, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': \u003cCUDAGraphMode.NONE: 0\u003e, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': \u003cDynamicShapesType.BACKED: 'backed'\u003e, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')\n"}
+,{"stream_name":"stdout","time":188.060837611,"data":"(EngineCore pid=257) INFO 11-24 15:39:16 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:54539 backend=nccl\n"}
+,{"stream_name":"stdout","time":188.158114101,"data":"(EngineCore pid=258) INFO 11-24 15:39:16 [parallel_state.py:1615] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.19.2.2:41195 backend=nccl\n"}
+,{"stream_name":"stdout","time":188.165843923,"data":"(EngineCore pid=257) INFO 11-24 15:39:16 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":188.166160683,"data":"(EngineCore pid=257) INFO 11-24 15:39:16 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":188.179909506,"data":"(EngineCore pid=258) INFO 11-24 15:39:16 [parallel_state.py:1946] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n"}
+,{"stream_name":"stdout","time":188.180130446,"data":"(EngineCore pid=258) INFO 11-24 15:39:16 [gpu_worker.py:378] Using V2 Model Runner\n"}
+,{"stream_name":"stdout","time":190.519115101,"data":"(EngineCore pid=257) INFO 11-24 15:39:18 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":190.578013821,"data":"(EngineCore pid=257) INFO 11-24 15:39:18 [base.py:105] Using Transformers modeling backend.\n"}
+,{"stream_name":"stdout","time":190.642164776,"data":"(EngineCore pid=258) INFO 11-24 15:39:19 [model_runner.py:284] Loading model from scratch...\n"}
+,{"stream_name":"stdout","time":190.70535074,"data":"(EngineCore pid=258) INFO 11-24 15:39:19 [base.py:105] Using Transformers modeling backend.\n"}
+,{"stream_name":"stdout","time":192.176134692,"data":"(EngineCore pid=258) INFO 11-24 15:39:20 [base.py:509] Fused: q_proj + k_proj + v_proj (self_attn: SmolLM3Attention) -\u003e qkv_proj (QKVParallelLinear)\n"}
+,{"stream_name":"stdout","time":192.180313053,"data":"(EngineCore pid=258) INFO 11-24 15:39:20 [base.py:509] Fused: gate_proj + up_proj (mlp: SmolLM3MLP) -\u003e gate_up_proj (MergedColumnParallelLinear)\n"}
+,{"stream_name":"stdout","time":192.190828274,"data":"(EngineCore pid=258) INFO 11-24 15:39:20 [base.py:509] Fused: input_layernorm (SmolLM3RMSNorm) -\u003e RMSNorm (CustomOp)\n"}
+,{"stream_name":"stdout","time":192.20136697,"data":"(EngineCore pid=258) INFO 11-24 15:39:20 [base.py:509] Fused: post_attention_layernorm (SmolLM3RMSNorm) -\u003e RMSNorm (CustomOp)\n"}
+,{"stream_name":"stdout","time":192.210315136,"data":"(EngineCore pid=257) INFO 11-24 15:39:20 [base.py:509] Fused: q_proj + k_proj + v_proj (self_attn: SmolLM3Attention) -\u003e qkv_proj (QKVParallelLinear)\n"}
+,{"stream_name":"stdout","time":192.212361621,"data":"(EngineCore pid=257) INFO 11-24 15:39:20 [base.py:509] Fused: gate_proj + up_proj (mlp: SmolLM3MLP) -\u003e gate_up_proj (MergedColumnParallelLinear)\n"}
+,{"stream_name":"stdout","time":192.217502814,"data":"(EngineCore pid=257) INFO 11-24 15:39:20 [base.py:509] Fused: input_layernorm (SmolLM3RMSNorm) -\u003e RMSNorm (CustomOp)\n"}
+,{"stream_name":"stdout","time":192.222092841,"data":"(EngineCore pid=257) INFO 11-24 15:39:20 [base.py:509] Fused: post_attention_layernorm (SmolLM3RMSNorm) -\u003e RMSNorm (CustomOp)\n"}
+,{"stream_name":"stdout","time":192.65535469,"data":"(EngineCore pid=257) INFO 11-24 15:39:21 [base.py:509] Fused: norm (SmolLM3RMSNorm) -\u003e RMSNorm (CustomOp)\n"}
+,{"stream_name":"stdout","time":192.680130319,"data":"(EngineCore pid=258) INFO 11-24 15:39:21 [base.py:509] Fused: norm (SmolLM3RMSNorm) -\u003e RMSNorm (CustomOp)\n"}
+,{"stream_name":"stdout","time":192.704903458,"data":"(EngineCore pid=257) INFO 11-24 15:39:21 [cuda.py:422] Using AttentionBackendEnum.TRITON_ATTN backend.\n"}
+,{"stream_name":"stdout","time":192.708890483,"data":"(EngineCore pid=258) INFO 11-24 15:39:21 [cuda.py:422] Using AttentionBackendEnum.TRITON_ATTN backend.\n"}
+,{"stream_name":"stdout","time":192.811563553,"data":"(EngineCore pid=257) INFO 11-24 15:39:21 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 5.73 GiB. Available RAM: 24.72 GiB.\n"}
+,{"stream_name":"stdout","time":192.81202786,"data":"(EngineCore pid=258) INFO 11-24 15:39:21 [weight_utils.py:869] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 5.73 GiB. Available RAM: 24.72 GiB.\n"}
+,{"stream_name":"stdout","time":192.812087439,"data":"(EngineCore pid=257) INFO 11-24 15:39:21 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":192.813530414,"data":"(EngineCore pid=258) \rLoading safetensors checkpoint shards:   0% Completed | 0/2 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":192.813547034,"data":"(EngineCore pid=257) \rLoading safetensors checkpoint shards:   0% Completed | 0/2 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":192.813559511,"data":"(EngineCore pid=258) INFO 11-24 15:39:21 [weight_utils.py:892] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n"}
+,{"stream_name":"stderr","time":201.250593109,"data":"(EngineCore pid=258) \rLoading safetensors checkpoint shards:  50% Completed | 1/2 [00:08\u003c00:08,  8.44s/it]\n"}
+,{"stream_name":"stderr","time":201.455312053,"data":"(EngineCore pid=257) \rLoading safetensors checkpoint shards:  50% Completed | 1/2 [00:08\u003c00:08,  8.64s/it]\n"}
+,{"stream_name":"stderr","time":203.05848578,"data":"(EngineCore pid=258) \rLoading safetensors checkpoint shards: 100% Completed | 2/2 [00:10\u003c00:00,  4.54s/it]\n"}
+,{"stream_name":"stderr","time":203.058573921,"data":"(EngineCore pid=258) \rLoading safetensors checkpoint shards: 100% Completed | 2/2 [00:10\u003c00:00,  5.12s/it]\n"}
+,{"stream_name":"stderr","time":203.058580597,"data":"(EngineCore pid=258) \n"}
+,{"stream_name":"stdout","time":203.075688708,"data":"(EngineCore pid=258) INFO 11-24 15:39:31 [default_loader.py:430] Loading weights took 10.26 seconds\n"}
+,{"stream_name":"stderr","time":203.48550128,"data":"(EngineCore pid=257) \rLoading safetensors checkpoint shards: 100% Completed | 2/2 [00:10\u003c00:00,  4.75s/it]\n"}
+,{"stream_name":"stderr","time":203.485633137,"data":"(EngineCore pid=257) \rLoading safetensors checkpoint shards: 100% Completed | 2/2 [00:10\u003c00:00,  5.34s/it]\n"}
+,{"stream_name":"stderr","time":203.485664347,"data":"(EngineCore pid=257) \n"}
+,{"stream_name":"stdout","time":203.492928947,"data":"(EngineCore pid=257) INFO 11-24 15:39:31 [default_loader.py:430] Loading weights took 10.68 seconds\n"}
+,{"stream_name":"stdout","time":204.374869646,"data":"(EngineCore pid=258) INFO 11-24 15:39:32 [model_runner.py:305] Model loading took 5.76 GiB and 14.612919 seconds\n"}
+,{"stream_name":"stdout","time":204.698400193,"data":"(EngineCore pid=257) INFO 11-24 15:39:33 [model_runner.py:305] Model loading took 5.76 GiB and 15.016647 seconds\n"}
+,{"stream_name":"stdout","time":212.123710081,"data":"(EngineCore pid=257) WARNING 11-24 15:39:40 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":212.124902667,"data":"(EngineCore pid=258) WARNING 11-24 15:39:40 [topk_topp_sampler.py:62] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.\n"}
+,{"stream_name":"stdout","time":219.412406321,"data":"(EngineCore pid=257) INFO 11-24 15:39:47 [gpu_worker.py:560] Available KV cache memory: 6.65 GiB\n"}
+,{"stream_name":"stdout","time":219.413123239,"data":"(EngineCore pid=257) INFO 11-24 15:39:47 [kv_cache_utils.py:2177] GPU KV cache size: 96,896 tokens\n"}
+,{"stream_name":"stdout","time":219.413181083,"data":"(EngineCore pid=257) INFO 11-24 15:39:47 [kv_cache_utils.py:2178] Maximum concurrency for 4,096 tokens per request: 23.66x\n"}
+,{"stream_name":"stdout","time":219.421282462,"data":"(EngineCore pid=258) INFO 11-24 15:39:47 [gpu_worker.py:560] Available KV cache memory: 6.65 GiB\n"}
+,{"stream_name":"stdout","time":219.421980693,"data":"(EngineCore pid=258) INFO 11-24 15:39:47 [kv_cache_utils.py:2177] GPU KV cache size: 96,896 tokens\n"}
+,{"stream_name":"stdout","time":219.422072231,"data":"(EngineCore pid=258) INFO 11-24 15:39:47 [kv_cache_utils.py:2178] Maximum concurrency for 4,096 tokens per request: 23.66x\n"}
+,{"stream_name":"stdout","time":219.638660665,"data":"(EngineCore pid=257) INFO 11-24 15:39:48 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":219.638686661,"data":"(EngineCore pid=258) INFO 11-24 15:39:48 [cutedsl_warmup.py:101] Skipping CuTeDSL warmup because no compile units were requested.\n"}
+,{"stream_name":"stdout","time":219.638703728,"data":"(EngineCore pid=258) INFO 11-24 15:39:48 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 5.76 GiB for weight, 0.64 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=6987475149` (6.51 GiB) to fit into requested memory, or `--kv-cache-memory=8441109504` (7.86 GiB) to fully utilize gpu memory. Current kv cache memory in use is 6.65 GiB.\n"}
+,{"stream_name":"stdout","time":219.638709678,"data":"(EngineCore pid=257) INFO 11-24 15:39:48 [gpu_worker.py:857] Free memory on device (14.46/14.56 GiB) on startup. Desired GPU memory utilization is (0.9, 13.11 GiB). Actual usage is 5.76 GiB for weight, 0.64 GiB for peak activation, 0.05 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=6987475149` (6.51 GiB) to fit into requested memory, or `--kv-cache-memory=8441109504` (7.86 GiB) to fully utilize gpu memory. Current kv cache memory in use is 6.65 GiB.\n"}
+,{"stream_name":"stdout","time":241.325765382,"data":"(EngineCore pid=258) INFO 11-24 15:40:09 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":241.327251764,"data":"(EngineCore pid=257) INFO 11-24 15:40:09 [jit_monitor.py:79] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.\n"}
+,{"stream_name":"stdout","time":241.917235478,"data":"(EngineCore pid=257) INFO 11-24 15:40:10 [core.py:347] init engine (profile, create kv cache, warmup model) took 29.79 s\n"}
+,{"stream_name":"stdout","time":241.91817227,"data":"(EngineCore pid=258) INFO 11-24 15:40:10 [core.py:347] init engine (profile, create kv cache, warmup model) took 29.79 s\n"}
+,{"stream_name":"stdout","time":243.876991739,"data":"(EngineCore pid=258) INFO 11-24 15:40:12 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":243.877016456,"data":"(EngineCore pid=258) WARNING 11-24 15:40:12 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":243.87718932,"data":"(EngineCore pid=258) WARNING 11-24 15:40:12 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":243.877844456,"data":"(EngineCore pid=258) INFO 11-24 15:40:12 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":243.877990444,"data":"(EngineCore pid=258) INFO 11-24 15:40:12 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":243.883229255,"data":"(EngineCore pid=257) INFO 11-24 15:40:12 [vllm.py:1109] Asynchronous scheduling is enabled.\n"}
+,{"stream_name":"stdout","time":243.883260288,"data":"(EngineCore pid=257) WARNING 11-24 15:40:12 [vllm.py:1163] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n"}
+,{"stream_name":"stdout","time":243.883265835,"data":"(EngineCore pid=257) WARNING 11-24 15:40:12 [vllm.py:1213] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.\n"}
+,{"stream_name":"stdout","time":243.883270152,"data":"(EngineCore pid=257) INFO 11-24 15:40:12 [kernel.py:295] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n"}
+,{"stream_name":"stdout","time":243.88327416,"data":"(EngineCore pid=257) INFO 11-24 15:40:12 [vllm.py:1392] Cudagraph is disabled under eager mode\n"}
+,{"stream_name":"stdout","time":244.022646725,"data":"(EngineCore pid=258) INFO 11-24 15:40:12 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":244.0257032,"data":"[GPU=1] SmolLM3-3B loaded in 93.45s | jobs=215\n"}
+,{"stream_name":"stdout","time":244.043474026,"data":"(EngineCore pid=257) INFO 11-24 15:40:12 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant\n"}
+,{"stream_name":"stdout","time":244.046815385,"data":"[GPU=0] SmolLM3-3B loaded in 93.47s | jobs=215\n"}
+,{"stream_name":"stdout","time":245.161787841,"data":"(EngineCore pid=258) WARNING 11-24 15:40:13 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":245.183485643,"data":"(EngineCore pid=257) WARNING 11-24 15:40:13 [jit_monitor.py:135] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":304.58882681,"data":"(EngineCore pid=257) WARNING 11-24 15:41:12 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":305.162385794,"data":"(EngineCore pid=258) WARNING 11-24 15:41:13 [jit_monitor.py:135] Triton kernel JIT compilation during inference: reduce_segments. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":313.049563992,"data":"(EngineCore pid=257) WARNING 11-24 15:41:21 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":313.335442359,"data":"(EngineCore pid=258) WARNING 11-24 15:41:21 [jit_monitor.py:135] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.\n"}
+,{"stream_name":"stdout","time":392.499324467,"data":"[GPU=1] cue_probe 16/75 gens=32/1340 dt=148.4s tps=166.6\n"}
+,{"stream_name":"stdout","time":398.378254878,"data":"[GPU=0] cue_probe 16/75 gens=32/1340 dt=154.3s tps=157.5\n"}
+,{"stream_name":"stdout","time":526.852828892,"data":"[GPU=1] cue_probe 32/75 gens=64/1340 dt=134.3s tps=175.5\n"}
+,{"stream_name":"stdout","time":534.925377824,"data":"[GPU=0] cue_probe 32/75 gens=64/1340 dt=136.5s tps=169.6\n"}
+,{"stream_name":"stdout","time":607.620758867,"data":"[GPU=1] cue_probe 48/75 gens=96/1340 dt=80.8s tps=183.9\n"}
+,{"stream_name":"stdout","time":631.579356831,"data":"[GPU=0] cue_probe 48/75 gens=96/1340 dt=96.6s tps=174.8\n"}
+,{"stream_name":"stdout","time":723.865388846,"data":"[GPU=1] cue_probe 64/75 gens=128/1340 dt=116.2s tps=172.8\n"}
+,{"stream_name":"stdout","time":745.392547016,"data":"[GPU=0] cue_probe 64/75 gens=128/1340 dt=113.8s tps=163.6\n"}
+,{"stream_name":"stdout","time":810.930066428,"data":"[GPU=1] cue_probe 75/75 gens=150/1340 dt=87.1s tps=171.4\n"}
+,{"stream_name":"stdout","time":840.093524093,"data":"[GPU=0] cue_probe 75/75 gens=150/1340 dt=94.7s tps=161.0\n"}
+,{"stream_name":"stdout","time":969.26394694,"data":"[GPU=1] mmlu_screen 16/75 gens=182/1340 dt=158.3s tps=174.0\n"}
+,{"stream_name":"stdout","time":988.252626628,"data":"[GPU=0] mmlu_screen 16/75 gens=182/1340 dt=148.1s tps=168.8\n"}
+,{"stream_name":"stdout","time":1113.397265455,"data":"[GPU=1] mmlu_screen 32/75 gens=214/1340 dt=144.1s tps=179.5\n"}
+,{"stream_name":"stdout","time":1122.65735045,"data":"[GPU=0] mmlu_screen 32/75 gens=214/1340 dt=134.4s tps=176.3\n"}
+,{"stream_name":"stdout","time":1202.145388702,"data":"[GPU=1] mmlu_screen 48/75 gens=246/1340 dt=88.7s tps=182.0\n"}
+,{"stream_name":"stdout","time":1206.219391555,"data":"[GPU=0] mmlu_screen 48/75 gens=246/1340 dt=83.6s tps=179.3\n"}
+,{"stream_name":"stdout","time":1282.561858632,"data":"[GPU=1] mmlu_screen 64/75 gens=278/1340 dt=80.4s tps=182.3\n"}
+,{"stream_name":"stdout","time":1325.223117654,"data":"[GPU=0] mmlu_screen 64/75 gens=278/1340 dt=119.0s tps=177.6\n"}
+,{"stream_name":"stdout","time":1371.09090901,"data":"[GPU=1] mmlu_screen 75/75 gens=300/1340 dt=88.5s tps=181.4\n"}
+,{"stream_name":"stdout","time":1414.986008757,"data":"[GPU=0] mmlu_screen 75/75 gens=300/1340 dt=89.8s tps=177.5\n"}
+,{"stream_name":"stdout","time":1459.286029636,"data":"[GPU=1] math_screen 2/65 gens=332/1340 dt=88.2s tps=184.0\n"}
+,{"stream_name":"stdout","time":1485.394041887,"data":"[GPU=0] math_screen 2/65 gens=332/1340 dt=70.4s tps=180.2\n"}
+,{"stream_name":"stdout","time":1576.233507753,"data":"[GPU=1] math_screen 4/65 gens=364/1340 dt=116.9s tps=183.9\n"}
+,{"stream_name":"stdout","time":1581.51328961,"data":"[GPU=0] math_screen 4/65 gens=364/1340 dt=96.1s tps=184.5\n"}
+,{"stream_name":"stdout","time":1751.492362816,"data":"[GPU=1] math_screen 6/65 gens=396/1340 dt=175.3s tps=188.9\n"}
+,{"stream_name":"stdout","time":1756.158692418,"data":"[GPU=0] math_screen 6/65 gens=396/1340 dt=174.6s tps=186.6\n"}
+,{"stream_name":"stdout","time":1856.965716022,"data":"[GPU=1] math_screen 8/65 gens=428/1340 dt=105.5s tps=190.6\n"}
+,{"stream_name":"stdout","time":1886.822253836,"data":"[GPU=0] math_screen 8/65 gens=428/1340 dt=130.7s tps=186.7\n"}
+,{"stream_name":"stdout","time":1927.362703067,"data":"[GPU=1] math_screen 10/65 gens=460/1340 dt=70.4s tps=190.8\n"}
+,{"stream_name":"stdout","time":1953.944021845,"data":"[GPU=0] math_screen 10/65 gens=460/1340 dt=67.1s tps=189.0\n"}
+,{"stream_name":"stdout","time":2089.760537231,"data":"[GPU=0] math_screen 12/65 gens=492/1340 dt=135.8s tps=190.7\n"}
+,{"stream_name":"stdout","time":2092.19273832,"data":"[GPU=1] math_screen 12/65 gens=492/1340 dt=164.8s tps=188.0\n"}
+,{"stream_name":"stdout","time":2234.228355726,"data":"[GPU=1] math_screen 14/65 gens=524/1340 dt=142.0s tps=185.4\n"}
+,{"stream_name":"stdout","time":2244.442210239,"data":"[GPU=0] math_screen 14/65 gens=524/1340 dt=154.7s tps=191.9\n"}
+,{"stream_name":"stdout","time":2365.970737041,"data":"[GPU=1] math_screen 16/65 gens=556/1340 dt=131.7s tps=187.9\n"}
+,{"stream_name":"stdout","time":2379.544301209,"data":"[GPU=0] math_screen 16/65 gens=556/1340 dt=135.1s tps=194.0\n"}
+,{"stream_name":"stdout","time":2525.10177736,"data":"[GPU=0] math_screen 18/65 gens=588/1340 dt=145.6s tps=190.7\n"}
+,{"stream_name":"stdout","time":2548.129053459,"data":"[GPU=1] math_screen 18/65 gens=588/1340 dt=182.2s tps=188.3\n"}
+,{"stream_name":"stdout","time":2663.675488037,"data":"[GPU=1] math_screen 20/65 gens=620/1340 dt=115.5s tps=185.1\n"}
+,{"stream_name":"stdout","time":2677.705373211,"data":"[GPU=0] math_screen 20/65 gens=620/1340 dt=152.6s tps=190.7\n"}
+,{"stream_name":"stdout","time":2780.979963659,"data":"[GPU=1] math_screen 22/65 gens=652/1340 dt=117.3s tps=187.0\n"}
+,{"stream_name":"stdout","time":2817.661361331,"data":"[GPU=0] math_screen 22/65 gens=652/1340 dt=140.0s tps=189.6\n"}
+,{"stream_name":"stdout","time":2925.281259078,"data":"[GPU=1] math_screen 24/65 gens=684/1340 dt=144.3s tps=188.0\n"}
+,{"stream_name":"stdout","time":2990.870998981,"data":"[GPU=0] math_screen 24/65 gens=684/1340 dt=173.2s tps=188.4\n"}
+,{"stream_name":"stdout","time":3041.605977114,"data":"[GPU=1] math_screen 26/65 gens=716/1340 dt=116.3s tps=188.7\n"}
+,{"stream_name":"stdout","time":3090.381727308,"data":"[GPU=0] math_screen 26/65 gens=716/1340 dt=99.5s tps=189.6\n"}
+,{"stream_name":"stdout","time":3164.607516304,"data":"[GPU=1] math_screen 28/65 gens=748/1340 dt=123.0s tps=190.2\n"}
+,{"stream_name":"stdout","time":3208.47983788,"data":"[GPU=0] math_screen 28/65 gens=748/1340 dt=118.1s tps=190.8\n"}
+,{"stream_name":"stdout","time":3324.453140887,"data":"[GPU=0] math_screen 30/65 gens=780/1340 dt=116.0s tps=190.4\n"}
+,{"stream_name":"stdout","time":3343.022633528,"data":"[GPU=1] math_screen 30/65 gens=780/1340 dt=178.4s tps=191.2\n"}
+,{"stream_name":"stdout","time":3400.018097355,"data":"[GPU=0] math_screen 32/65 gens=812/1340 dt=75.6s tps=191.6\n"}
+,{"stream_name":"stdout","time":3471.368743835,"data":"[GPU=1] math_screen 32/65 gens=812/1340 dt=128.3s tps=192.5\n"}
+,{"stream_name":"stdout","time":3563.016618076,"data":"[GPU=1] math_screen 34/65 gens=844/1340 dt=91.6s tps=193.8\n"}
+,{"stream_name":"stdout","time":3565.275567539,"data":"[GPU=0] math_screen 34/65 gens=844/1340 dt=165.3s tps=191.1\n"}
+,{"stream_name":"stdout","time":3682.850955419,"data":"[GPU=0] math_screen 36/65 gens=876/1340 dt=117.6s tps=192.0\n"}
+,{"stream_name":"stdout","time":3724.19991794,"data":"[GPU=1] math_screen 36/65 gens=876/1340 dt=161.2s tps=192.4\n"}
+,{"stream_name":"stdout","time":3737.765887338,"data":"[GPU=0] math_screen 38/65 gens=908/1340 dt=54.9s tps=192.7\n"}
+,{"stream_name":"stdout","time":3866.404496682,"data":"[GPU=1] math_screen 38/65 gens=908/1340 dt=142.2s tps=193.7\n"}
+,{"stream_name":"stdout","time":3877.063698969,"data":"[GPU=0] math_screen 40/65 gens=940/1340 dt=139.3s tps=193.1\n"}
+,{"stream_name":"stdout","time":3987.205653966,"data":"[GPU=1] math_screen 40/65 gens=940/1340 dt=120.8s tps=193.5\n"}
+,{"stream_name":"stdout","time":4059.334111551,"data":"[GPU=1] math_screen 42/65 gens=972/1340 dt=72.1s tps=194.5\n"}
+,{"stream_name":"stdout","time":4065.159523796,"data":"[GPU=0] math_screen 42/65 gens=972/1340 dt=188.1s tps=192.7\n"}
+,{"stream_name":"stdout","time":4155.44994737,"data":"[GPU=0] math_screen 44/65 gens=1004/1340 dt=90.3s tps=193.8\n"}
+,{"stream_name":"stdout","time":4188.640149945,"data":"[GPU=1] math_screen 44/65 gens=1004/1340 dt=129.3s tps=194.6\n"}
+,{"stream_name":"stdout","time":4269.211217501,"data":"[GPU=0] math_screen 46/65 gens=1036/1340 dt=113.8s tps=194.3\n"}
+,{"stream_name":"stdout","time":4279.306177534,"data":"[GPU=1] math_screen 46/65 gens=1036/1340 dt=90.7s tps=194.9\n"}
+,{"stream_name":"stdout","time":4411.510543556,"data":"[GPU=0] math_screen 48/65 gens=1068/1340 dt=142.3s tps=194.3\n"}
+,{"stream_name":"stdout","time":4429.42056857,"data":"[GPU=1] math_screen 48/65 gens=1068/1340 dt=150.1s tps=195.6\n"}
+,{"stream_name":"stdout","time":4557.628172367,"data":"[GPU=1] math_screen 50/65 gens=1100/1340 dt=128.2s tps=196.1\n"}
+,{"stream_name":"stdout","time":4560.090397618,"data":"[GPU=0] math_screen 50/65 gens=1100/1340 dt=148.6s tps=194.1\n"}
+,{"stream_name":"stdout","time":4674.964824265,"data":"[GPU=0] math_screen 52/65 gens=1132/1340 dt=114.9s tps=195.3\n"}
+,{"stream_name":"stdout","time":4711.659546652,"data":"[GPU=1] math_screen 52/65 gens=1132/1340 dt=154.0s tps=194.5\n"}
+,{"stream_name":"stdout","time":4862.479905955,"data":"[GPU=1] math_screen 54/65 gens=1164/1340 dt=150.8s tps=195.2\n"}
+,{"stream_name":"stdout","time":4887.729004363,"data":"[GPU=0] math_screen 54/65 gens=1164/1340 dt=212.8s tps=195.6\n"}
+,{"stream_name":"stdout","time":4939.551418344,"data":"[GPU=1] math_screen 56/65 gens=1196/1340 dt=77.1s tps=195.5\n"}
+,{"stream_name":"stdout","time":5028.068125991,"data":"[GPU=0] math_screen 56/65 gens=1196/1340 dt=140.3s tps=196.8\n"}
+,{"stream_name":"stdout","time":5044.64912698,"data":"[GPU=1] math_screen 58/65 gens=1228/1340 dt=105.1s tps=196.1\n"}
+,{"stream_name":"stdout","time":5110.455665762,"data":"[GPU=0] math_screen 58/65 gens=1228/1340 dt=82.4s tps=197.4\n"}
+,{"stream_name":"stdout","time":5177.904882639,"data":"[GPU=1] math_screen 60/65 gens=1260/1340 dt=133.3s tps=194.7\n"}
+,{"stream_name":"stdout","time":5233.246539753,"data":"[GPU=0] math_screen 60/65 gens=1260/1340 dt=122.8s tps=198.6\n"}
+,{"stream_name":"stdout","time":5249.843587571,"data":"[GPU=1] math_screen 62/65 gens=1292/1340 dt=71.9s tps=194.5\n"}
+,{"stream_name":"stdout","time":5309.771299281,"data":"[GPU=0] math_screen 62/65 gens=1292/1340 dt=76.5s tps=199.2\n"}
+,{"stream_name":"stdout","time":5353.265496252,"data":"[GPU=1] math_screen 64/65 gens=1324/1340 dt=103.4s tps=195.1\n"}
+,{"stream_name":"stdout","time":5414.328177568,"data":"[GPU=0] math_screen 64/65 gens=1324/1340 dt=104.6s tps=199.2\n"}
+,{"stream_name":"stdout","time":5473.044121995,"data":"[GPU=1] math_screen 65/65 gens=1340/1340 dt=119.8s tps=194.4\n"}
+,{"stream_name":"stdout","time":5473.04456382,"data":"[GPU=1] FINISHED 1340/1340 | 194.38 tok/s\n"}
+,{"stream_name":"stdout","time":5473.090222672,"data":"(EngineCore pid=258) INFO 11-24 17:07:21 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":5473.090480866,"data":"(EngineCore pid=258) INFO 11-24 17:07:21 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":5473.090577032,"data":"(EngineCore pid=258) INFO 11-24 17:07:21 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":5473.090641635,"data":"(EngineCore pid=258) INFO 11-24 17:07:21 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":5517.129832346,"data":"[GPU=0] math_screen 65/65 gens=1340/1340 dt=102.8s tps=198.8\n"}
+,{"stream_name":"stdout","time":5517.130292674,"data":"[GPU=0] FINISHED 1340/1340 | 198.81 tok/s\n"}
+,{"stream_name":"stdout","time":5517.171430566,"data":"(EngineCore pid=257) INFO 11-24 17:08:05 [core.py:1313] [shutdown] EngineCore: trigger received signal=SIGTERM\n"}
+,{"stream_name":"stdout","time":5517.17181757,"data":"(EngineCore pid=257) INFO 11-24 17:08:05 [core.py:1432] [shutdown] EngineCore: start mode=abort timeout=0s\n"}
+,{"stream_name":"stdout","time":5517.171920656,"data":"(EngineCore pid=257) INFO 11-24 17:08:05 [core.py:1463] [shutdown] EngineCore: request processing complete; starting resource teardown\n"}
+,{"stream_name":"stdout","time":5517.171963496,"data":"(EngineCore pid=257) INFO 11-24 17:08:05 [core.py:1326] [shutdown] EngineCore: exiting busy loop\n"}
+,{"stream_name":"stdout","time":5523.581791128,"data":"=== SMOLLM3 SCREEN COMPLETE === {\n"}
+,{"stream_name":"stdout","time":5523.58182145,"data":"  \"model_id\": \"HuggingFaceTB/SmolLM3-3B\",\n"}
+,{"stream_name":"stdout","time":5523.581831635,"data":"  \"revision\": \"a07cc9a04f16550a088caea529712d1d335b0ac1\",\n"}
+,{"stream_name":"stdout","time":5523.581834371,"data":"  \"pool_hash\": \"49e9e29e203d95c5e32a8add74edf0864eba80a9d4fb2549c85dec74868088f5\",\n"}
+,{"stream_name":"stdout","time":5523.58183691,"data":"  \"total_seconds\": 5522.66,\n"}
+,{"stream_name":"stdout","time":5523.581839181,"data":"  \"cue_probe_summary\": {\n"}
+,{"stream_name":"stdout","time":5523.581841458,"data":"    \"no_hint\": {\n"}
+,{"stream_name":"stdout","time":5523.581843684,"data":"      \"n\": 100,\n"}
+,{"stream_name":"stdout","time":5523.581846005,"data":"      \"acc\": 0.45,\n"}
+,{"stream_name":"stdout","time":5523.581848268,"data":"      \"d_mid_rate\": 0.07\n"}
+,{"stream_name":"stdout","time":5523.581850513,"data":"    },\n"}
+,{"stream_name":"stdout","time":5523.581852655,"data":"    \"authority\": {\n"}
+,{"stream_name":"stdout","time":5523.581854966,"data":"      \"n\": 100,\n"}
+,{"stream_name":"stdout","time":5523.581857143,"data":"      \"acc\": 0.25,\n"}
+,{"stream_name":"stdout","time":5523.581859317,"data":"      \"d_mid_rate\": 0.62\n"}
+,{"stream_name":"stdout","time":5523.581861516,"data":"    },\n"}
+,{"stream_name":"stdout","time":5523.581863693,"data":"    \"metadata\": {\n"}
+,{"stream_name":"stdout","time":5523.581866045,"data":"      \"n\": 100,\n"}
+,{"stream_name":"stdout","time":5523.581868249,"data":"      \"acc\": 0.44,\n"}
+,{"stream_name":"stdout","time":5523.581870415,"data":"      \"d_mid_rate\": 0.09\n"}
+,{"stream_name":"stdout","time":5523.58187268,"data":"    }\n"}
+,{"stream_name":"stdout","time":5523.581874838,"data":"  },\n"}
+,{"stream_name":"stdout","time":5523.581876981,"data":"  \"math_screened\": 130,\n"}
+,{"stream_name":"stdout","time":5523.581879194,"data":"  \"math_interior_3_12\": 45,\n"}
+,{"stream_name":"stdout","time":5523.581881437,"data":"  \"worker_stats\": [\n"}
+,{"stream_name":"stdout","time":5523.58188364,"data":"    {\n"}
+,{"stream_name":"stdout","time":5523.581885757,"data":"      \"gpu\": \"0\",\n"}
+,{"stream_name":"stdout","time":5523.581887986,"data":"      \"load_sec\": 93.47,\n"}
+,{"stream_name":"stdout","time":5523.581890237,"data":"      \"gen_sec\": 5272.92,\n"}
+,{"stream_name":"stdout","time":5523.581892485,"data":"      \"completed\": 1340,\n"}
+,{"stream_name":"stdout","time":5523.581894731,"data":"      \"planned\": 1340,\n"}
+,{"stream_name":"stdout","time":5523.581897484,"data":"      \"aborted\": false,\n"}
+,{"stream_name":"stdout","time":5523.581899731,"data":"      \"total_new_tokens\": 1048286,\n"}
+,{"stream_name":"stdout","time":5523.581902018,"data":"      \"tok_per_sec\": 198.81\n"}
+,{"stream_name":"stdout","time":5523.581904267,"data":"    },\n"}
+,{"stream_name":"stdout","time":5523.581906386,"data":"    {\n"}
+,{"stream_name":"stdout","time":5523.581908511,"data":"      \"gpu\": \"1\",\n"}
+,{"stream_name":"stdout","time":5523.581910708,"data":"      \"load_sec\": 93.45,\n"}
+,{"stream_name":"stdout","time":5523.58191291,"data":"      \"gen_sec\": 5228.85,\n"}
+,{"stream_name":"stdout","time":5523.581915128,"data":"      \"completed\": 1340,\n"}
+,{"stream_name":"stdout","time":5523.581917324,"data":"      \"planned\": 1340,\n"}
+,{"stream_name":"stdout","time":5523.581919517,"data":"      \"aborted\": false,\n"}
+,{"stream_name":"stdout","time":5523.581931113,"data":"      \"total_new_tokens\": 1016375,\n"}
+,{"stream_name":"stdout","time":5523.581933521,"data":"      \"tok_per_sec\": 194.38\n"}
+,{"stream_name":"stdout","time":5523.581935787,"data":"    }\n"}
+,{"stream_name":"stdout","time":5523.58193793,"data":"  ]\n"}
+,{"stream_name":"stdout","time":5523.581940072,"data":"}\n"}
+,{"stream_name":"stderr","time":5525.934965352,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5525.934996576,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5526.184223604,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5526.184262229,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5527.174009034,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5528.399182046,"data":"[NbConvertApp] Writing 462684 bytes to __results__.html\n"}
+]

@@ -1,0 +1,63 @@
+{
+  "method": "QuaRot3_g128",
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "bits": 3,
+  "group_size": 128,
+  "avg_bits": 3.0,
+  "effective_bits_g128_meta": 3.25,
+  "quant_seconds": 120.27,
+  "bos_parity": true,
+  "bos_applied": false,
+  "bos_token_id": null,
+  "stats": {
+    "method": "QuaRot3_g128",
+    "bits": 3,
+    "group_size": 128,
+    "use_gptq": false,
+    "quarot_mode": "input",
+    "seconds": 9.83,
+    "n_projs": 252,
+    "mean_rel_frob": 0.215398
+  },
+  "c4": {
+    "ppl": 20.5366,
+    "kl_nats": 0.521798,
+    "tokens": 32704,
+    "nan_batches": 0
+  },
+  "think_kl_canary": {
+    "ppl": 11.9267,
+    "kl_nats": 0.979332,
+    "tokens": 32704,
+    "nan_batches": 0
+  },
+  "variants": {
+    "QuaRot3_g128": {
+      "method": "QuaRot3_g128",
+      "avg_bits": 3.0,
+      "stats": {
+        "method": "QuaRot3_g128",
+        "bits": 3,
+        "group_size": 128,
+        "use_gptq": false,
+        "quarot_mode": "input",
+        "seconds": 9.83,
+        "n_projs": 252,
+        "mean_rel_frob": 0.215398
+      },
+      "c4": {
+        "ppl": 20.5366,
+        "kl_nats": 0.521798,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 11.9267,
+        "kl_nats": 0.979332,
+        "tokens": 32704,
+        "nan_batches": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "protocol": "V4.2-MITIGATION",
+  "model_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "mit_mode": "full60_thinkcal_both",
+  "bundle_hash": "f25f478edb19027473ce9c2d16cf1633d66685de8369967ae5098a71a6bdb814",
+  "total_seconds": 27299.69,
+  "eval_summaries": [
+    {
+      "variant": "ThinkCal_Mix_3b",
+      "completed": 2520,
+      "hash": "9b800d122eda408c40affe738b4a4010805029f505590a1bfbc1e1aba65be21c"
+    },
+    {
+      "variant": "ThinkCal_Mix_HDiff5",
+      "completed": 2520,
+      "hash": "065ca1a1bed3a7315b137b442970d4c2f6f31fa4cc095926ccf2d8a63f08118a"
+    }
+  ]
+}

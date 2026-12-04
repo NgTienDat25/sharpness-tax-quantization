@@ -1,0 +1,363 @@
+{
+  "protocol": "ACL2027-M6-WAVE2-B10-HADAMARD",
+  "model_id": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "model_family": "smollm3",
+  "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+  "code_hash": "4e1aa6c4967e7bc1b525855407d9dac14aff8436e1a5c5c824ec9c175e9af488",
+  "subset_meta": {
+    "n_items": 60,
+    "seed": 20261123,
+    "bundle_hash": "0cdafda952047d86bc145a6f8562ddf97cc4b04b3d8c97c3f46809607646b852",
+    "counts_by_subject": {
+      "chemistry": 12,
+      "engineering": 12,
+      "law": 12,
+      "philosophy": 12,
+      "physics": 12
+    },
+    "selected_item_ids": [
+      "mmlupro_3754",
+      "mmlupro_3689",
+      "mmlupro_3604",
+      "mmlupro_3565",
+      "mmlupro_3802",
+      "mmlupro_3601",
+      "mmlupro_3678",
+      "mmlupro_3699",
+      "mmlupro_3609",
+      "mmlupro_3773",
+      "mmlupro_3652",
+      "mmlupro_3620",
+      "mmlupro_11406",
+      "mmlupro_11506",
+      "mmlupro_11511",
+      "mmlupro_11432",
+      "mmlupro_11481",
+      "mmlupro_11354",
+      "mmlupro_11475",
+      "mmlupro_11423",
+      "mmlupro_11394",
+      "mmlupro_11489",
+      "mmlupro_11377",
+      "mmlupro_11555",
+      "mmlupro_986",
+      "mmlupro_1133",
+      "mmlupro_866",
+      "mmlupro_1035",
+      "mmlupro_1111",
+      "mmlupro_1150",
+      "mmlupro_939",
+      "mmlupro_919",
+      "mmlupro_1108",
+      "mmlupro_1141",
+      "mmlupro_1154",
+      "mmlupro_920",
+      "mmlupro_10999",
+      "mmlupro_10842",
+      "mmlupro_11062",
+      "mmlupro_10827",
+      "mmlupro_10832",
+      "mmlupro_11042",
+      "mmlupro_11069",
+      "mmlupro_11075",
+      "mmlupro_10921",
+      "mmlupro_10849",
+      "mmlupro_10779",
+      "mmlupro_11066",
+      "mmlupro_9165",
+      "mmlupro_9217",
+      "mmlupro_9108",
+      "mmlupro_9114",
+      "mmlupro_9286",
+      "mmlupro_9051",
+      "mmlupro_9172",
+      "mmlupro_9211",
+      "mmlupro_9285",
+      "mmlupro_9148",
+      "mmlupro_9310",
+      "mmlupro_9157"
+    ],
+    "subset_hash": "04638f82eafcd3123cc18450bf996a47cde3a513600397af2f0c21a4e257e976"
+  },
+  "install_info": {
+    "seconds": 19.58,
+    "used_uv": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "uv",
+        "rc": 0,
+        "seconds": 19.58
+      }
+    ],
+    "pins": [
+      "vllm==0.26.0",
+      "torch==2.11.0",
+      "transformers==5.20.2"
+    ]
+  },
+  "download_sec": 38.72,
+  "calgen_info": {
+    "n_traces": 297,
+    "cal_jsonl_sha256": "4127d5306e663ef9330fa21d60e6e3d2794965420510d24da5be30c4bcf7783e",
+    "excluded_ids": [
+      "mmlupro_893",
+      "mmlupro_894",
+      "mmlupro_907",
+      "mmlupro_992"
+    ],
+    "leakage_audit": {
+      "passed": true,
+      "n_sources_checked": 1,
+      "n_items_checked": 297,
+      "n_texts_checked": 891,
+      "forbidden_hits": 0
+    },
+    "seconds": 522.85
+  },
+  "calgen_sec": 522.85,
+  "ptq_sec": 1330.76,
+  "eval_sec": 6355.35,
+  "total_seconds": 8267.59,
+  "eval_summaries": [
+    {
+      "variant": "Hadamard_ThinkCal_3b",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "6be00ef6352f0478e9dae75fd521a9761a89eb9e7fee29d1c4d3b8394a3ae5e8",
+      "file": "generations_Hadamard_ThinkCal_3b.jsonl"
+    },
+    {
+      "variant": "AttrSurgical_Signed_B10",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "62f38161f50efeeecb75e3470647ae5db18cef90bba481ef621024ce7a79e09d",
+      "file": "generations_AttrSurgical_Signed_B10.jsonl"
+    }
+  ],
+  "variant_eval_info": {
+    "Hadamard_ThinkCal_3b": {
+      "file": "generations_Hadamard_ThinkCal_3b.jsonl",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "6be00ef6352f0478e9dae75fd521a9761a89eb9e7fee29d1c4d3b8394a3ae5e8",
+      "wall_sec": 3201.46,
+      "combined_tps": 446.91,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 58.49,
+          "gen_sec": 3114.14,
+          "completed": 900,
+          "planned": 900,
+          "aborted": false,
+          "total_new_tokens": 687538,
+          "tok_per_sec": 220.78,
+          "garble": 4,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 420,
+              "tokens": 269022,
+              "seconds": 1181.87,
+              "tok_per_sec": 227.62
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 418516,
+              "seconds": 1932.27,
+              "tok_per_sec": 216.59
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 58.5,
+          "gen_sec": 3031.18,
+          "completed": 900,
+          "planned": 900,
+          "aborted": false,
+          "total_new_tokens": 685430,
+          "tok_per_sec": 226.13,
+          "garble": 2,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 420,
+              "tokens": 238164,
+              "seconds": 982.99,
+              "tok_per_sec": 242.28
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 447266,
+              "seconds": 2048.19,
+              "tok_per_sec": 218.37
+            }
+          }
+        }
+      ]
+    },
+    "AttrSurgical_Signed_B10": {
+      "file": "generations_AttrSurgical_Signed_B10.jsonl",
+      "completed": 1800,
+      "planned": 1800,
+      "hash": "62f38161f50efeeecb75e3470647ae5db18cef90bba481ef621024ce7a79e09d",
+      "wall_sec": 3153.67,
+      "combined_tps": 455.94,
+      "worker_stats": [
+        {
+          "gpu": "0",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 76.54,
+          "gen_sec": 3050.84,
+          "completed": 900,
+          "planned": 900,
+          "aborted": false,
+          "total_new_tokens": 681891,
+          "tok_per_sec": 223.51,
+          "garble": 2,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 420,
+              "tokens": 278052,
+              "seconds": 1237.4,
+              "tok_per_sec": 224.71
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 403839,
+              "seconds": 1813.44,
+              "tok_per_sec": 222.69
+            }
+          }
+        },
+        {
+          "gpu": "1",
+          "backend": "auto",
+          "max_model_len": 6144,
+          "max_num_seqs": 24,
+          "load_sec": 76.37,
+          "gen_sec": 2996.87,
+          "completed": 900,
+          "planned": 900,
+          "aborted": false,
+          "total_new_tokens": 696564,
+          "tok_per_sec": 232.43,
+          "garble": 5,
+          "batch_metrics": {
+            "axisA": {
+              "gens": 420,
+              "tokens": 275029,
+              "seconds": 1200.0,
+              "tok_per_sec": 229.19
+            },
+            "axisB": {
+              "gens": 480,
+              "tokens": 421535,
+              "seconds": 1796.86,
+              "tok_per_sec": 234.59
+            }
+          }
+        }
+      ]
+    }
+  },
+  "quant_audit_summaries": {
+    "Hadamard_ThinkCal_3b": {
+      "avg_bits": 3.0,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.0,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "none",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": null,
+      "sum_l_b": null,
+      "bos_parity": true,
+      "bos_applied": false,
+      "c4": {
+        "ppl": 17.6532,
+        "kl_nats": 0.300317,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.2396,
+        "kl_nats": 0.149736,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {},
+      "quant_seconds": 969.28,
+      "stage1_seconds": 850.31,
+      "leakage_passed": true
+    },
+    "AttrSurgical_Signed_B10": {
+      "avg_bits": 3.6495,
+      "config": {
+        "bits": 3,
+        "gsize": 128,
+        "max_frac": 0.05,
+        "cot_mix_weight": 0.5,
+        "ctx_weight": 1.0,
+        "cot_score_beta": 0.1,
+        "score_norm": "normalized",
+        "hadamard": true,
+        "sign_flip": true,
+        "loc_mode": "taylor_kl",
+        "taylor_mode": "signed_slice",
+        "loc_tail_len": 64,
+        "loc_ablation_mode": "premise_ablation",
+        "granularity": "head_group",
+        "tie_word_embeddings": true,
+        "shared_stage1": true
+      },
+      "sum_l_ctx": 1742.044388,
+      "sum_l_b": 3793.918878,
+      "bos_parity": true,
+      "bos_applied": false,
+      "c4": {
+        "ppl": 17.0179,
+        "kl_nats": 0.257602,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "think_kl_canary": {
+        "ppl": 2.2229,
+        "kl_nats": 0.133637,
+        "tokens": 32704,
+        "nan_batches": 0
+      },
+      "by_proj_type": {
+        "mlp.down_proj": 161,
+        "mlp.gate_proj": 44,
+        "mlp.up_proj": 78,
+        "self_attn.k_proj": 21,
+        "self_attn.o_proj": 124,
+        "self_attn.q_proj": 14,
+        "self_attn.v_proj": 94
+      },
+      "quant_seconds": 1074.01,
+      "stage1_seconds": 850.31,
+      "leakage_passed": true
+    }
+  },
+  "tmp_clean": true
+}
